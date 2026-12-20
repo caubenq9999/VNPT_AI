@@ -1,0 +1,59 @@
+{
+  "owner": "tech1",
+  "role": "Tech #1 — AI / Data (X-Ray & Market Digest)",
+  "assignee": "Nguyễn Gia Huy",
+  "tasks": [
+    {
+      "id": "T1-01",
+      "milestone": 1,
+      "role": "Tech #1",
+      "assignee": "Nguyễn Gia Huy",
+      "title": "Tải 2–3 bộ E-HSMT CNTT thật (Mẫu 4A) trên muasamcong.mpi.gov.vn, 20–30 Datasheet đa hãng & mẫu phân phối tỷ lệ tiết kiệm lịch sử e-GP",
+      "output": "Thư mục Data thật + JSON trích xuất có giữ page_number",
+      "rubric": "Mục 4 & 6 (35đ)",
+      "deadline": "22/12 (18:00)",
+      "status": "todo",
+      "note": "",
+      "updated_at": "2026-12-21T02:26:00+07:00"
+    },
+    {
+      "id": "T1-02",
+      "milestone": 1,
+      "role": "Tech #1",
+      "assignee": "Nguyễn Gia Huy",
+      "title": "Ngày 22/12 (Khai mạc): Nhận tài liệu API từ BTC, test gọi thật SmartReader, SmartBot & vnSocial",
+      "output": "Log test API VNPT AI chạy thành công",
+      "rubric": "Mục 4 (25đ)",
+      "deadline": "22/12 (22:00)",
+      "status": "todo",
+      "note": "",
+      "updated_at": "2026-12-21T02:26:00+07:00"
+    },
+    {
+      "id": "T1-03",
+      "milestone": 2,
+      "role": "Tech #1",
+      "assignee": "Nguyễn Gia Huy",
+      "title": "Chạy POC Spec Fingerprint X-Ray trên E-HSMT thật (ra % trùng hãng + trích dẫn số trang) & mẫu tin thị trường/sửa đổi E-HSMT cho Daily Digest",
+      "output": "Kết quả + ảnh chụp X-Ray & sample Daily Digest chạy thật",
+      "rubric": "Mục 3 & 4 (40đ)",
+      "deadline": "24/12 (15:00)",
+      "status": "todo",
+      "note": "",
+      "updated_at": "2026-12-21T02:26:00+07:00"
+    },
+    {
+      "id": "T1-04",
+      "milestone": 2,
+      "role": "Tech #1",
+      "assignee": "Nguyễn Gia Huy",
+      "title": "Viết hoàn chỉnh Mục 4 (Phương pháp AI + 5 API VNPT + Monte Carlo/Pareto + 4 Metrics) & Mục 6 (Dữ liệu, NĐ 13, Điều 16 Luật Đấu thầu)",
+      "output": "Bản thảo Tiếng Việt Mục 4 & 6",
+      "rubric": "Mục 4 & 6 (35đ)",
+      "deadline": "24/12 (19:00)",
+      "status": "todo",
+      "note": "",
+      "updated_at": "2026-12-21T02:26:00+07:00"
+    }
+  ]
+}

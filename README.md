@@ -80,8 +80,25 @@ E-HSMT (PDF/Scan/Webform) + Catalog nội bộ + E-HSDT nháp
 
 ---
 
+## 🤖 Multi-Agent Workflow (Cho team 4 Tech)
+
+Repo này dùng **GitHub làm bảng điều phối trực tiếp** cho các AI coding agent của cả 4 thành viên (tách file `tasks/<owner>.json` theo người → **0% merge conflict**):
+
+1. Đọc **[AGENTS.md](./AGENTS.md)** để nắm quy tắc thư mục sở hữu và luồng commit.
+2. Xem tiến độ trực quan tại **[TASKS.md](./TASKS.md)** và bảng bàn giao API/schema tại **[HANDOFF.md](./HANDOFF.md)**.
+3. Tự tick task bằng 1 lệnh *(tự cập nhật JSON + render lại `TASKS.md`)*:
+   ```bash
+   python scripts/sync_tasks.py list --owner tech1
+   python scripts/sync_tasks.py set T1-01 done --note "Đã tải 3 E-HSMT + 25 Datasheet"
+   ```
+
+---
+
 ## 📂 Tài liệu Liên quan
 
+- 📋 **[TASKS.md](./TASKS.md)** — Bảng tiến độ tự động (17 task · 3 mốc · 3 Gates).
+- 🤖 **[AGENTS.md](./AGENTS.md)** — Luật phối hợp & sở hữu thư mục cho AI Agent.
+- 🤝 **[HANDOFF.md](./HANDOFF.md)** — Bảng tin bàn giao contract/schema/API/ảnh giữa 4 người.
 - 📄 **[summary.md](./summary.md)** — Tài liệu tổng hợp chi tiết dự án (số liệu thị trường 2025, pháp lý, pain points 6 bước, bảng so sánh đối thủ, 4 metrics đánh giá, GTM & kế hoạch chi tiết).
-- 📊 **[Google Sheet — Thông tin đội thi & Kế hoạch Vòng 1](https://docs.google.com/spreadsheets/d/1UL6jZfTZ1o2fv_BUlS3iwNTghcNHUGVdPiiyp4bvikE/edit)** — Theo dõi tiến độ 3 mốc & trạng thái công việc theo thời gian thực.
+- 📊 **[Google Sheet — Thông tin đội thi & Kế hoạch Vòng 1](https://docs.google.com/spreadsheets/d/1UL6jZfTZ1o2fv_BUlS3iwNTghcNHUGVdPiiyp4bvikE/edit)** — Bản đối chiếu dạng bảng tính.
 - 🌐 **[Trang chính thức cuộc thi](https://vnptai.io/sovereign-intelligence-now)** — VNPT AI Hackathon 2026.

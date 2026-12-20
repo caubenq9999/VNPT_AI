@@ -1,0 +1,56 @@
+{
+  "owner": "shared",
+  "role": "Cả team",
+  "assignee": "Cả team",
+  "tasks": [
+    {
+      "id": "S-01",
+      "milestone": 1,
+      "role": "Cả team",
+      "assignee": "Cả team",
+      "title": "Chốt tên đội, tên dự án (BidTrap Hunter), phân vai 4 Tech & nộp Form đăng ký trên web BTC",
+      "output": "Ảnh/email xác nhận đăng ký thành công",
+      "rubric": "Điều kiện dự thi",
+      "deadline": "21/12 (20:00)",
+      "status": "todo",
+      "note": "",
+      "updated_at": "2026-12-21T02:26:00+07:00"
+    },
+    {
+      "id": "S-02",
+      "milestone": 3,
+      "role": "Cả team",
+      "assignee": "Cả team",
+      "title": "Review & tự chấm ngược theo đủ 16 tiêu chí con thang 100đ (check Việt–Anh, khác biệt ≥30%, metrics, NĐ 13, Điều 16)",
+      "output": "Checklist 100đ đạt ≥ 85/100",
+      "rubric": "Toàn bộ 100đ",
+      "deadline": "26/12 (12:00)",
+      "status": "todo",
+      "note": "",
+      "updated_at": "2026-12-21T02:26:00+07:00"
+    }
+  ],
+  "gates": [
+    {
+      "id": "GATE-1",
+      "deadline": "22/12 · 22:00",
+      "criteria": "Đã nộp form đăng ký + có 2 E-HSMT thật & 20 Datasheet + 3 sơ đồ kiến trúc + khung 4 màn UI + Outline Proposal",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "id": "GATE-2",
+      "deadline": "24/12 · 23:00",
+      "criteria": "FREEZE bản Proposal Tiếng Việt 100% (đủ 6 mục) + đã nhét ảnh Prototype (X-Ray, 3 gói giá, biểu đồ Monte Carlo Win%/Profit, Daily Email)",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "id": "GATE-3",
+      "deadline": "26/12 · 16:00",
+      "criteria": "Nộp xong trọn bộ Proposal song ngữ Việt–Anh + Slide (+ Video) lên Portal BTC trước 16:00 ngày 26/12",
+      "status": "pending",
+      "note": ""
+    }
+  ]
+}

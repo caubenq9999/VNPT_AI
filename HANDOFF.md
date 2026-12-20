@@ -1,0 +1,76 @@
+# 🤝 HANDOFF.md — Bảng Tin Bàn Giao Giữa Các Agent
+
+File này dùng để các agent bàn giao **schema JSON, API endpoint, file dữ liệu mẫu, ảnh UI và outline** cho nhau.  
+**Quy tắc:** Ai hoàn thành đầu mối bàn giao nào thì cập nhật đúng mục đó (chuyển `[ ]` → `[x]`, điền đường dẫn file/endpoint thật và timestamp).
+
+---
+
+## 1. Tech #1 (Nguyễn Gia Huy) → Tech #2 & Tech #3
+
+- [ ] **Bộ dữ liệu E-HSMT thật (Mẫu 4A CNTT) & Datasheet đa hãng** (`T1-01`)
+  - *Đường dẫn dự kiến:* `data/ehsmt/`, `data/datasheets/`
+  - *Phân phối lịch sử e-GP tham chiếu Monte Carlo:* `data/egp_discount_dist.json`
+  - *Ghi chú:* Chưa bàn giao.
+- [ ] **Schema JSON trích xuất E-HSMT có `page_number`** (`T1-01`)
+  - *Đường dẫn dự kiến:* `data/samples/ehsmt_parsed.sample.json`
+  - *Trường bắt buộc đề xuất:* `package_id`, `source_file`, `page_number`, `section` (`webform|chapter_3|chapter_5`), `requirement_text`, `numeric_constraints[]`, `unit`.
+  - *Ghi chú:* Chưa bàn giao.
+- [ ] **Kết quả test API VNPT AI (`SmartReader`, `SmartBot`, `vnSocial`)** (`T1-02`)
+  - *Đường dẫn dự kiến:* `ai_pipeline/api_smoke_test.md`
+  - *Ghi chú:* Chờ khai mạc 22/12 để nhận API key/docs từ BTC.
+- [ ] **Output mẫu `Spec Fingerprint X-Ray` & tin thị trường cho Daily Digest** (`T1-03`)
+  - *Đường dẫn dự kiến:* `data/samples/xray_result.sample.json`, `data/samples/market_digest.sample.json`
+  - *Ghi chú:* Chưa bàn giao.
+
+---
+
+## 2. Tech #2 (Khúc Thế Hồng Phong) → Tech #3
+
+- [ ] **3 sơ đồ kiến trúc PNG** (`T2-01`)
+  - *Đường dẫn dự kiến:* `docs/architecture/sovereign_cloud.png`, `hybrid_montecarlo_flow.png`, `user_flow.png`
+  - *Ghi chú:* Chưa bàn giao.
+- [ ] **API Endpoint & JSON output: Rule Engine Audit/Fix** (`T2-02`)
+  - *Endpoint / file mẫu dự kiến:* `backend/samples/audit_result.sample.json`
+  - *Ghi chú:* Chưa bàn giao.
+- [ ] **API Endpoint & JSON output: Pareto 3 gói (Giá rẻ – Giá vừa – Giá cao)** (`T2-02`)
+  - *Endpoint / file mẫu dự kiến:* `backend/samples/pareto_tiers.sample.json`
+  - *Ghi chú:* Chưa bàn giao.
+- [ ] **API Endpoint & JSON output: Monte Carlo Simulator (`Win%` & `Expected Profit`)** (`T2-02`)
+  - *Endpoint / file mẫu dự kiến:* `backend/samples/montecarlo_result.sample.json`
+  - *Ghi chú:* Chưa bàn giao.
+- [ ] **Template & ảnh mẫu Daily Email Digest** (`T2-02`)
+  - *Đường dẫn dự kiến:* `backend/samples/daily_email_preview.html`
+  - *Ghi chú:* Chưa bàn giao.
+
+---
+
+## 3. Tech #3 (Nguyễn Xuân Hoàng) → Tech #4 & Cả team
+
+- [ ] **Khung Web Prototype 4 màn hình** (`T3-01`)
+  - *Đường dẫn dự kiến:* `frontend/` (chạy local kèm hướng dẫn trong `frontend/README.md`)
+  - *Ghi chú:* Chưa bàn giao.
+- [ ] **Bộ 4–6 ảnh screenshot UI sắc nét chèn Proposal** (`T3-02`)
+  - *Đường dẫn dự kiến:* `docs/proposal/assets/`
+  - *Ghi chú:* Chưa bàn giao.
+- [ ] **Bộ Slide tóm tắt (12–15 slide) & Video demo 2–3 phút** (`T3-03`, `T2-04`)
+  - *Đường dẫn dự kiến:* `slides/`
+  - *Ghi chú:* Chưa bàn giao.
+
+---
+
+## 4. Tech #4 (Nguyễn Xuân Huy) → Cả team
+
+- [ ] **Xác nhận đăng ký đội thi thành công** (`S-01`)
+  - *Ghi chú:* Chưa bàn giao.
+- [ ] **Link mini-survey 5 câu & Outline chốt cứng 6 phần Proposal** (`T4-01`)
+  - *Đường dẫn dự kiến:* `docs/proposal/OUTLINE.md`
+  - *Ghi chú:* Chưa bàn giao.
+- [ ] **Bản Proposal Tiếng Việt Freeze (`GATE-2`) & Tiếng Anh (`T4-03`)**
+  - *Đường dẫn dự kiến:* `docs/proposal/FINAL_VI.md`, `docs/proposal/FINAL_EN.md`
+  - *Ghi chú:* Chưa bàn giao.
+
+---
+
+## Nhật ký Cập nhật Gần đây (Append-only)
+
+- `2026-12-21`: Khởi tạo hệ thống Multi-Agent (`tasks/*.json`, `scripts/sync_tasks.py`, `TASKS.md`, `AGENTS.md`, `HANDOFF.md`).

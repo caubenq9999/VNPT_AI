@@ -1,0 +1,59 @@
+{
+  "owner": "tech2",
+  "role": "Tech #2 — Backend / Thuật toán (Rule, Pareto, Monte Carlo)",
+  "assignee": "Khúc Thế Hồng Phong",
+  "tasks": [
+    {
+      "id": "T2-01",
+      "milestone": 1,
+      "role": "Tech #2",
+      "assignee": "Khúc Thế Hồng Phong",
+      "title": "Thiết kế Rule Engine (Audit/Fix lỗi bảo lãnh, Webform–PDF, thông số), công thức Pareto 3 mức giá, mô hình Monte Carlo 1.000 kịch bản đối thủ & luồng Daily Email Digest; vẽ 3 sơ đồ kiến trúc",
+      "output": "3 sơ đồ PNG (Sovereign Cloud, Hybrid + Monte Carlo Flow, User Flow)",
+      "rubric": "Mục 5 (15đ)",
+      "deadline": "22/12 (22:00)",
+      "status": "todo",
+      "note": "",
+      "updated_at": "2026-12-21T02:26:00+07:00"
+    },
+    {
+      "id": "T2-02",
+      "milestone": 2,
+      "role": "Tech #2",
+      "assignee": "Khúc Thế Hồng Phong",
+      "title": "Code chạy thật Rule Engine Audit/Fix + Pareto sinh 3 gói (Giá rẻ–Vừa–Cao) + Monte Carlo Simulator (1.000 kịch bản ra Win% & Expected Profit) + mẫu gửi Daily Email",
+      "output": "Script chạy thật + JSON biểu đồ Win%/Profit + ảnh mẫu Email Digest",
+      "rubric": "Mục 4 & 5 (40đ)",
+      "deadline": "24/12 (15:00)",
+      "status": "todo",
+      "note": "",
+      "updated_at": "2026-12-21T02:26:00+07:00"
+    },
+    {
+      "id": "T2-03",
+      "milestone": 2,
+      "role": "Tech #2",
+      "assignee": "Khúc Thế Hồng Phong",
+      "title": "Viết hoàn chỉnh Mục 5 (Thiết kế chức năng 4 trụ cột, Kiến trúc Sovereign Cloud & Phạm vi MVP Vòng 2)",
+      "output": "Bản thảo Tiếng Việt Mục 5",
+      "rubric": "Mục 5 (15đ)",
+      "deadline": "24/12 (19:00)",
+      "status": "todo",
+      "note": "",
+      "updated_at": "2026-12-21T02:26:00+07:00"
+    },
+    {
+      "id": "T2-04",
+      "milestone": 3,
+      "role": "Tech #3 + #2",
+      "assignee": "Khúc Thế Hồng Phong",
+      "title": "(Điểm cộng) Quay Video demo 2–3 phút bấm trực tiếp Prototype (Audit/Fix → 3 gói giá → Monte Carlo → Daily Email)",
+      "output": "File/Link Video thuyết minh 2–3 phút",
+      "rubric": "Bonus Vòng 1",
+      "deadline": "25/12 (23:00)",
+      "status": "todo",
+      "note": "",
+      "updated_at": "2026-12-21T02:26:00+07:00"
+    }
+  ]
+}

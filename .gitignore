@@ -1,0 +1,24 @@
+# Local / unrelated workspace items
+compio/
+-
+
+# Secrets & API keys (NEVER commit VNPT AI keys!)
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+.next/
+dist/
+
+# OS metadata
+.DS_Store
+Thumbs.db

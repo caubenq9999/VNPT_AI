@@ -1,0 +1,84 @@
+# 📋 Bảng Tiến Độ Multi-Agent — BidTrap Hunter (Vòng 1)
+
+> **AUTO-GENERATED** bởi `python scripts/sync_tasks.py render` từ `tasks/*.json`.  
+> **KHÔNG sửa tay file này.** Để tự tick task, chạy:
+> ```bash
+> python scripts/sync_tasks.py set T1-01 done --note "Đã tải 3 E-HSMT + 25 Datasheet"
+> ```
+> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-21T02:27:28+07:00`)*
+
+---
+
+## 📊 Tổng quan Tiến độ
+
+- **Toàn đội:** `0/17` hoàn thành — `░░░░░░░░░░░░░░░░ 0%` *(Đang làm: **0** · Review: **0**)*
+- **Mốc 1:** `0/6` — `░░░░░░░░░░░░ 0%`
+- **Mốc 2:** `0/6` — `░░░░░░░░░░░░ 0%`
+- **Mốc 3:** `0/5` — `░░░░░░░░░░░░ 0%`
+
+### Tiến độ theo Thành viên
+
+| File | Vai trò | Thành viên | Hoàn thành | Tiến độ |
+|---|---|---|:---:|---|
+| [`tasks/tech1.json`](./tasks/tech1.json) | Tech #1 — AI / Data (X-Ray & Market Digest) | **Nguyễn Gia Huy** | `0/4` | `░░░░░░░░░░ 0%` |
+| [`tasks/tech2.json`](./tasks/tech2.json) | Tech #2 — Backend / Thuật toán (Rule, Pareto, Monte Carlo) | **Khúc Thế Hồng Phong** | `0/4` | `░░░░░░░░░░ 0%` |
+| [`tasks/tech3.json`](./tasks/tech3.json) | Tech #3 — Frontend / Prototype | **Nguyễn Xuân Hoàng** | `0/3` | `░░░░░░░░░░ 0%` |
+| [`tasks/tech4.json`](./tasks/tech4.json) | Tech #4 — Lead / Proposal & Business | **Nguyễn Xuân Huy** | `0/4` | `░░░░░░░░░░ 0%` |
+| [`tasks/shared.json`](./tasks/shared.json) | Cả team | **Cả team** | `0/2` | `░░░░░░░░░░ 0%` |
+
+---
+
+## Mốc 1 (21/12 – 22/12): Đăng ký, Dữ liệu thật & Dựng khung
+
+| Done | ID | Người làm | Đầu việc | Output bàn giao | Điểm | Deadline | Trạng thái | Ghi chú |
+|:---:|:---:|---|---|---|---|---|---|---|
+| [ ] | **`S-01`** | Cả team | Chốt tên đội, tên dự án (BidTrap Hunter), phân vai 4 Tech & nộp Form đăng ký trên web BTC | Ảnh/email xác nhận đăng ký thành công | Điều kiện dự thi | `21/12 (20:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T1-01`** | Nguyễn Gia Huy | Tải 2–3 bộ E-HSMT CNTT thật (Mẫu 4A) trên muasamcong.mpi.gov.vn, 20–30 Datasheet đa hãng & mẫu phân phối tỷ lệ tiết kiệm lịch sử e-GP | Thư mục Data thật + JSON trích xuất có giữ page_number | Mục 4 & 6 (35đ) | `22/12 (18:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T1-02`** | Nguyễn Gia Huy | Ngày 22/12 (Khai mạc): Nhận tài liệu API từ BTC, test gọi thật SmartReader, SmartBot & vnSocial | Log test API VNPT AI chạy thành công | Mục 4 (25đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T2-01`** | Khúc Thế Hồng Phong | Thiết kế Rule Engine (Audit/Fix lỗi bảo lãnh, Webform–PDF, thông số), công thức Pareto 3 mức giá, mô hình Monte Carlo 1.000 kịch bản đối thủ & luồng Daily Email Digest; vẽ 3 sơ đồ kiến trúc | 3 sơ đồ PNG (Sovereign Cloud, Hybrid + Monte Carlo Flow, User Flow) | Mục 5 (15đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T3-01`** | Nguyễn Xuân Hoàng | Dựng khung Web Prototype (React/Next.js) cho 4 màn hình: Audit/Fix & X-Ray, 3 gói Giá rẻ–Vừa–Cao, Biểu đồ Monte Carlo Win%/Profit, Daily Digest & Go/No-Go | Repo Frontend chạy local đủ 4 màn hình khung | Mục 5 (15đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T4-01`** | Nguyễn Xuân Huy | Gửi mini-survey 5 câu lấy phản hồi thực tế + gom số liệu 2025/NĐ 214/TT 79 + lập Outline 6 phần Proposal theo template BTC | Link Survey + Outline 6 phần chốt cứng | Mục 1–3 (50đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
+
+---
+
+## Mốc 2 (23/12 – 24/12): Chạy Prototype thật & Hoàn tất Proposal Tiếng Việt
+
+| Done | ID | Người làm | Đầu việc | Output bàn giao | Điểm | Deadline | Trạng thái | Ghi chú |
+|:---:|:---:|---|---|---|---|---|---|---|
+| [ ] | **`T1-03`** | Nguyễn Gia Huy | Chạy POC Spec Fingerprint X-Ray trên E-HSMT thật (ra % trùng hãng + trích dẫn số trang) & mẫu tin thị trường/sửa đổi E-HSMT cho Daily Digest | Kết quả + ảnh chụp X-Ray & sample Daily Digest chạy thật | Mục 3 & 4 (40đ) | `24/12 (15:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T1-04`** | Nguyễn Gia Huy | Viết hoàn chỉnh Mục 4 (Phương pháp AI + 5 API VNPT + Monte Carlo/Pareto + 4 Metrics) & Mục 6 (Dữ liệu, NĐ 13, Điều 16 Luật Đấu thầu) | Bản thảo Tiếng Việt Mục 4 & 6 | Mục 4 & 6 (35đ) | `24/12 (19:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T2-02`** | Khúc Thế Hồng Phong | Code chạy thật Rule Engine Audit/Fix + Pareto sinh 3 gói (Giá rẻ–Vừa–Cao) + Monte Carlo Simulator (1.000 kịch bản ra Win% & Expected Profit) + mẫu gửi Daily Email | Script chạy thật + JSON biểu đồ Win%/Profit + ảnh mẫu Email Digest | Mục 4 & 5 (40đ) | `24/12 (15:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T2-03`** | Khúc Thế Hồng Phong | Viết hoàn chỉnh Mục 5 (Thiết kế chức năng 4 trụ cột, Kiến trúc Sovereign Cloud & Phạm vi MVP Vòng 2) | Bản thảo Tiếng Việt Mục 5 | Mục 5 (15đ) | `24/12 (19:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T3-02`** | Nguyễn Xuân Hoàng | Đổ dữ liệu thật (X-Ray, 3 gói giá, biểu đồ Win%/Profit, preview Daily Email) lên 4 màn hình Prototype bấm tương tác được; chụp bộ ảnh chèn Proposal | Prototype bấm chạy mượt + 4–6 ảnh UI chất lượng cao | Mục 5 (15đ) | `24/12 (19:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T4-02`** | Nguyễn Xuân Huy | Viết Mục 1 (Vấn đề + Survey), Mục 2 (TAM-SAM-SOM), Mục 3 (Cạnh tranh ≥30% + GTM Retention bằng Daily Digest) & ghép chốt Proposal Tiếng Việt 100% | GATE 2: Proposal Tiếng Việt hoàn chỉnh (Freeze Content) | Mục 1–3 (50đ) | `24/12 (23:00)` | ⬜ Chưa làm | — |
+
+---
+
+## Mốc 3 (25/12 – 26/12): Song ngữ Anh–Việt, Slide/Video & Nộp sớm
+
+| Done | ID | Người làm | Đầu việc | Output bàn giao | Điểm | Deadline | Trạng thái | Ghi chú |
+|:---:|:---:|---|---|---|---|---|---|---|
+| [ ] | **`S-02`** | Cả team | Review & tự chấm ngược theo đủ 16 tiêu chí con thang 100đ (check Việt–Anh, khác biệt ≥30%, metrics, NĐ 13, Điều 16) | Checklist 100đ đạt ≥ 85/100 | Toàn bộ 100đ | `26/12 (12:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T2-04`** | Khúc Thế Hồng Phong | (Điểm cộng) Quay Video demo 2–3 phút bấm trực tiếp Prototype (Audit/Fix → 3 gói giá → Monte Carlo → Daily Email) | File/Link Video thuyết minh 2–3 phút | Bonus Vòng 1 | `25/12 (23:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T3-03`** | Nguyễn Xuân Hoàng | Đóng gói Slide tóm tắt (12–15 slide) nhiều sơ đồ, biểu đồ Win%/Profit & ảnh Prototype | Bộ Slide trình bày (.pptx / .pdf) | Đầu ra Vòng 1 | `25/12 (21:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T4-03`** | Nguyễn Xuân Huy | Dịch toàn bộ Proposal sang Tiếng Anh chuẩn thuật ngữ (E-BD, Compliance Matrix, Bid Security, Vendor Lock-in, Monte Carlo Auction Simulation) & rà khớp số liệu | Proposal bản Tiếng Anh hoàn chỉnh (song ngữ bắt buộc) | Bắt buộc Vòng 1 | `25/12 (20:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T4-04`** | Nguyễn Xuân Huy | Nộp trọn bộ tài liệu lên Portal BTC trước giờ cao điểm & chụp ảnh biên nhận xác nhận | GATE 3: Nộp bài thành công trước 16:00 | Chốt Vòng 1 | `26/12 (16:00)` | ⬜ Chưa làm | — |
+
+---
+
+## 🚪 Checklist Chốt Cửa (Gates)
+
+| Gate | Thời hạn | Tiêu chí đạt | Trạng thái | Ghi chú |
+|:---:|---|---|---|---|
+| **`GATE-1`** | `22/12 · 22:00` | Đã nộp form đăng ký + có 2 E-HSMT thật & 20 Datasheet + 3 sơ đồ kiến trúc + khung 4 màn UI + Outline Proposal | 🔴 Chưa đạt | — |
+| **`GATE-2`** | `24/12 · 23:00` | FREEZE bản Proposal Tiếng Việt 100% (đủ 6 mục) + đã nhét ảnh Prototype (X-Ray, 3 gói giá, biểu đồ Monte Carlo Win%/Profit, Daily Email) | 🔴 Chưa đạt | — |
+| **`GATE-3`** | `26/12 · 16:00` | Nộp xong trọn bộ Proposal song ngữ Việt–Anh + Slide (+ Video) lên Portal BTC trước 16:00 ngày 26/12 | 🔴 Chưa đạt | — |
+
+---
+
+## 🔗 Liên kết Nhanh
+
+- [AGENTS.md](./AGENTS.md) — Luật phối hợp & sở hữu thư mục cho AI Agent
+- [HANDOFF.md](./HANDOFF.md) — Bảng tin bàn giao schema/API/asset giữa 4 thành viên
+- [summary.md](./summary.md) — Tổng hợp toàn bộ dự án & pháp lý 2025
+- [Google Sheet (Kế hoạch Vòng 1)](https://docs.google.com/spreadsheets/d/1UL6jZfTZ1o2fv_BUlS3iwNTghcNHUGVdPiiyp4bvikE/edit)
