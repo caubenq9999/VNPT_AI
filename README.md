@@ -91,6 +91,11 @@ Repo này dùng **GitHub làm bảng điều phối trực tiếp** cho các AI 
    python scripts/sync_tasks.py list --owner tech1
    python scripts/sync_tasks.py set T1-01 done --note "Đã tải 3 E-HSMT + 25 Datasheet"
    ```
+4. **Auto-sync nền trên từng máy** *(tự kéo bài mới + đẩy commit đã chốt mỗi 3 phút, không auto-commit code đang dở)*:
+   ```bash
+   python scripts/auto_sync.py --interval 180
+   ```
+   Đồng thời **GitHub Action** [`.github/workflows/sync-tasks.yml`](./.github/workflows/sync-tasks.yml) tự động render lại `TASKS.md` mỗi khi ai đó push thay đổi trong `tasks/*.json` → **triệt tiêu conflict `TASKS.md`**.
 
 ---
 

@@ -57,7 +57,12 @@ Chạy tuần tự:
    git push origin main
    ```
    - Quy ước commit prefix: `feat(tech1|tech2|tech3|tech4): ...`, `docs(tech4): ...`, `tasks(tech1): mark T1-01 done`.
-   - Nếu `git pull --rebase` báo conflict ở `TASKS.md` (do 2 người cùng render 1 lúc): lấy bản nào cũng được rồi chạy lại `python scripts/sync_tasks.py render`, `git add TASKS.md && git rebase --continue`. Các file `tasks/<owner>.json` **sẽ không bao giờ conflict**.
+   - **Tự động render `TASKS.md` trên GitHub:** Workflow [`.github/workflows/sync-tasks.yml`](./.github/workflows/sync-tasks.yml) tự chạy `python scripts/sync_tasks.py render` mỗi khi push thay đổi ở `tasks/*.json` (nên nếu conflict ở `TASKS.md` chỉ cần lấy bản bất kỳ, hoặc để workflow tự cập nhật).
+   - **Auto-sync nền (tuỳ chọn, khuyên bật trên mỗi máy):** Mở 1 terminal chạy:
+     ```bash
+     python scripts/auto_sync.py --interval 180
+     ```
+     Script tự `fetch` + `pull --rebase --autostash` (tự gỡ conflict nếu chỉ riêng `TASKS.md`, còn file code conflict thì abort an toàn) và tự `push` các commit đã chốt (**không** bao giờ auto-commit code đang viết dở). Dùng `--once` để chạy 1 vòng, `--no-push` nếu chỉ muốn tự pull.
 
 ---
 
