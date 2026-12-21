@@ -52,9 +52,9 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 
 ## 3. Tech #3 (Nguyễn Xuân Hoàng) → Tech #4 & Cả team
 
-- [ ] **Khung Web Prototype 4 màn hình** (`T3-01`)
-  - *Đường dẫn dự kiến:* `frontend/` (chạy local kèm hướng dẫn trong `frontend/README.md`)
-  - *Ghi chú:* Chưa bàn giao.
+- [x] **Khung Web Prototype 4 màn hình** (`T3-01`)
+  - Bàn giao lúc 21:11 ngày 21/12/2026 (GMT+7) trong [frontend/](frontend/). Xem [hướng dẫn chạy và kịch bản thử](frontend/README.md).
+  - Bốn màn hình dùng dữ liệu mẫu cục bộ trong `frontend/src/data.ts`. Đã build và thử luồng duyệt, đổi báo giá, mô phỏng và xuất CSV trên Chrome. T3-02 sẽ nối dữ liệu từ T1-03 và T2-02.
 - [ ] **Bộ 4–6 ảnh screenshot UI sắc nét chèn Proposal** (`T3-02`)
   - *Đường dẫn dự kiến:* `docs/proposal/assets/`
   - *Ghi chú:* Chưa bàn giao.
@@ -81,3 +81,4 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 
 - `2026-12-21`: Khởi tạo hệ thống Multi-Agent (`tasks/*.json`, `scripts/sync_tasks.py`, `TASKS.md`, `AGENTS.md`, `HANDOFF.md`).
 - `2026-12-21`: Nâng cấp Trụ cột 2 & 3 — thêm **Market Benchmarking** (Tech #1) và **TCO Cost Optimization** (Tech #2); Monte Carlo chuyển sang **Calibrated** theo phân khúc. Thêm đối thủ **Anovatech Bid Intelligence** vào phân tích cạnh tranh.
+- `2026-12-21 21:11 GMT+7` · Tech #3 bàn giao T3-01 trong `frontend/` với bốn màn hình React và kịch bản kiểm tra tại `frontend/README.md`.

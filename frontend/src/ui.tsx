@@ -1,0 +1,27 @@
+import { useEffect, useRef, type ReactNode } from 'react'
+import { X } from 'lucide-react'
+
+export function Dialog({ title, children, close }: { title: string, children: ReactNode, close: () => void }) {
+  const dialog = useRef<HTMLDialogElement>(null)
+  useEffect(() => {
+    const element = dialog.current!
+    element.showModal()
+    return () => element.close()
+  }, [])
+  return <dialog ref={dialog} aria-label={title} onCancel={close}
+    onClick={e => { if (e.target === dialog.current) close() }}>
+    <div className="dialogBody">
+      <div className="between"><h2>{title}</h2><button className="icon" aria-label="Đóng" onClick={close}><X /></button></div>
+      {children}
+    </div>
+  </dialog>
+}
+
+export function download(name: string, content: string, type = 'text/plain') {
+  const blob = new Blob(['\uFEFF', content], { type: type + ';charset=utf-8' })
+  const link = document.createElement('a')
+  link.href = URL.createObjectURL(blob)
+  link.download = name
+  link.click()
+  setTimeout(() => URL.revokeObjectURL(link.href), 2000)
+}

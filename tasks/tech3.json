@@ -12,9 +12,9 @@
       "output": "Repo Frontend chạy local đủ 4 màn hình khung",
       "rubric": "Mục 5 (15đ)",
       "deadline": "22/12 (22:00)",
-      "status": "todo",
-      "note": "",
-      "updated_at": "2026-12-21T20:42:00+07:00"
+      "status": "done",
+      "note": "frontend/ · React + Vite, đủ 4 màn hình mẫu, benchmark/TCO, biểu đồ và CSV. Đã build và thử trên Chrome. Xem frontend/README.md.",
+      "updated_at": "2026-12-21T21:11:54+07:00"
     },
     {
       "id": "T3-02",

@@ -5,14 +5,14 @@
 > ```bash
 > python scripts/sync_tasks.py set T1-01 done --note "Đã tải 3 E-HSMT + 25 Datasheet"
 > ```
-> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-21T20:48:16+07:00`)*
+> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-21T21:11:54+07:00`)*
 
 ---
 
 ## 📊 Tổng quan Tiến độ
 
-- **Toàn đội:** `0/17` hoàn thành — `░░░░░░░░░░░░░░░░ 0%` *(Đang làm: **0** · Review: **0**)*
-- **Mốc 1:** `0/6` — `░░░░░░░░░░░░ 0%`
+- **Toàn đội:** `1/17` hoàn thành — `█░░░░░░░░░░░░░░░ 6%` *(Đang làm: **0** · Review: **0**)*
+- **Mốc 1:** `1/6` — `██░░░░░░░░░░ 17%`
 - **Mốc 2:** `0/6` — `░░░░░░░░░░░░ 0%`
 - **Mốc 3:** `0/5` — `░░░░░░░░░░░░ 0%`
 
@@ -22,7 +22,7 @@
 |---|---|---|:---:|---|
 | [`tasks/tech1.json`](./tasks/tech1.json) | Tech #1 — AI / Data (X-Ray, Market Benchmarking & Digest) | **Nguyễn Gia Huy** | `0/4` | `░░░░░░░░░░ 0%` |
 | [`tasks/tech2.json`](./tasks/tech2.json) | Tech #2 — Backend / Thuật toán (Rule, TCO Cost Optimization, Pareto, Monte Carlo) | **Khúc Thế Hồng Phong** | `0/4` | `░░░░░░░░░░ 0%` |
-| [`tasks/tech3.json`](./tasks/tech3.json) | Tech #3 — Frontend / Prototype | **Nguyễn Xuân Hoàng** | `0/3` | `░░░░░░░░░░ 0%` |
+| [`tasks/tech3.json`](./tasks/tech3.json) | Tech #3 — Frontend / Prototype | **Nguyễn Xuân Hoàng** | `1/3` | `███░░░░░░░ 33%` |
 | [`tasks/tech4.json`](./tasks/tech4.json) | Tech #4 — Lead / Proposal & Business | **Nguyễn Xuân Huy** | `0/4` | `░░░░░░░░░░ 0%` |
 | [`tasks/shared.json`](./tasks/shared.json) | Cả team | **Cả team** | `0/2` | `░░░░░░░░░░ 0%` |
 
@@ -36,7 +36,7 @@
 | [ ] | **`T1-01`** | Nguyễn Gia Huy | Tải 2–3 bộ E-HSMT CNTT thật (Mẫu 4A), 20–30 Datasheet đa hãng & bộ dữ liệu lịch sử 30–100 gói thầu CNTT tương tự (giá gói, giá trúng, % giảm, số nhà thầu, chủ đầu tư, nhà thầu trúng) trên muasamcong | data/ehsmt/, data/datasheets/, data/historical_bids_it.json + JSON trích xuất có giữ page_number | Mục 4 & 6 (35đ) | `22/12 (18:00)` | ⬜ Chưa làm | — |
 | [ ] | **`T1-02`** | Nguyễn Gia Huy | Ngày 22/12 (Khai mạc): Nhận tài liệu API từ BTC, test gọi thật SmartReader, SmartBot & vnSocial | Log test API VNPT AI chạy thành công | Mục 4 (25đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
 | [ ] | **`T2-01`** | Khúc Thế Hồng Phong | Thiết kế Rule Engine Audit/Fix, TCO Cost Schema (giá thiết bị, nhà cung cấp/chiết khấu, license, bảo hành, phụ kiện), Pareto 3 mức giá, Calibrated Monte Carlo (input từ Market Benchmarking) & Daily Email; vẽ 3 sơ đồ kiến trúc | 3 sơ đồ PNG (Sovereign Cloud, Hybrid + Monte Carlo Flow, User Flow) | Mục 5 (15đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
-| [ ] | **`T3-01`** | Nguyễn Xuân Hoàng | Dựng khung Web Prototype (React/Next.js) cho 4 màn hình: Audit/Fix & X-Ray, Market Benchmark + TCO Cost Optimizer + 3 gói giá, Biểu đồ Monte Carlo Win%/Profit, Daily Digest & Go/No-Go | Repo Frontend chạy local đủ 4 màn hình khung | Mục 5 (15đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
+| [x] | **`T3-01`** | Nguyễn Xuân Hoàng | Dựng khung Web Prototype (React/Next.js) cho 4 màn hình: Audit/Fix & X-Ray, Market Benchmark + TCO Cost Optimizer + 3 gói giá, Biểu đồ Monte Carlo Win%/Profit, Daily Digest & Go/No-Go | Repo Frontend chạy local đủ 4 màn hình khung | Mục 5 (15đ) | `22/12 (22:00)` | ✅ Hoàn thành | frontend/ · React + Vite, đủ 4 màn hình mẫu, benchmark/TCO, biểu đồ và CSV. Đã build và thử trên Chrome. Xem frontend/README.md. |
 | [ ] | **`T4-01`** | Nguyễn Xuân Huy | Gửi mini-survey 5 câu lấy phản hồi thực tế + gom số liệu 2025/NĐ 214/TT 79 + lập Outline 6 phần Proposal theo template BTC | Link Survey + Outline 6 phần chốt cứng | Mục 1–3 (50đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
 
 ---
