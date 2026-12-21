@@ -70,17 +70,20 @@
 - **Đề xuất sửa lỗi có kiểm chứng (*Human-in-the-loop*):** Khi phát hiện lỗi hoặc không đạt kỹ thuật, hệ thống chỉ rõ vị trí sai và **gợi ý phương án sửa/đổi mã hàng thật** trong Kho Catalog nội bộ để kỹ sư bấm duyệt.
 - **Spec Fingerprint X-Ray (Truy vết Dấu vân tay Hãng ẩn):** So khớp Vector & Entropy các dòng thông số Chương V ngược với Kho Datasheet đa hãng (Cisco, HPE, Aruba, Dell, Ruijie, Hikvision...) để phát hiện hành vi cài cắm thông số độc quyền ẩn → **Tự soạn Công văn Yêu cầu Làm rõ E-HSMT** trích dẫn Khoản 3 Điều 44 & NĐ 214/2025.
 
-### Trụ cột 2 — Pareto / NSGA-II 3-Tier Optimizer (Giá rẻ – Giá vừa – Giá cao)
-- Chạy thuật toán **Tối ưu đa mục tiêu (Pareto / NSGA-II hoặc Constraint Optimization)** trên bảng BoQ + Kho Catalog & Giá vốn bí mật (*Sovereign Vault*) của công ty.
-- Sinh tự động **3 phương án đều đạt 100% kỹ thuật** phù hợp định hướng từng gói thầu:
+### Trụ cột 2 — Internal TCO Cost Optimization + Pareto 3-Tier Optimizer (Giá rẻ – Giá vừa – Giá cao)
+- **Bước 2A — TCO Cost Optimization (tối ưu giá vốn nội bộ):** Kho Catalog nội bộ (*Sovereign Vault*) mở rộng thành **TCO Cost Schema** gồm 5 thành phần: `giá thiết bị` + `nhà cung cấp/chiết khấu` + `license` + `chi phí bảo hành (1–3 năm)` + `phụ kiện bắt buộc` (module quang, nguồn dự phòng...). AI tìm **thiết bị tương đương, nhà cung cấp khác, cấu hình license hợp lý** để ra **tổng giá vốn thấp nhất mà vẫn đáp ứng 100% yêu cầu kỹ thuật E-HSMT** (mọi phương án đều lấy từ Catalog thật, kỹ sư duyệt).
+- **Bước 2B — Pareto / NSGA-II:** Trên tập cấu hình hợp lệ, chạy **Tối ưu đa mục tiêu (Pareto / NSGA-II hoặc Constraint Optimization)** để sinh **3 phương án đều đạt 100% kỹ thuật**:
   - **Giá rẻ (Tấn công):** Vừa khít chuẩn tối thiểu E-HSMT → tối ưu cho gói xét *giá thấp nhất*.
   - **Giá vừa (Cân bằng):** Tối ưu tỷ số *Điểm kỹ thuật / Giá* → phù hợp gói chấm điểm kết hợp (ngưỡng kỹ thuật ≥ 70% theo NĐ 214/2025).
   - **Giá cao (An toàn tuyệt đối):** Thiết bị dư chuẩn, thương hiệu mạnh → tối thiểu hóa rủi ro bảo hành & hậu kiểm.
 
-### Trụ cột 3 — Monte Carlo Competitor Bidding Simulator
-- Dựa trên **Lý thuyết trò chơi Đấu thầu kín (First-Price Sealed-Bid Auction)**, lấy **phân phối tỷ lệ tiết kiệm lịch sử công khai** trên `muasamcong` (vd TB năm 2025: 7,29%, số đối thủ TB 2–4 nhà thầu) để khởi tạo các *Agent đối thủ giả lập* (phá giá, giữ biên, quen chủ đầu tư).
-- Chạy **1.000 – 10.000 kịch bản Monte Carlo** trong <1 giây cho cả 3 gói Giá rẻ / Vừa / Cao → xuất biểu đồ **Xác suất Thắng thầu (`Win%`)** và **Lợi nhuận Kỳ vọng (`Expected Profit = Win% × Margin`)**.
-- *Tính minh bạch:* Nêu rõ dùng phân phối dữ liệu công khai trên e-GP để mô phỏng xác suất, tuyệt đối không bịa dữ liệu mật của đối thủ.
+### Trụ cột 3 — Market Benchmarking + Calibrated Monte Carlo Simulator
+- **Vấn đề của bản cũ:** Dùng 1 con số chung `7,29%` cho mọi gói là quá thô — mỗi ngành, loại thiết bị, chủ đầu tư và đối thủ có chiến lược bỏ giá khác nhau (*Garbage In → Garbage Out*).
+- **Bước 3A — Market Benchmarking:** Truy vấn các **gói thầu tương tự trong lịch sử e-GP** (lọc theo nhóm thiết bị/ngành, dải giá gói, chủ đầu tư, đối thủ hay gặp) để phân tích **giá trúng, mức giảm giá và hành vi bỏ giá** → tính phân phối thực nghiệm (μ, σ) của % giảm giá và số nhà thầu. *Chỉ fallback về trung bình toàn thị trường 2025 (`7,29%`, `2,78` nhà thầu/gói) khi phân khúc chưa có dữ liệu.*
+- **Bước 3B — Calibrated Monte Carlo:** Dựa trên **First-Price Sealed-Bid Auction**, khởi tạo *Agent đối thủ* từ phân phối đã hiệu chỉnh ở 3A, chạy **1.000 – 10.000 kịch bản** cho 3 gói Pareto (dùng **giá vốn đã tối ưu ở Trụ cột 2**) → biểu đồ **`Win%`** và **`Expected Profit = Win% × (Giá chào − Giá vốn TCO)`**.
+- *Tính minh bạch:* Chỉ dùng dữ liệu công khai trên e-GP, không bịa dữ liệu mật của đối thủ. MVP dùng tập ~30–100 gói CNTT tương tự (`data/historical_bids_it.json`); lộ trình mở rộng ra toàn bộ dữ liệu e-GP.
+
+> **Ví dụ minh họa (đưa lên trang đầu Proposal & Slide):** Market Benchmarking cho thấy giá cạnh tranh của phân khúc quanh **940 triệu**. Giá vốn hiện tại của công ty **925 triệu** → chỉ lời **15 triệu**. TCO Cost Optimizer tìm được cấu hình khác vẫn đạt 100% yêu cầu kỹ thuật với giá vốn **880 triệu** → công ty chào **930 triệu**: vừa **rẻ hơn mặt bằng thị trường**, vừa lời **50 triệu** (gấp ~3,3 lần). Calibrated Monte Carlo sau đó định lượng `Win%` và rủi ro cho từng mức chào.
 
 ### Trụ cột 4 — Daily Tender Digest & Addendum Watch
 - Mỗi sáng tự động gửi **Email tóm tắt hằng ngày** cho đội thầu:
@@ -89,13 +92,17 @@
   - Gợi ý gói thầu mới hợp năng lực + đếm ngược hạn làm rõ/đóng thầu *(đẩy cảnh báo khẩn qua **OTT `vnFace`**)*.
 
 ### So sánh Khác biệt với Thị trường
+> **Đối thủ gần nhất — Anovatech *Bid Intelligence*:** Tra cứu gói thầu, tóm tắt HSMT và so sánh giá trúng thầu lịch sử trên `muasamcong`, chạy tích hợp **Microsoft 365 Copilot / Copilot Studio** *(team research ghi nhận quy mô ~93.000 gói thầu — cần kiểm chứng nguồn chính thức trước khi đưa vào Proposal)*. **Khác biệt của BidTrap Hunter:** (1) **Sovereign 100% trên VNPT Cloud** — bảng giá vốn/chiết khấu không rời Việt Nam, không phụ thuộc cloud nước ngoài; (2) Anovatech chỉ nhìn **thị trường bên ngoài**, còn BidTrap Hunter **tối ưu giá vốn TCO bên trong doanh nghiệp** rồi mới định giá; (3) Chấm thử 2 chiều + Spec X-Ray bắt lỗi loại oan trước khi nộp.
+
 | Tiêu chí | `DauThau.info` | `AI HSMT` / ChatGPT | **BidTrap Hunter** |
 |---|---|---|---|
 | Săn tin & tóm tắt E-HSMT | Có | Có (tóm tắt 1 chiều) | Có (bổ trợ) |
 | Chấm thử 2 chiều (E-HSMT vs E-HSDT nháp/Webform/Bảo lãnh) | Không | Dễ bịa/sai toán | **Có — Hybrid Rule Engine 100%** |
 | Truy vết dấu vân tay hãng cài cắm ẩn (Spec X-Ray) | Không | Không | **Có + Tự xuất công văn làm rõ** |
+| Phân tích giá trúng lịch sử gói tương tự | Có (dữ liệu thầu) | Không | **Có — Market Benchmarking theo phân khúc** |
+| Tối ưu giá vốn TCO nội bộ (thiết bị tương đương, nhà cung cấp, license, bảo hành) | Không | Không | **Có — TCO Cost Optimizer (Sovereign Vault)** |
 | Sinh 3 cấu hình Giá rẻ–Vừa–Cao đạt 100% kỹ thuật | Không | Không | **Có — Pareto Optimizer** |
-| Giả lập đối thủ dự đoán `Win%` & `Expected Profit` | Thống kê thô | Không | **Có — Monte Carlo Simulation** |
+| Giả lập đối thủ dự đoán `Win%` & `Expected Profit` | Thống kê thô | Không | **Có — Calibrated Monte Carlo** |
 | Báo cáo Email hằng ngày + Cảnh báo sửa đổi E-HSMT | Báo tin mới | Không | **Có — Addendum Diff + `vnSocial` + `vnFace`** |
 
 ---
@@ -110,13 +117,13 @@
 5. **`SmartUX`:** Giao diện thích ứng theo vai trò — *Kỹ sư thầu* (chi tiết lỗi/BoQ/X-Ray) vs. *Giám đốc* (1 trang Go/No-Go + biểu đồ Monte Carlo).
 
 ### 4.2. Kiến trúc Sovereign Cloud
-- Triển khai toàn bộ trên **VNPT Cloud** (hoặc on-prem) để bảo vệ tuyệt đối **giá vốn, chiết khấu hãng và hồ sơ năng lực** (*Sovereign Vault*), kết hợp **Vector DB** (Datasheet đa hãng), **Python Rule Engine**, **Pareto Optimizer**, **NumPy Monte Carlo Engine** và **Daily Email Scheduler**.
+- Triển khai toàn bộ trên **VNPT Cloud** (hoặc on-prem) để bảo vệ tuyệt đối **giá vốn, chiết khấu hãng và hồ sơ năng lực** (*Sovereign Vault*), kết hợp **Vector DB** (Datasheet đa hãng), **Historical Bids DB** (Market Benchmarking), **Python Rule Engine**, **TCO Cost Optimizer + Pareto**, **NumPy Calibrated Monte Carlo Engine** và **Daily Email Scheduler**.
 
 ### 4.3. 4 Chỉ số Đánh giá (Evaluation Metrics)
 1. **Trap Recall / Precision:** Độ nhạy & độ chính xác phát hiện tiêu chí cài cắm / lỗi loại oan trên bộ test E-HSMT gán nhãn.
 2. **Page-Citation Grounding Accuracy:** Tỷ lệ trích dẫn đúng số trang gốc trong E-HSMT/Catalog (mục tiêu ≥ 95%).
 3. **Rule Engine Exact-Match:** Độ chính xác tuyệt đối khi kiểm tra hạn bảo lãnh, toán học thông số, lệch Webform–PDF (mục tiêu **100%**).
-4. **Latency & Expected-Profit Uplift:** Thời gian chạy end-to-end (<60s/gói) & mức cải thiện `Expected Profit` của 3 gói Pareto + Monte Carlo so với cấu hình thủ công.
+4. **Latency, Cost Reduction & Expected-Profit Uplift:** Thời gian chạy end-to-end (<60s/gói), **% giảm giá vốn TCO** so với cấu hình thủ công, mức cải thiện `Expected Profit`; kèm **backtest Monte Carlo** trên các gói lịch sử đã có kết quả (so `Win%` dự đoán với thực tế).
 
 ---
 
@@ -132,17 +139,17 @@
 ### 6.1. Phân vai Nhân sự
 | Mã vai | Thành viên | Nhóm phụ trách | Mục Proposal phụ trách |
 |---|---|---|---|
-| **Tech #1** | **Nguyễn Gia Huy** | AI / Data (`X-Ray` & `Market Digest`) | Mục 4 (Phương pháp AI + Metrics – 25đ) & Mục 6 (Dữ liệu, NĐ 13, Điều 16 – 10đ) |
-| **Tech #2** | **Khúc Thế Hồng Phong** | Backend / Thuật toán (`Rule`, `Pareto`, `Monte Carlo`, `Email Digest`) | Mục 5 (Thiết kế, Kiến trúc Sovereign Cloud & Phạm vi MVP – 15đ) |
+| **Tech #1** | **Nguyễn Gia Huy** | AI / Data (`X-Ray`, `Market Benchmarking` & `Market Digest`) | Mục 4 (Phương pháp AI + Metrics – 25đ) & Mục 6 (Dữ liệu, NĐ 13, Điều 16 – 10đ) |
+| **Tech #2** | **Khúc Thế Hồng Phong** | Backend / Thuật toán (`Rule`, `TCO Cost Optimization`, `Pareto`, `Calibrated Monte Carlo`, `Email Digest`) | Mục 5 (Thiết kế, Kiến trúc Sovereign Cloud & Phạm vi MVP – 15đ) |
 | **Tech #3** | **Nguyễn Xuân Hoàng** | Frontend / Prototype (4 màn hình + Slide + Demo) | Ảnh UI Prototype + Slide tóm tắt + Video demo |
 | **Tech #4** | **Nguyễn Xuân Huy** | Lead / Proposal & Business | Mục 1 (Vấn đề – 20đ), Mục 2 (TAM–SAM–SOM – 15đ), Mục 3 (Cạnh tranh ≥30% & GTM – 15đ) |
 
 ### 6.2. Lộ trình 3 Mốc (mỗi mốc 2 ngày) & Gates
 - **Mốc 1 (21/12 – 22/12) — Đăng ký, Dữ liệu thật & Dựng khung:**
-  - Nộp Form đăng ký đội (21/12), tải 2–3 E-HSMT CNTT thật (Mẫu 4A) + 20–30 Datasheet + dữ liệu tỷ lệ tiết kiệm lịch sử e-GP; test API `SmartReader`/`SmartBot`/`vnSocial`; vẽ 3 sơ đồ kiến trúc; dựng khung 4 màn UI Prototype; gửi mini-survey 5 câu & chốt Outline 6 phần.
+  - Nộp Form đăng ký đội (21/12), tải 2–3 E-HSMT CNTT thật (Mẫu 4A) + 20–30 Datasheet + bộ dữ liệu lịch sử 30–100 gói CNTT tương tự (`data/historical_bids_it.json`); test API `SmartReader`/`SmartBot`/`vnSocial`; vẽ 3 sơ đồ kiến trúc; dựng khung 4 màn UI Prototype; gửi mini-survey 5 câu & chốt Outline 6 phần.
   - **GATE 1 (22/12 · 22:00):** Đủ đơn đăng ký + data thật + 3 sơ đồ + khung 4 màn UI + Outline.
 - **Mốc 2 (23/12 – 24/12) — Chạy Prototype thật & Hoàn tất Proposal Tiếng Việt:**
-  - Chạy POC `Spec Fingerprint X-Ray`, `Rule Engine Audit/Fix`, `Pareto 3 gói Giá rẻ–Vừa–Cao`, `Monte Carlo Simulator (1.000 kịch bản)` & mẫu `Daily Email Digest`; đổ data thật lên Prototype chụp 4–6 ảnh nét; hoàn thành cả 6 mục Proposal Tiếng Việt.
+  - Chạy POC `Spec Fingerprint X-Ray`, `Rule Engine Audit/Fix`, `Market Benchmarking`, `TCO Cost Optimizer`, `Pareto 3 gói Giá rẻ–Vừa–Cao`, `Calibrated Monte Carlo (1.000 kịch bản)` & mẫu `Daily Email Digest`; đổ data thật lên Prototype chụp 4–6 ảnh nét; hoàn thành cả 6 mục Proposal Tiếng Việt.
   - **GATE 2 (24/12 · 23:00):** **FREEZE** bản Proposal Tiếng Việt 100% + đầy đủ ảnh Prototype & kết quả thật.
 - **Mốc 3 (25/12 – 26/12) — Song ngữ Anh–Việt, Slide/Video & Nộp sớm:**
   - Dịch chuẩn bản Tiếng Anh (25/12), đóng gói Slide 12–15 trang, quay Video demo 2–3 phút *(bonus)*, tự chấm ngược theo 16 tiêu chí con thang 100đ (mục tiêu **≥ 85/100**).

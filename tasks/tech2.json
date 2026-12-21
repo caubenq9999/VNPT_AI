@@ -1,6 +1,6 @@
 {
   "owner": "tech2",
-  "role": "Tech #2 — Backend / Thuật toán (Rule, Pareto, Monte Carlo)",
+  "role": "Tech #2 — Backend / Thuật toán (Rule, TCO Cost Optimization, Pareto, Monte Carlo)",
   "assignee": "Khúc Thế Hồng Phong",
   "tasks": [
     {
@@ -8,39 +8,39 @@
       "milestone": 1,
       "role": "Tech #2",
       "assignee": "Khúc Thế Hồng Phong",
-      "title": "Thiết kế Rule Engine (Audit/Fix lỗi bảo lãnh, Webform–PDF, thông số), công thức Pareto 3 mức giá, mô hình Monte Carlo 1.000 kịch bản đối thủ & luồng Daily Email Digest; vẽ 3 sơ đồ kiến trúc",
+      "title": "Thiết kế Rule Engine Audit/Fix, TCO Cost Schema (giá thiết bị, nhà cung cấp/chiết khấu, license, bảo hành, phụ kiện), Pareto 3 mức giá, Calibrated Monte Carlo (input từ Market Benchmarking) & Daily Email; vẽ 3 sơ đồ kiến trúc",
       "output": "3 sơ đồ PNG (Sovereign Cloud, Hybrid + Monte Carlo Flow, User Flow)",
       "rubric": "Mục 5 (15đ)",
       "deadline": "22/12 (22:00)",
       "status": "todo",
       "note": "",
-      "updated_at": "2026-12-21T02:26:00+07:00"
+      "updated_at": "2026-12-21T20:42:00+07:00"
     },
     {
       "id": "T2-02",
       "milestone": 2,
       "role": "Tech #2",
       "assignee": "Khúc Thế Hồng Phong",
-      "title": "Code chạy thật Rule Engine Audit/Fix + Pareto sinh 3 gói (Giá rẻ–Vừa–Cao) + Monte Carlo Simulator (1.000 kịch bản ra Win% & Expected Profit) + mẫu gửi Daily Email",
-      "output": "Script chạy thật + JSON biểu đồ Win%/Profit + ảnh mẫu Email Digest",
+      "title": "Code chạy thật Rule Engine Audit/Fix + TCO Cost Optimizer (tìm cấu hình giá vốn thấp nhất vẫn đạt 100% kỹ thuật) + Pareto 3 gói Giá rẻ–Vừa–Cao + Calibrated Monte Carlo (Win% & Expected Profit) + mẫu Daily Email",
+      "output": "Script chạy thật + tco_optimization.sample.json + pareto_tiers + montecarlo_result (Win%/Profit) + ảnh mẫu Email Digest",
       "rubric": "Mục 4 & 5 (40đ)",
       "deadline": "24/12 (15:00)",
       "status": "todo",
       "note": "",
-      "updated_at": "2026-12-21T02:26:00+07:00"
+      "updated_at": "2026-12-21T20:42:00+07:00"
     },
     {
       "id": "T2-03",
       "milestone": 2,
       "role": "Tech #2",
       "assignee": "Khúc Thế Hồng Phong",
-      "title": "Viết hoàn chỉnh Mục 5 (Thiết kế chức năng 4 trụ cột, Kiến trúc Sovereign Cloud & Phạm vi MVP Vòng 2)",
+      "title": "Viết hoàn chỉnh Mục 5 (Thiết kế 4 trụ cột: Market Benchmarking → TCO Optimization → Pareto → Calibrated Monte Carlo, Kiến trúc Sovereign Cloud & Phạm vi MVP Vòng 2)",
       "output": "Bản thảo Tiếng Việt Mục 5",
       "rubric": "Mục 5 (15đ)",
       "deadline": "24/12 (19:00)",
       "status": "todo",
       "note": "",
-      "updated_at": "2026-12-21T02:26:00+07:00"
+      "updated_at": "2026-12-21T20:42:00+07:00"
     },
     {
       "id": "T2-04",
@@ -53,7 +53,7 @@
       "deadline": "25/12 (23:00)",
       "status": "todo",
       "note": "",
-      "updated_at": "2026-12-21T02:26:00+07:00"
+      "updated_at": "2026-12-21T20:42:00+07:00"
     }
   ]
 }

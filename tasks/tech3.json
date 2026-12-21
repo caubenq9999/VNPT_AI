@@ -8,26 +8,26 @@
       "milestone": 1,
       "role": "Tech #3",
       "assignee": "Nguyễn Xuân Hoàng",
-      "title": "Dựng khung Web Prototype (React/Next.js) cho 4 màn hình: Audit/Fix & X-Ray, 3 gói Giá rẻ–Vừa–Cao, Biểu đồ Monte Carlo Win%/Profit, Daily Digest & Go/No-Go",
+      "title": "Dựng khung Web Prototype (React/Next.js) cho 4 màn hình: Audit/Fix & X-Ray, Market Benchmark + TCO Cost Optimizer + 3 gói giá, Biểu đồ Monte Carlo Win%/Profit, Daily Digest & Go/No-Go",
       "output": "Repo Frontend chạy local đủ 4 màn hình khung",
       "rubric": "Mục 5 (15đ)",
       "deadline": "22/12 (22:00)",
       "status": "todo",
       "note": "",
-      "updated_at": "2026-12-21T02:26:00+07:00"
+      "updated_at": "2026-12-21T20:42:00+07:00"
     },
     {
       "id": "T3-02",
       "milestone": 2,
       "role": "Tech #3",
       "assignee": "Nguyễn Xuân Hoàng",
-      "title": "Đổ dữ liệu thật (X-Ray, 3 gói giá, biểu đồ Win%/Profit, preview Daily Email) lên 4 màn hình Prototype bấm tương tác được; chụp bộ ảnh chèn Proposal",
+      "title": "Đổ dữ liệu thật (X-Ray, benchmark giá trúng thị trường, giá vốn trước/sau tối ưu TCO, 3 gói giá, Win%/Profit, preview Daily Email) lên 4 màn hình; chụp bộ ảnh chèn Proposal",
       "output": "Prototype bấm chạy mượt + 4–6 ảnh UI chất lượng cao",
       "rubric": "Mục 5 (15đ)",
       "deadline": "24/12 (19:00)",
       "status": "todo",
       "note": "",
-      "updated_at": "2026-12-21T02:26:00+07:00"
+      "updated_at": "2026-12-21T20:42:00+07:00"
     },
     {
       "id": "T3-03",
@@ -40,7 +40,7 @@
       "deadline": "25/12 (21:00)",
       "status": "todo",
       "note": "",
-      "updated_at": "2026-12-21T02:26:00+07:00"
+      "updated_at": "2026-12-21T20:42:00+07:00"
     }
   ]
 }

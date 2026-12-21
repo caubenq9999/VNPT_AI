@@ -9,7 +9,8 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 
 - [ ] **Bộ dữ liệu E-HSMT thật (Mẫu 4A CNTT) & Datasheet đa hãng** (`T1-01`)
   - *Đường dẫn dự kiến:* `data/ehsmt/`, `data/datasheets/`
-  - *Phân phối lịch sử e-GP tham chiếu Monte Carlo:* `data/egp_discount_dist.json`
+  - *Dữ liệu lịch sử 30–100 gói CNTT tương tự (Market Benchmarking):* `data/historical_bids_it.json`
+    - *Trường đề xuất:* `package_id`, `category` (switch/server/camera...), `budget_vnd`, `winning_price_vnd`, `discount_pct`, `num_bidders`, `procuring_entity`, `winner`, `bidders[]`, `award_date`, `source_url`.
   - *Ghi chú:* Chưa bàn giao.
 - [ ] **Schema JSON trích xuất E-HSMT có `page_number`** (`T1-01`)
   - *Đường dẫn dự kiến:* `data/samples/ehsmt_parsed.sample.json`
@@ -18,8 +19,9 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 - [ ] **Kết quả test API VNPT AI (`SmartReader`, `SmartBot`, `vnSocial`)** (`T1-02`)
   - *Đường dẫn dự kiến:* `ai_pipeline/api_smoke_test.md`
   - *Ghi chú:* Chờ khai mạc 22/12 để nhận API key/docs từ BTC.
-- [ ] **Output mẫu `Spec Fingerprint X-Ray` & tin thị trường cho Daily Digest** (`T1-03`)
-  - *Đường dẫn dự kiến:* `data/samples/xray_result.sample.json`, `data/samples/market_digest.sample.json`
+- [ ] **Output mẫu `Spec Fingerprint X-Ray`, `Market Benchmarking` & tin thị trường cho Daily Digest** (`T1-03`)
+  - *Đường dẫn dự kiến:* `data/samples/xray_result.sample.json`, `data/samples/market_benchmark.sample.json`, `data/samples/market_digest.sample.json`
+  - *Contract `market_benchmark` (Tech #1 → Tech #2 làm input Monte Carlo):* `segment`, `n_similar_bids`, `discount_mean`, `discount_std`, `bidders_mean`, `competitive_price_vnd`, `fallback_used` (true nếu dùng 7,29% toàn thị trường).
   - *Ghi chú:* Chưa bàn giao.
 
 ---
@@ -32,10 +34,14 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 - [ ] **API Endpoint & JSON output: Rule Engine Audit/Fix** (`T2-02`)
   - *Endpoint / file mẫu dự kiến:* `backend/samples/audit_result.sample.json`
   - *Ghi chú:* Chưa bàn giao.
+- [ ] **API Endpoint & JSON output: TCO Cost Optimizer** (`T2-02`)
+  - *Endpoint / file mẫu dự kiến:* `backend/samples/tco_optimization.sample.json`
+  - *Trường đề xuất:* `baseline_cost_vnd`, `optimized_cost_vnd`, `savings_vnd`, `items[]` (`boq_line`, `original_sku`, `alt_sku`, `supplier`, `device_cost`, `license_cost`, `warranty_cost`, `accessory_cost`, `meets_spec`, `catalog_page`).
+  - *Ghi chú:* Chưa bàn giao.
 - [ ] **API Endpoint & JSON output: Pareto 3 gói (Giá rẻ – Giá vừa – Giá cao)** (`T2-02`)
   - *Endpoint / file mẫu dự kiến:* `backend/samples/pareto_tiers.sample.json`
   - *Ghi chú:* Chưa bàn giao.
-- [ ] **API Endpoint & JSON output: Monte Carlo Simulator (`Win%` & `Expected Profit`)** (`T2-02`)
+- [ ] **API Endpoint & JSON output: Calibrated Monte Carlo (`Win%` & `Expected Profit`, input từ `market_benchmark`)** (`T2-02`)
   - *Endpoint / file mẫu dự kiến:* `backend/samples/montecarlo_result.sample.json`
   - *Ghi chú:* Chưa bàn giao.
 - [ ] **Template & ảnh mẫu Daily Email Digest** (`T2-02`)
@@ -74,3 +80,4 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 ## Nhật ký Cập nhật Gần đây (Append-only)
 
 - `2026-12-21`: Khởi tạo hệ thống Multi-Agent (`tasks/*.json`, `scripts/sync_tasks.py`, `TASKS.md`, `AGENTS.md`, `HANDOFF.md`).
+- `2026-12-21`: Nâng cấp Trụ cột 2 & 3 — thêm **Market Benchmarking** (Tech #1) và **TCO Cost Optimization** (Tech #2); Monte Carlo chuyển sang **Calibrated** theo phân khúc. Thêm đối thủ **Anovatech Bid Intelligence** vào phân tích cạnh tranh.

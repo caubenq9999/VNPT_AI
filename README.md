@@ -14,6 +14,8 @@
 
 **BidTrap Hunter** giúp doanh nghiệp đi đấu thầu trên Hệ thống mạng đấu thầu quốc gia (`muasamcong.mpi.gov.vn`) **tiếp cận nhiều gói thầu hơn và nâng cao tỷ lệ thắng thầu mà không cần tăng tương ứng nhân lực**.
 
+> **Ví dụ giá trị:** Thị trường đang cạnh tranh quanh **940 triệu**, giá vốn công ty **925 triệu** (lời 15 triệu). AI tìm cấu hình tương đương đạt 100% kỹ thuật với giá vốn **880 triệu** → chào **930 triệu**: rẻ hơn thị trường mà lời **50 triệu**.
+
 > **Nguyên tắc pháp lý cốt lõi:** *KHÔNG* làm "AI tự bịa / tự viết E-HSDT" (tránh vi phạm hành vi gian lận tại **Điều 16 Luật Đấu thầu**). Mọi đề xuất sửa lỗi và thay thế thiết bị đều đối chiếu từ Catalog thật, trích dẫn số trang gốc và yêu cầu kỹ sư phê duyệt (*Human-in-the-loop*).
 
 ---
@@ -23,8 +25,8 @@
 | # | Trụ cột | Giải quyết vấn đề gì? |
 |---|---|---|
 | **1** | **Audit/Fix & Spec Fingerprint X-Ray** | Chấm thử **2 chiều** (`E-HSMT` vs `E-HSDT nháp`, Catalog, Bảo lãnh, Webform) bằng **Rule Engine Python tất định 100%**. Phát hiện hành vi **cài cắm thông số hãng ẩn** (Khoản 3 Điều 44 & NĐ 214/2025) và tự soạn công văn yêu cầu làm rõ. |
-| **2** | **Pareto / NSGA-II 3-Tier Optimizer** | Tối ưu đa mục tiêu trên BoQ + Kho Catalog & Giá vốn nội bộ (*Sovereign Vault*) để sinh **3 cấu hình đều đạt 100% kỹ thuật**: **Giá rẻ (Tấn công)** · **Giá vừa (Cân bằng)** · **Giá cao (An toàn tuyệt đối)**. |
-| **3** | **Monte Carlo Competitor Simulator** | Dựa trên lý thuyết trò chơi *First-Price Sealed-Bid Auction* và phân phối tỷ lệ tiết kiệm lịch sử công khai trên e-GP (TB 2025: `7,29%`), giả lập **1.000–10.000 kịch bản đối thủ** để xuất biểu đồ **`Win%`** & **`Expected Profit`**. |
+| **2** | **TCO Cost Optimization + Pareto 3-Tier** | Tối ưu **giá vốn nội bộ** (thiết bị tương đương, nhà cung cấp khác, license, bảo hành, phụ kiện) từ Kho Catalog (*Sovereign Vault*) mà vẫn đạt 100% kỹ thuật, rồi sinh **3 cấu hình**: **Giá rẻ (Tấn công)** · **Giá vừa (Cân bằng)** · **Giá cao (An toàn tuyệt đối)**. |
+| **3** | **Market Benchmarking + Calibrated Monte Carlo** | Phân tích **giá trúng, mức giảm giá & hành vi bỏ giá** của các gói tương tự trong lịch sử e-GP để hiệu chỉnh phân phối đối thủ theo phân khúc (chỉ fallback `7,29%` khi thiếu dữ liệu), rồi giả lập **1.000–10.000 kịch bản** (*First-Price Sealed-Bid Auction*) → **`Win%`** & **`Expected Profit`**. |
 | **4** | **Daily Tender Digest & Addendum Watch** | Quét văn bản sửa đổi E-HSMT (*Addendum Diff*), tin thị trường & rủi ro uy tín chủ đầu tư qua `vnSocial`, gửi báo cáo **Email hằng ngày** + cảnh báo khẩn **OTT `vnFace`**. |
 
 ---
@@ -44,8 +46,9 @@ E-HSMT (PDF/Scan/Webform) + Catalog nội bộ + E-HSDT nháp
         │
         ├──► Python Rule Engine (Exact-Match 100%: bảo lãnh, toán học, Webform–PDF)
         ├──► Spec Fingerprint X-Ray (Vector DB Datasheet đa hãng)
-        ├──► Pareto / NSGA-II Optimizer (3 gói: Giá rẻ / Giá vừa / Giá cao)
-        └──► NumPy Monte Carlo Engine (Win% & Expected Profit)
+        ├──► Market Benchmarking (Historical Bids DB: giá trúng, % giảm, đối thủ)
+        ├──► TCO Cost Optimizer → Pareto / NSGA-II (3 gói: Giá rẻ / Giá vừa / Giá cao)
+        └──► Calibrated Monte Carlo Engine (Win% & Expected Profit)
         │
         ▼
   [SmartUX] Dashboard theo vai trò (Kỹ sư thầu vs. Giám đốc Go/No-Go)
@@ -59,8 +62,8 @@ E-HSMT (PDF/Scan/Webform) + Catalog nội bộ + E-HSDT nháp
 
 | Mã vai | Thành viên | Phụ trách chính |
 |---|---|---|
-| **Tech #1** | **Nguyễn Gia Huy** | AI / Data (`Spec Fingerprint X-Ray`, VNPT AI APIs, Market Digest) |
-| **Tech #2** | **Khúc Thế Hồng Phong** | Backend / Thuật toán (`Rule Engine`, `Pareto`, `Monte Carlo`, Daily Email, Kiến trúc) |
+| **Tech #1** | **Nguyễn Gia Huy** | AI / Data (`Spec Fingerprint X-Ray`, `Market Benchmarking`, VNPT AI APIs, Market Digest) |
+| **Tech #2** | **Khúc Thế Hồng Phong** | Backend / Thuật toán (`Rule Engine`, `TCO Cost Optimizer`, `Pareto`, `Calibrated Monte Carlo`, Daily Email, Kiến trúc) |
 | **Tech #3** | **Nguyễn Xuân Hoàng** | Frontend / Prototype (4 màn hình tương tác, Slide & Video demo) |
 | **Tech #4** | **Nguyễn Xuân Huy** | Lead / Proposal & Business (Đăng ký, Khảo sát, Proposal song ngữ Việt–Anh) |
 
