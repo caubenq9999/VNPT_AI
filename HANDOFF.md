@@ -66,8 +66,8 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 
 ## 4. Tech #4 (Nguyễn Xuân Huy) → Cả team
 
-- [ ] **Xác nhận đăng ký đội thi thành công** (`S-01`)
-  - *Ghi chú:* Chưa bàn giao.
+- [x] **Xác nhận đăng ký đội thi thành công** (`S-01`)
+  - *Ghi chú:* Người dùng xác nhận đã đăng ký thành công; chưa lưu ảnh/email xác nhận trong repo.
 - [ ] **Link mini-survey 5 câu & Outline chốt cứng 6 phần Proposal** (`T4-01`)
   - *Đường dẫn dự kiến:* `docs/proposal/OUTLINE.md`
   - *Ghi chú:* Chưa bàn giao.
@@ -83,3 +83,5 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 - `2026-12-21`: Nâng cấp Trụ cột 2 & 3 — thêm **Market Benchmarking** (Tech #1) và **TCO Cost Optimization** (Tech #2); Monte Carlo chuyển sang **Calibrated** theo phân khúc. Thêm đối thủ **Anovatech Bid Intelligence** vào phân tích cạnh tranh.
 - `2026-12-21 21:11 GMT+7` · Tech #3 bàn giao T3-01 trong `frontend/` với bốn màn hình React và kịch bản kiểm tra tại `frontend/README.md`.
 - `2026-12-22` · Tech #4: Soạn mini-survey 5 câu tại `docs/proposal/SURVEY.md`; chưa tạo form, chưa gửi và chưa có phản hồi. T4-01 còn cần link khảo sát, tổng hợp nguồn và outline.
+- `2026-12-22` · Tech #4: Mini-survey đã xuất bản tại https://tally.so/r/Eq0Wrq và đã đăng trong group Đấu thầu Online. Đang chờ phản hồi; T4-01 còn cần tổng hợp nguồn và chốt outline 6 phần.
+- `2026-12-22` · Cả team: Người dùng xác nhận đăng ký đội thi thành công; chưa lưu ảnh/email xác nhận trong repo.
