@@ -5,7 +5,7 @@
 > ```bash
 > python scripts/sync_tasks.py set T1-01 done --note "Đã tải 3 E-HSMT + 25 Datasheet"
 > ```
-> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-22T18:29:30+07:00`)*
+> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-22T18:31:50+07:00`)*
 
 ---
 
@@ -32,7 +32,7 @@
 
 | Done | ID | Người làm | Đầu việc | Output bàn giao | Điểm | Deadline | Trạng thái | Ghi chú |
 |:---:|:---:|---|---|---|---|---|---|---|
-| [x] | **`S-01`** | Cả team | Chốt tên đội, tên dự án (BidTrap Hunter), phân vai 4 Tech & nộp Form đăng ký trên web BTC | Ảnh/email xác nhận đăng ký thành công | Điều kiện dự thi | `21/12 (20:00)` | ✅ Hoàn thành | Người dùng xác nhận đã đăng ký thành công; chưa lưu ảnh/email xác nhận trong repo. |
+| [x] | **`S-01`** | Cả team | Chốt tên đội, tên dự án (BidTrap Hunter), phân vai 4 Tech & nộp Form đăng ký trên web BTC | Ảnh/email xác nhận đăng ký thành công | Điều kiện dự thi | `21/12 (20:00)` | ✅ Hoàn thành | Đã xem ảnh email BTC cấp tài khoản nộp bài; không lưu thông tin đăng nhập trong repo. |
 | [ ] | **`T1-01`** | Nguyễn Gia Huy | Tải 2–3 bộ E-HSMT CNTT thật (Mẫu 4A), 20–30 Datasheet đa hãng & bộ dữ liệu lịch sử 30–100 gói thầu CNTT tương tự (giá gói, giá trúng, % giảm, số nhà thầu, chủ đầu tư, nhà thầu trúng) trên muasamcong | data/ehsmt/, data/datasheets/, data/historical_bids_it.json + JSON trích xuất có giữ page_number | Mục 4 & 6 (35đ) | `22/12 (18:00)` | ⬜ Chưa làm | — |
 | [ ] | **`T1-02`** | Nguyễn Gia Huy | Ngày 22/12 (Khai mạc): Nhận tài liệu API từ BTC, test gọi thật SmartReader, SmartBot & vnSocial | Log test API VNPT AI chạy thành công | Mục 4 (25đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
 | [ ] | **`T2-01`** | Khúc Thế Hồng Phong | Thiết kế Rule Engine Audit/Fix, TCO Cost Schema (giá thiết bị, nhà cung cấp/chiết khấu, license, bảo hành, phụ kiện), Pareto 3 mức giá, Calibrated Monte Carlo (input từ Market Benchmarking) & Daily Email; vẽ 3 sơ đồ kiến trúc | 3 sơ đồ PNG (Sovereign Cloud, Hybrid + Monte Carlo Flow, User Flow) | Mục 5 (15đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
