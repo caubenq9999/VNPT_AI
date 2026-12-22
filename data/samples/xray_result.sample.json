@@ -1,0 +1,2749 @@
+{
+  "schema_version": "1.0",
+  "generated_by": "ai_pipeline/xray_engine.py",
+  "index_stats": {
+    "total_datasheets": 32,
+    "total_vendors": 10,
+    "total_indexed_pages": 494,
+    "vendors": [
+      "APC (Schneider)",
+      "Axis",
+      "Cisco",
+      "Dahua",
+      "Fortinet",
+      "Juniper",
+      "Lenovo",
+      "Synology",
+      "TP-Link",
+      "Ubiquiti"
+    ]
+  },
+  "summary": {
+    "analyzed_requirements": 45,
+    "high_lock_in_flags": 0,
+    "medium_review_flags": 3,
+    "page_citation_grounding_pct": 100.0
+  },
+  "bt_2026_018_demo_evidence": [
+    {
+      "id": "KT-01",
+      "vendor": "Cisco",
+      "model_baseline": "C1300-24P-4G (195W — KHÔNG ĐẠT >= 250W)",
+      "model_compliant_alt": "C1300-24FP-4G (375W — ĐẠT >= 250W)",
+      "source_file": "cisco_cat1300_hi.pdf",
+      "page_number": 9,
+      "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+      "verified_in_pdf": true,
+      "note": "Trang 9 bảng PoE ghi 375W; trang 15 bảng ordering ghi 370W — minh chứng giá trị HITL đối chiếu gốc."
+    },
+    {
+      "id": "ALT-UBNT",
+      "vendor": "Ubiquiti",
+      "model_compliant_alt": "UniFi Switch Pro 24 PoE (400W PoE budget)",
+      "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+      "page_number": 2,
+      "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+      "verified_in_pdf": true
+    },
+    {
+      "id": "ALT-TPLINK",
+      "vendor": "TP-Link",
+      "model_compliant_alt": "Omada TL-SG2428P (24-Port PoE+, 250W budget)",
+      "source_file": "tplink_tl_sg2428p_smart.pdf",
+      "page_number": 9,
+      "source_url": "https://static.tp-link.com/2020/202008/20200828/SDN%20Smart%20Switch_T16.pdf",
+      "verified_in_pdf": true
+    }
+  ],
+  "findings": [
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "requirement_text": "+ Hỗ trợ tối thiểu 8 cổng 2.5G 60W PoE++",
+      "active_signals": [
+        "poe",
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 6,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "requirement_text": "+ Hỗ trợ tối thiểu 16 cổng 2.5G 30W PoE+",
+      "active_signals": [
+        "poe",
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 6,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "requirement_text": "735W khi chạy 01 nguồn. Hỗ trợ tối thiểu 90W mỗi cổng và IEEE",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 6,
+      "requirement_text": "phải đạt mức tối thiểu 24 Gbps.",
+      "active_signals": [
+        "switching_gbps"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 5,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR550",
+          "source_file": "lenovo_thinksystem_sr550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1046.pdf",
+          "page_number": 51,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "requirement_text": "+ Tổng công suất cấp nguồn tối thiểu 740W. Hỗ trợ cấp nguồn",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 11,
+      "requirement_text": "Gbps, xếp chồng tối thiểu 1,880 Gbps",
+      "active_signals": [
+        "switching_gbps"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 5,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR550",
+          "source_file": "lenovo_thinksystem_sr550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1046.pdf",
+          "page_number": 51,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "requirement_text": "+ Tổng công suất cấp nguồn tối thiểu 1835W khi chạy 02 nguồn,",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "requirement_text": "+ Có sẵn tối thiểu 16 module thu phát quang tốc độ 10Gbps",
+      "active_signals": [
+        "sfp_plus",
+        "switching_gbps"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 4,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 10,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem DE2000H Storage",
+          "source_file": "lenovo_thinksystem_de2000h.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp0881.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "requirement_text": "đồng RJ45 tốc độ 10Gbps (10GBASE-T), yêu cầu đảm bảo tương",
+      "active_signals": [
+        "sfp_plus",
+        "switching_gbps"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 4,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 10,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem DE2000H Storage",
+          "source_file": "lenovo_thinksystem_de2000h.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp0881.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 2,
+      "requirement_text": "- Yêu cầu cấp nguồn: Nguồn cấp và ngân sách PoE phải bảo đảm",
+      "active_signals": [
+        "poe"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 7,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Protect G5 Bullet",
+          "source_file": "ubiquiti_unifi_g5_bullet.pdf",
+          "source_url": "https://dl.ui.com/ds/uvc-g5-bullet_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem ST550",
+          "source_file": "lenovo_thinksystem_st550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1055.pdf",
+          "page_number": 92,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 1,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P3265-LV",
+          "source_file": "axis_p3265_lv.pdf",
+          "source_url": "https://www.axis.com/dam/public/c2/b5/07/datasheet-axis-p3265-lve-dome-camera-en-US-363067.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 2,
+      "requirement_text": "chào; nhà thầu nêu công suất đặt trước, chuẩn PoE và phương án",
+      "active_signals": [
+        "poe"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 7,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Protect G5 Bullet",
+          "source_file": "ubiquiti_unifi_g5_bullet.pdf",
+          "source_url": "https://dl.ui.com/ds/uvc-g5-bullet_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem ST550",
+          "source_file": "lenovo_thinksystem_st550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1055.pdf",
+          "page_number": 92,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 1,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P3265-LV",
+          "source_file": "axis_p3265_lv.pdf",
+          "source_url": "https://www.axis.com/dam/public/c2/b5/07/datasheet-axis-p3265-lve-dome-camera-en-US-363067.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 3,
+      "requirement_text": "- Hỗ trợ 802.11ax trên băng tần 6 GHz đối với radio/băng tần",
+      "active_signals": [
+        "wifi6"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 2,
+      "lock_in_risk": "medium_review",
+      "risk_reason": "Chỉ 2 hãng đạt ≥80% — khuyến nghị kỹ sư kiểm tra tính mở của tiêu chí.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi U6 Pro AP",
+          "source_file": "ubiquiti_unifi_u6_pro.pdf",
+          "source_url": "https://dl.ui.com/ds/u6-pro_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "wifi6"
+          ]
+        },
+        {
+          "vendor": "TP-Link",
+          "model_family": "Omada TL-SG2428P PoE+",
+          "source_file": "tplink_tl_sg2428p_smart.pdf",
+          "source_url": "https://static.tp-link.com/2020/202008/20200828/SDN%20Smart%20Switch_T16.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "wifi6"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 5,
+      "requirement_text": "- Nguồn cấp và ngân sách PoE phải bảo đảm thiết bị hoạt động",
+      "active_signals": [
+        "poe"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 7,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Protect G5 Bullet",
+          "source_file": "ubiquiti_unifi_g5_bullet.pdf",
+          "source_url": "https://dl.ui.com/ds/uvc-g5-bullet_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem ST550",
+          "source_file": "lenovo_thinksystem_st550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1055.pdf",
+          "page_number": 92,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 1,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P3265-LV",
+          "source_file": "axis_p3265_lv.pdf",
+          "source_url": "https://www.axis.com/dam/public/c2/b5/07/datasheet-axis-p3265-lve-dome-camera-en-US-363067.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 5,
+      "requirement_text": "nêu công suất đặt trước, chuẩn PoE và phương án cấp nguồn.",
+      "active_signals": [
+        "poe"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 7,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Protect G5 Bullet",
+          "source_file": "ubiquiti_unifi_g5_bullet.pdf",
+          "source_url": "https://dl.ui.com/ds/uvc-g5-bullet_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem ST550",
+          "source_file": "lenovo_thinksystem_st550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1055.pdf",
+          "page_number": 92,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 1,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P3265-LV",
+          "source_file": "axis_p3265_lv.pdf",
+          "source_url": "https://www.axis.com/dam/public/c2/b5/07/datasheet-axis-p3265-lve-dome-camera-en-US-363067.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 5,
+      "requirement_text": "cả chuẩn 802.11ax trên băng tần 6 GHz) và đảm bảo tính tương",
+      "active_signals": [
+        "wifi6"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 2,
+      "lock_in_risk": "medium_review",
+      "risk_reason": "Chỉ 2 hãng đạt ≥80% — khuyến nghị kỹ sư kiểm tra tính mở của tiêu chí.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi U6 Pro AP",
+          "source_file": "ubiquiti_unifi_u6_pro.pdf",
+          "source_url": "https://dl.ui.com/ds/u6-pro_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "wifi6"
+          ]
+        },
+        {
+          "vendor": "TP-Link",
+          "model_family": "Omada TL-SG2428P PoE+",
+          "source_file": "tplink_tl_sg2428p_smart.pdf",
+          "source_url": "https://static.tp-link.com/2020/202008/20200828/SDN%20Smart%20Switch_T16.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "wifi6"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 7,
+      "requirement_text": "- Hỗ trợ 802.11ax trên băng tần 6 GHz đối với radio/băng tần",
+      "active_signals": [
+        "wifi6"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 2,
+      "lock_in_risk": "medium_review",
+      "risk_reason": "Chỉ 2 hãng đạt ≥80% — khuyến nghị kỹ sư kiểm tra tính mở của tiêu chí.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi U6 Pro AP",
+          "source_file": "ubiquiti_unifi_u6_pro.pdf",
+          "source_url": "https://dl.ui.com/ds/u6-pro_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "wifi6"
+          ]
+        },
+        {
+          "vendor": "TP-Link",
+          "model_family": "Omada TL-SG2428P PoE+",
+          "source_file": "tplink_tl_sg2428p_smart.pdf",
+          "source_url": "https://static.tp-link.com/2020/202008/20200828/SDN%20Smart%20Switch_T16.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "wifi6"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "requirement_text": "+ Hỗ trợ cấp nguồn PoE theo chuẩn IEEE 802.3af/802.3at; và hỗ",
+      "active_signals": [
+        "poe"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 7,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Protect G5 Bullet",
+          "source_file": "ubiquiti_unifi_g5_bullet.pdf",
+          "source_url": "https://dl.ui.com/ds/uvc-g5-bullet_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem ST550",
+          "source_file": "lenovo_thinksystem_st550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1055.pdf",
+          "page_number": 92,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 1,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P3265-LV",
+          "source_file": "axis_p3265_lv.pdf",
+          "source_url": "https://www.axis.com/dam/public/c2/b5/07/datasheet-axis-p3265-lve-dome-camera-en-US-363067.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "requirement_text": "trợ IEEE 802.3bt Type 3 hoặc tương đương",
+      "active_signals": [
+        "poe"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 7,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Protect G5 Bullet",
+          "source_file": "ubiquiti_unifi_g5_bullet.pdf",
+          "source_url": "https://dl.ui.com/ds/uvc-g5-bullet_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem ST550",
+          "source_file": "lenovo_thinksystem_st550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1055.pdf",
+          "page_number": 92,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 1,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P3265-LV",
+          "source_file": "axis_p3265_lv.pdf",
+          "source_url": "https://www.axis.com/dam/public/c2/b5/07/datasheet-axis-p3265-lve-dome-camera-en-US-363067.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "requirement_text": "+ Hỗ trợ cấp nguồn PoE theo chuẩn IEEE 802.3af/802.3at; và hỗ",
+      "active_signals": [
+        "poe"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 7,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Protect G5 Bullet",
+          "source_file": "ubiquiti_unifi_g5_bullet.pdf",
+          "source_url": "https://dl.ui.com/ds/uvc-g5-bullet_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem ST550",
+          "source_file": "lenovo_thinksystem_st550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1055.pdf",
+          "page_number": 92,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 1,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P3265-LV",
+          "source_file": "axis_p3265_lv.pdf",
+          "source_url": "https://www.axis.com/dam/public/c2/b5/07/datasheet-axis-p3265-lve-dome-camera-en-US-363067.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "requirement_text": "trợ IEEE 802.3bt (Type 3/Type 4) hoặc tương đương",
+      "active_signals": [
+        "poe"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 7,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Protect G5 Bullet",
+          "source_file": "ubiquiti_unifi_g5_bullet.pdf",
+          "source_url": "https://dl.ui.com/ds/uvc-g5-bullet_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem ST550",
+          "source_file": "lenovo_thinksystem_st550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1055.pdf",
+          "page_number": 92,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 1,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P3265-LV",
+          "source_file": "axis_p3265_lv.pdf",
+          "source_url": "https://www.axis.com/dam/public/c2/b5/07/datasheet-axis-p3265-lve-dome-camera-en-US-363067.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "requirement_text": "802.3bt Type 4 trên tối thiểu 21 ports",
+      "active_signals": [
+        "poe"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 7,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Protect G5 Bullet",
+          "source_file": "ubiquiti_unifi_g5_bullet.pdf",
+          "source_url": "https://dl.ui.com/ds/uvc-g5-bullet_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem ST550",
+          "source_file": "lenovo_thinksystem_st550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1055.pdf",
+          "page_number": 92,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 1,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P3265-LV",
+          "source_file": "axis_p3265_lv.pdf",
+          "source_url": "https://www.axis.com/dam/public/c2/b5/07/datasheet-axis-p3265-lve-dome-camera-en-US-363067.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "requirement_text": "+ Có sẵn tối thiểu 24 ports hỗ trợ IEEE 802.3bt (Type 3/Type 4),",
+      "active_signals": [
+        "poe",
+        "ports_24"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 3,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 12,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "ports_24"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 11,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "ports_24"
+          ]
+        },
+        {
+          "vendor": "TP-Link",
+          "model_family": "Omada TL-SG2428P PoE+",
+          "source_file": "tplink_tl_sg2428p_smart.pdf",
+          "source_url": "https://static.tp-link.com/2020/202008/20200828/SDN%20Smart%20Switch_T16.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "ports_24"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Protect G5 Bullet",
+          "source_file": "ubiquiti_unifi_g5_bullet.pdf",
+          "source_url": "https://dl.ui.com/ds/uvc-g5-bullet_ds.pdf",
+          "page_number": 2,
+          "match_pct": 50.0,
+          "matched_features": [
+            "poe"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "requirement_text": "+ Có sẵn tối thiểu 8 x 10G/25G, Network Module SFP+/SFP28",
+      "active_signals": [
+        "sfp_plus"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 5,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR550",
+          "source_file": "lenovo_thinksystem_sr550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1046.pdf",
+          "page_number": 8,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus"
+          ]
+        },
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 10,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600552382",
+      "ehsmt_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "requirement_text": "(SFP+), yêu cầu đảm bảo tương thích hoạt động 100% với thiết",
+      "active_signals": [
+        "sfp_plus"
+      ],
+      "top_vendor": "Ubiquiti",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 5,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR550",
+          "source_file": "lenovo_thinksystem_sr550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1046.pdf",
+          "page_number": 8,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus"
+          ]
+        },
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 10,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600615415",
+      "ehsmt_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "requirement_text": "24 cổng 10/100/1000 Base-T; 04 cổng",
+      "active_signals": [
+        "ports_24"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 3,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 12,
+          "match_pct": 100.0,
+          "matched_features": [
+            "ports_24"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 11,
+          "match_pct": 100.0,
+          "matched_features": [
+            "ports_24"
+          ]
+        },
+        {
+          "vendor": "TP-Link",
+          "model_family": "Omada TL-SG2428P PoE+",
+          "source_file": "tplink_tl_sg2428p_smart.pdf",
+          "source_url": "https://static.tp-link.com/2020/202008/20200828/SDN%20Smart%20Switch_T16.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "ports_24"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600615415",
+      "ehsmt_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "requirement_text": "Capacity): 128 Gbps; Tốc độ chuyển tiếp gói",
+      "active_signals": [
+        "switching_gbps"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 5,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR550",
+          "source_file": "lenovo_thinksystem_sr550.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp1046.pdf",
+          "page_number": 51,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "switching_gbps"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 15,
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 16,
+      "requirement_text": "- Công suất PoE: Cổng 1–8 ≤ 30 W, tổng công suất ≤ 60 W.",
+      "active_signals": [
+        "poe",
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 6,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 17,
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 18,
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "active_signals": [
+        "sfp_plus",
+        "switching_gbps"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 4,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 10,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem DE2000H Storage",
+          "source_file": "lenovo_thinksystem_de2000h.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp0881.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 32,
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 34,
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 35,
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "active_signals": [
+        "sfp_plus",
+        "switching_gbps"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 4,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 10,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem DE2000H Storage",
+          "source_file": "lenovo_thinksystem_de2000h.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp0881.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 48,
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 50,
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 51,
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "active_signals": [
+        "sfp_plus",
+        "switching_gbps"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 4,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 10,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem DE2000H Storage",
+          "source_file": "lenovo_thinksystem_de2000h.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp0881.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 64,
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 66,
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 67,
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "active_signals": [
+        "sfp_plus",
+        "switching_gbps"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 4,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 10,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem DE2000H Storage",
+          "source_file": "lenovo_thinksystem_de2000h.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp0881.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 80,
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 81,
+      "requirement_text": "- Công suất PoE: Cổng 1–8 ≤ 30 W, tổng công suất ≤ 60 W.",
+      "active_signals": [
+        "poe",
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 6,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 82,
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 84,
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "active_signals": [
+        "sfp_plus",
+        "switching_gbps"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 4,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 10,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem DE2000H Storage",
+          "source_file": "lenovo_thinksystem_de2000h.pdf",
+          "source_url": "https://lenovopress.lenovo.com/lp0881.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 6,
+          "match_pct": 100.0,
+          "matched_features": [
+            "sfp_plus",
+            "switching_gbps"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 97,
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "active_signals": [
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 8,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiGate / FortiWiFi 60F Series",
+          "source_file": "fortinet_fortigate_60f.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortigate-fortiwifi-60f-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Lenovo",
+          "model_family": "ThinkSystem SR650 V4",
+          "source_file": "lenovo_thinksystem_sr650_v4.pdf",
+          "source_url": "https://lenovopress.lenovo.com/ds0194.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "power_budget_w"
+          ]
+        }
+      ]
+    },
+    {
+      "package_id": "IB2600630190",
+      "ehsmt_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 98,
+      "requirement_text": "- Công suất PoE: Cổng 1–8 ≤ 30 W, tổng công suất ≤ 60 W.",
+      "active_signals": [
+        "poe",
+        "power_budget_w"
+      ],
+      "top_vendor": "Fortinet",
+      "top_match_pct": 100.0,
+      "num_vendors_ge_80pct": 6,
+      "lock_in_risk": "low",
+      "risk_reason": "Nhiều hãng đáp ứng hoặc không đủ tín hiệu đặc thù.",
+      "vendor_matches": [
+        {
+          "vendor": "Fortinet",
+          "model_family": "FortiSwitch Secure Access Series",
+          "source_file": "fortinet_fortiswitch_secure_access.pdf",
+          "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiswitch-secure-access-series.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Ubiquiti",
+          "model_family": "UniFi Switch Pro 24 PoE",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "page_number": 2,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Axis",
+          "model_family": "AXIS P1465-LE",
+          "source_file": "axis_p1465_le.pdf",
+          "source_url": "https://www.axis.com/dam/public/26/c9/db/datasheet-axis-p1465-le-bullet-camera-en-US-388270.pdf",
+          "page_number": 3,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "model_family": "Catalyst 1300 Series (Cisco)",
+          "source_file": "cisco_cat1300_hi.pdf",
+          "source_url": "https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4841-discussions-online-chat-support/1057/1/00_04%20CISCO%20Catalyst%20C1300%20Network%20Switch.pdf",
+          "page_number": 9,
+          "match_pct": 100.0,
+          "matched_features": [
+            "poe",
+            "power_budget_w"
+          ]
+        }
+      ]
+    }
+  ],
+  "clarification_letter_template_vi": "Kính gửi Bên mời thầu,\nCăn cứ Khoản 3 Điều 44 Luật Đấu thầu số 22/2023/QH15 (sửa đổi, bổ sung bởi Luật số 90/2025/QH15) và Nghị định số 214/2025/NĐ-CP, qua đối chiếu tài liệu kỹ thuật gốc của các hãng sản xuất, chúng tôi nhận thấy một số tiêu chí tại Chương V (được trích dẫn số trang đính kèm) có mức độ tương thích tập trung cao vào một dòng sản phẩm cụ thể. Kính đề nghị Quý Bên mời thầu xem xét làm rõ/chấp thuận các thông số tương đương để đảm bảo cạnh tranh công bằng và hiệu quả kinh tế.",
+  "hitl_disclaimer": "Kết quả X-Ray chỉ nhằm mục đích hỗ trợ kỹ sư thầu rà soát (Human-in-the-loop), KHÔNG tự động sinh hoặc nộp hồ sơ."
+}

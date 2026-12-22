@@ -1,0 +1,794 @@
+[
+  {
+    "package_id": "DC2600212377-00",
+    "package_name": "Mua sắm, thay thế Switch và Bộ cấp nguồn camera thuộc Hệ thống camera giám sát công vụ tại Chi cục Hải quan khu vực III năm 2026",
+    "category": "it_bundle",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 298451520,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Chi cục Hải quan khu vực III",
+    "winner": "CÔNG TY CỔ PHẦN CÔNG NGHỆ TỰ ĐỘNG HÓA VÀ TRÍ TUỆ NHÂN TẠO B&C",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN CÔNG NGHỆ TỰ ĐỘNG HÓA VÀ TRÍ TUỆ NHÂN TẠO B&C"
+    ],
+    "award_date": "2026-12-16",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600212377&notifyId=DC2600212377&inputResultId=d79fdecb-bed3-48a6-aa85-c0ed2b9a12e1&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600212377&planNo=PL2600456463&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "DC2600188361-00",
+    "package_name": "Cung cấp Switch cho hệ thống camera tại Đài KSKL Đồng Hới hỏng do sét đánh",
+    "category": "it_bundle",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 58960000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "CÔNG TY QUẢN LÝ BAY MIỀN BẮC - CHI NHÁNH TỔNG CÔNG TY QUẢN LÝ BAY VIỆT NAM - CÔNG TY TNHH",
+    "winner": "CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ PHÚC LÂM",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN THƯƠNG MẠI VÀ DỊCH VỤ PHÚC LÂM"
+    ],
+    "award_date": "2026-12-15",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600188361&notifyId=DC2600188361&inputResultId=c644c2a8-a77b-4d3a-9c2a-8197ab53cedb&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600188361&planNo=PL2600435969&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "IB2600635037-00",
+    "package_name": "Mua sắm thiết bị hạ tầng mạng (switch, tủ Rack) phục vụ kết nối đường truyền bảo mật đến máy tính Phần mềm QLVBĐH cho các Phòng thuộc Công an tỉnh Lạng Sơn",
+    "category": "switch_network",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 345800000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Công an tỉnh Lạng Sơn",
+    "winner": "CÔNG TY TNHH VIỄN THÔNG HẬU GIANG LẠNG SƠN",
+    "bidders": [
+      "CÔNG TY TNHH VIỄN THÔNG HẬU GIANG LẠNG SƠN"
+    ],
+    "award_date": "2026-06-10",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=IB2600635037&notifyId=IB2600635037&inputResultId=c49f351f-d402-4975-a36a-376a0a242f4c&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600635037&planNo=PL2600456447&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "IB2600634996-00",
+    "package_name": "Mua sắm thiết bị hạ tầng mạng (switch) phục vụ kết nối đường truyền bảo mật đến máy tính Phần mềm QLVBĐH cho Công an các xã, phường, đồn thuộc tỉnh Lạng Sơn",
+    "category": "switch_network",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 363000000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Công an tỉnh Lạng Sơn",
+    "winner": "CÔNG TY TNHH VIỄN THÔNG HẬU GIANG LẠNG SƠN",
+    "bidders": [
+      "CÔNG TY TNHH VIỄN THÔNG HẬU GIANG LẠNG SƠN"
+    ],
+    "award_date": "2026-08-05",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=IB2600634996&notifyId=IB2600634996&inputResultId=42477e84-1a58-4728-8cc5-a103fea94e83&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600634996&planNo=PL2600456264&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "DC2600153483-00",
+    "package_name": "Cung cấp 02 thiết bị switch tầng cung cấp mạng Lan, mạng Internet đến người dùng tại tầng 4, tầng 5 bị hỏng",
+    "category": "switch_network",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 405045360,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Văn phòng Thanh tra Chính phủ",
+    "winner": "CÔNG TY TNHH MỘT THÀNH VIÊN ỨNG DỤNG KỸ THUẬT VÀ SẢN XUẤT",
+    "bidders": [
+      "CÔNG TY TNHH MỘT THÀNH VIÊN ỨNG DỤNG KỸ THUẬT VÀ SẢN XUẤT"
+    ],
+    "award_date": "2026-11-30",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600153483&notifyId=DC2600153483&inputResultId=274ac8d9-e1f4-43e5-81c0-d06e6ca6bfda&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600153483&planNo=PL2600398479&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "IB2600615415-01",
+    "package_name": "Mua sắm Switch thiết bị chuyển mạch và dịch vụ lắp đặt, cấu hình",
+    "category": "switch_network",
+    "bid_form": "CHCT",
+    "budget_vnd": 2672306640,
+    "winning_price_vnd": 2664450000,
+    "discount_pct": 0.29,
+    "num_bidders": 3,
+    "procuring_entity": "Công an tp Đà Nẵng",
+    "winner": "CÔNG TY TNHH CÔNG NGHỆ XANH",
+    "bidders": [
+      "CÔNG TY TNHH CÔNG NGHỆ XANH"
+    ],
+    "award_date": "2026-12-15",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=5bf1e37b-5360-43d5-86cf-5910d88be6e4&notifyId=5bf1e37b-5360-43d5-86cf-5910d88be6e4&inputResultId=90076ae7-0298-40f6-ba02-1dd010b6a0a9&bidOpenId=0b8da4d4-d4c5-4425-8d2e-b1e4a310b3df&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600615415&planNo=PL2600413358&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600614394-00",
+    "package_name": "Cung cấp, lắp đặt, hiệu chỉnh, kết nối các bộ giám sát ắc quy online và các thiết bị Switch",
+    "category": "switch_network",
+    "bid_form": "DTRR",
+    "budget_vnd": 2231577875,
+    "winning_price_vnd": 2087030880,
+    "discount_pct": 6.48,
+    "num_bidders": 2,
+    "procuring_entity": "CÔNG TY ĐIỆN LỰC ĐIỆN BIÊN - CHI NHÁNH TỔNG CÔNG TY ĐIỆN LỰC MIỀN BẮC",
+    "winner": "CÔNG TY CỔ PHẦN CÔNG NGHỆ NHẤT NAM",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN CÔNG NGHỆ NHẤT NAM"
+    ],
+    "award_date": "2026-12-18",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=d629cf6f-6e9e-4050-8b67-b9896de04bf3&notifyId=d629cf6f-6e9e-4050-8b67-b9896de04bf3&inputResultId=116f393a-708f-4629-9e0c-ff34ea980cf7&bidOpenId=169d4015-d0ba-4a6f-a946-1fbfd58a72b7&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600614394&planNo=PL2600413336&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "IB2600603873-00",
+    "package_name": "Đầu tư thay thế các thiết bị Switch liên tỉnh mạng IT tại các Trạm lặp để đảm bảo sự an toàn ổn định cho hệ thống mạng WAN đường trục EVNSPC",
+    "category": "switch_network",
+    "bid_form": "DTRR",
+    "budget_vnd": 17407926000,
+    "winning_price_vnd": 16885575360,
+    "discount_pct": 3.0,
+    "num_bidders": 2,
+    "procuring_entity": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN NAM TNHH",
+    "winner": "CÔNG TY CỔ PHẦN GIẢI PHÁP CÔNG NGHỆ NETLINE",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN GIẢI PHÁP CÔNG NGHỆ NETLINE"
+    ],
+    "award_date": "2026-12-09",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=b6322d70-1a68-4bc1-a6fd-2daca5081954&notifyId=b6322d70-1a68-4bc1-a6fd-2daca5081954&inputResultId=fa5a8d9a-f95c-4460-b29c-f83804ebc4d9&bidOpenId=9dd45f62-6dab-49a0-b728-dbfd6411947b&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600603873&planNo=PL2600393466&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "DC2600080267-00",
+    "package_name": "Cung cấp thiết bị chuyển mạch Switch",
+    "category": "switch_network",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 189578880,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Bệnh viện Da Liễu",
+    "winner": "CÔNG TY CỔ PHẦN GIẢI PHÁP CÔNG NGHỆ PSYS",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN GIẢI PHÁP CÔNG NGHỆ PSYS"
+    ],
+    "award_date": "2026-10-27",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600080267&notifyId=DC2600080267&inputResultId=bf1882be-eb0e-449f-8247-9d2da81b1719&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600080267&planNo=PL2600363906&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "IB2600586185-00",
+    "package_name": "Gói thầu 19.HB.26: Cung cấp thiết bị Switch mạng lan ESW 3.2 nhà ĐKBV số 3 trạm biến áp 220kV Sơn Tây",
+    "category": "switch_network",
+    "bid_form": "DTRR",
+    "budget_vnd": 121275000,
+    "winning_price_vnd": 114400000,
+    "discount_pct": 5.67,
+    "num_bidders": 2,
+    "procuring_entity": "CÔNG TY TRUYỀN TẢI ĐIỆN 1 - CHI NHÁNH TỔNG CÔNG TY TRUYỀN TẢI ĐIỆN QUỐC GIA",
+    "winner": "CÔNG TY TNHH T10",
+    "bidders": [
+      "CÔNG TY TNHH T10"
+    ],
+    "award_date": "2026-11-10",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=9c3dccf1-391e-427b-b84e-50848418ec4b&notifyId=9c3dccf1-391e-427b-b84e-50848418ec4b&inputResultId=1f01a3fd-3403-4002-adbb-55fba4279866&bidOpenId=376d34e3-e853-48e7-8f96-07e445ec204a&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600586185&planNo=PL2600360180&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "DC2600055528-00",
+    "package_name": "Cung cấp và lắp đặt thiết bị SAN Switch",
+    "category": "server_storage",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 510000000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "CÔNG TY CỔ PHẦN CẤP NƯỚC ĐÀ NẴNG",
+    "winner": "CÔNG TY CỔ PHẦN CÔNG NGHỆ GIẢI PHÁP THI THIÊN",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN CÔNG NGHỆ GIẢI PHÁP THI THIÊN"
+    ],
+    "award_date": "2026-10-19",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600055528&notifyId=DC2600055528&inputResultId=97ae4d63-5c55-4a23-b341-1c897c27fc80&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600055528&planNo=PL2600344575&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "DC2600062036-01",
+    "package_name": "Mua thiết bị dự phòng cho hạ tầng phòng máy chủ (firewall, router, Switch, bộ lưu điện...)",
+    "category": "it_bundle",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 459069120,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "SỞ TÀI CHÍNH THÀNH PHỐ HỒ CHÍ MINH",
+    "winner": "TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI",
+    "bidders": [
+      "TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI"
+    ],
+    "award_date": "2026-10-14",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600062036&notifyId=DC2600062036&inputResultId=7fb0631a-f701-440e-a7f6-025515513e9f&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600062036&planNo=PL2600352202&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "IB2600552382-00",
+    "package_name": "Mua sắm thiết bị Switch và Wifi",
+    "category": "switch_network",
+    "bid_form": "DTRR",
+    "budget_vnd": 3611610000,
+    "winning_price_vnd": 3345840000,
+    "discount_pct": 7.36,
+    "num_bidders": 3,
+    "procuring_entity": "Trường Đại học ngân Hàng Tp. Hồ Chí Minh",
+    "winner": "CÔNG TY TNHH MSP",
+    "bidders": [
+      "CÔNG TY TNHH MSP"
+    ],
+    "award_date": "2026-11-14",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=71a0381b-f7af-4886-93a9-9059bdd794db&notifyId=71a0381b-f7af-4886-93a9-9059bdd794db&inputResultId=f3035102-272b-4682-9fbc-47248d820c48&bidOpenId=321300c7-9a83-4033-9406-66b43e392b11&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600552382&planNo=PL2600315969&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "DC2600037427-00",
+    "package_name": "Gói 6: Mua sắm Thiết bị Ethernet Switch",
+    "category": "switch_network",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 64120320,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "CÔNG TY ĐIỆN LỰC ĐỒNG NAI – CHI NHÁNH TỔNG CÔNG TY ĐIỆN LỰC MIỀN NAM TNHH",
+    "winner": "CÔNG TY CỔ PHẦN ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN ỨNG DỤNG VÀ PHÁT TRIỂN CÔNG NGHỆ THÔNG TIN"
+    ],
+    "award_date": "2026-10-12",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600037427&notifyId=DC2600037427&inputResultId=4edd57a3-9b8b-49dc-a713-f187e7b6b11c&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600037427&planNo=PL2600000176&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "IB2600567777-00",
+    "package_name": "Thay thế Switch access cho Thuế thành phố Hà Nội và Thuế cơ sở trực thuộc",
+    "category": "switch_network",
+    "bid_form": "CHCT",
+    "budget_vnd": 1498980000,
+    "winning_price_vnd": 1498550000,
+    "discount_pct": 0.03,
+    "num_bidders": 1,
+    "procuring_entity": "Thuế thành phố Hà Nội",
+    "winner": "CÔNG TY TNHH TÍCH HỢP HỆ THỐNG MINH HOÀNG",
+    "bidders": [
+      "CÔNG TY TNHH TÍCH HỢP HỆ THỐNG MINH HOÀNG"
+    ],
+    "award_date": "2026-10-21",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=bc0dd99b-6d73-4e1c-805a-41397ff92354&notifyId=bc0dd99b-6d73-4e1c-805a-41397ff92354&inputResultId=09e11ca5-3751-4d73-a78e-421ff8ded16e&bidOpenId=f99c7b06-e2db-41aa-b41e-8019b04fb4a0&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600567777&planNo=PL2600315840&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600397297-00",
+    "package_name": "Trang bị bổ sung và thay thế thiết bị Switch tại NSMO",
+    "category": "switch_network",
+    "bid_form": "DTRR",
+    "budget_vnd": 2720856960,
+    "winning_price_vnd": 1846425240,
+    "discount_pct": 32.14,
+    "num_bidders": 4,
+    "procuring_entity": "CÔNG TY TNHH MỘT THÀNH VIÊN VẬN HÀNH HỆ THỐNG ĐIỆN VÀ THỊ TRƯỜNG ĐIỆN QUỐC GIA",
+    "winner": "CÔNG TY CỔ PHẦN PHÁT TRIỂN CÔNG NGHỆ VIỄN THÔNG TIN HỌC SUN VIỆT",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN PHÁT TRIỂN CÔNG NGHỆ VIỄN THÔNG TIN HỌC SUN VIỆT"
+    ],
+    "award_date": "2026-11-20",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=f7029f69-a21f-4cf8-a7be-5c0a9a5375a5&notifyId=f7029f69-a21f-4cf8-a7be-5c0a9a5375a5&inputResultId=7043729c-8637-42d1-acb8-b5814bd0c54b&bidOpenId=4d4cdefe-720e-4f0b-9ff6-124071e40d49&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600397297&planNo=PL2600224549&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "IB2600508584-00",
+    "package_name": "Gói thầu 3: Mua sắm switch core dự phòng",
+    "category": "switch_network",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 98793200,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "CÔNG TY CỔ PHẦN CÔNG NGHỆ CÔNG NGHIỆP BƯU CHÍNH VIỄN THÔNG",
+    "winner": "CÔNG TY TNHH THIẾT BỊ VIỄN THÔNG ANSV",
+    "bidders": [
+      "CÔNG TY TNHH THIẾT BỊ VIỄN THÔNG ANSV"
+    ],
+    "award_date": "2026-08-28",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=IB2600508584&notifyId=IB2600508584&inputResultId=b4db7ca5-248d-47f4-bb08-7b57bfd22bfb&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=KHAC&bidMode=1_MTHS&notifyNo=IB2600508584&planNo=PL2600242673&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "IB2600503946-00",
+    "package_name": "Mua sắm 02 Core Switch cho hệ thống CNTT - Cảng hàng không quốc tế Vinh",
+    "category": "switch_network",
+    "bid_form": "CHCT",
+    "budget_vnd": 5376780000,
+    "winning_price_vnd": 5088888000,
+    "discount_pct": 5.35,
+    "num_bidders": 2,
+    "procuring_entity": "CẢNG HÀNG KHÔNG QUỐC TẾ VINH - CHI NHÁNH TỔNG CÔNG TY CẢNG HÀNG KHÔNG VIỆT NAM - CTCP",
+    "winner": "Liên danh PhuocSanh-SaoBacDau",
+    "bidders": [
+      "Liên danh PhuocSanh-SaoBacDau"
+    ],
+    "award_date": "2026-09-23",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=338d47c0-de68-41c7-8d20-33faf1f827a0&notifyId=338d47c0-de68-41c7-8d20-33faf1f827a0&inputResultId=98db727b-a582-4df3-ad67-c6e3ae645f46&bidOpenId=3793caa8-cf9f-441c-9f05-4e0e04ffa8bf&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600503946&planNo=PL2600270921&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600502077-00",
+    "package_name": "\"Mua thiết bị chuyển mạch (SWITCH) dự phòng phục vụ công tác chuyên môn\" tại Bệnh viện đa khoa Hải Dương năm 2026",
+    "category": "switch_network",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 192456000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Bệnh viện Đa khoa Hải Dương",
+    "winner": "CÔNG TY CỔ PHẦN GIẢI PHÁP HT",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN GIẢI PHÁP HT"
+    ],
+    "award_date": "2026-08-28",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=IB2600502077&notifyId=IB2600502077&inputResultId=59e31e5f-588c-42c4-8831-7c98028cabed&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600502077&planNo=PL2600274103&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "IB2600449270-00",
+    "package_name": "Trang bị thiết bị switch layer 3 và module quang các loại (trạm 110kV và XN Cao thế)",
+    "category": "switch_network",
+    "bid_form": "DTRR",
+    "budget_vnd": 12972960000,
+    "winning_price_vnd": 12693245400,
+    "discount_pct": 2.16,
+    "num_bidders": 2,
+    "procuring_entity": "Công ty Điện lực Vĩnh Long",
+    "winner": "CÔNG TY CỔ PHẦN GIẢI PHÁP CÔNG NGHỆ NETLINE",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN GIẢI PHÁP CÔNG NGHỆ NETLINE"
+    ],
+    "award_date": "2026-10-04",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=eecc88f2-641a-4bf2-9067-09ce1eeb7e40&notifyId=eecc88f2-641a-4bf2-9067-09ce1eeb7e40&inputResultId=119318dd-c476-48a3-ba16-97911213db9a&bidOpenId=29dacddb-b527-4e2c-8b79-472a1740406e&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600449270&planNo=PL2600248305&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "IB2600630190-00",
+    "package_name": "Gói thầu: Cung cấp, lắp đặt hệ thống camera giám sát, camera hội nghị trực tuyến cho Thuế tỉnh Tuyên Quang",
+    "category": "camera_cctv",
+    "bid_form": "CHCT",
+    "budget_vnd": 1256470000,
+    "winning_price_vnd": 1253220000,
+    "discount_pct": 0.26,
+    "num_bidders": 1,
+    "procuring_entity": "THUẾ TỈNH TUYÊN QUANG",
+    "winner": "CÔNG TY TRÁCH NHIỆM HỮU HẠN VĨNH PHÚC",
+    "bidders": [
+      "CÔNG TY TRÁCH NHIỆM HỮU HẠN VĨNH PHÚC"
+    ],
+    "award_date": "2026-12-19",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=36083e76-67ce-4811-971a-c2f5ddad07d6&notifyId=36083e76-67ce-4811-971a-c2f5ddad07d6&inputResultId=9f180413-0007-4efb-a39f-7b9e8146481e&bidOpenId=4b1cd332-6f89-4bb1-bd85-3101008dac39&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600630190&planNo=PL2600443564&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600624226-00",
+    "package_name": "Mua sắm thay thế thiết bị hư hỏng thuộc hệ thống camera giám sát",
+    "category": "camera_cctv",
+    "bid_form": "CHCT",
+    "budget_vnd": 3630770720,
+    "winning_price_vnd": 3607040000,
+    "discount_pct": 0.65,
+    "num_bidders": 1,
+    "procuring_entity": "Công an tỉnh Thanh Hoá",
+    "winner": "CÔNG TY CỔ PHẦN TẬP ĐOÀN OSB",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN TẬP ĐOÀN OSB"
+    ],
+    "award_date": "2026-12-19",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=18d543ea-3235-451a-a997-7385608bc9f9&notifyId=18d543ea-3235-451a-a997-7385608bc9f9&inputResultId=b92f1edf-7f4b-4900-a064-3bce6ff9e973&bidOpenId=af0f9e65-75ff-43de-9dbd-ac9aaa099d97&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600624226&planNo=PL2600430868&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600624120-00",
+    "package_name": "Cung cấp camera",
+    "category": "camera_cctv",
+    "bid_form": "CGTTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 950972000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Bộ Tư lệnh Lăng Chủ tịch Hồ Chí Minh",
+    "winner": "CÔNG TY CỔ PHẦN BIỂN BẠC",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN BIỂN BẠC"
+    ],
+    "award_date": "2026-12-21",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=1c8e1678-bb6e-485f-9644-ef51d0cdda6e&notifyId=1c8e1678-bb6e-485f-9644-ef51d0cdda6e&inputResultId=c385775d-8287-4a04-b549-4abae6cd2286&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600624120&planNo=PL2600432607&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CGTTRG"
+  },
+  {
+    "package_id": "IB2600622765-00",
+    "package_name": "Mua sắm hạn tầng số và an ninh mạng bao gồm: ATTT cho mạng nội bộ; nâng cấp mạng LAN; thiết bị Wifi công cộng; Thiết bị máy tính+ bản quyền; hệ thống Camera giám sát an ninh, trật tự",
+    "category": "it_bundle",
+    "bid_form": "DTRR",
+    "budget_vnd": 15636365518,
+    "winning_price_vnd": 15153655300,
+    "discount_pct": 3.09,
+    "num_bidders": 1,
+    "procuring_entity": "Phòng Khoa học, Công nghệ, Nông nghiệp và Môi trường Phường Mỹ Tho",
+    "winner": "TẬP ĐOÀN BƯU CHÍNH VIỄN THÔNG VIỆT NAM (LOẠI HÌNH DOANH NGHIỆP: CÔNG TY TNHH)",
+    "bidders": [
+      "TẬP ĐOÀN BƯU CHÍNH VIỄN THÔNG VIỆT NAM (LOẠI HÌNH DOANH NGHIỆP: CÔNG TY TNHH)"
+    ],
+    "award_date": "2026-12-19",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=e6f990e6-4e29-40ca-8a9a-6412feb12660&notifyId=e6f990e6-4e29-40ca-8a9a-6412feb12660&inputResultId=61322076-7396-42c4-b20b-5a6e98a1dd4a&bidOpenId=5ff50193-78f0-4428-b328-3721f2a4ba75&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600622765&planNo=PL2600406996&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "IB2600620386-00",
+    "package_name": "Mua Camera, Đầu ghi dữ liệu camera, Ổ cứng lưu trữ, Máy chấm công cho Bệnh viện Đa khoa Hà Nam",
+    "category": "camera_cctv",
+    "bid_form": "CGTTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 62528000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "BỆNH VIỆN ĐA KHOA HÀ NAM",
+    "winner": "CÔNG TY TNHH TỔNG CÔNG TY CÔNG NGHỆ VÀ GIẢI PHÁP CMC",
+    "bidders": [
+      "CÔNG TY TNHH TỔNG CÔNG TY CÔNG NGHỆ VÀ GIẢI PHÁP CMC"
+    ],
+    "award_date": "2026-12-16",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=97f0cb6f-3bdf-48ea-bd01-f589747bd593&notifyId=97f0cb6f-3bdf-48ea-bd01-f589747bd593&inputResultId=3b10f459-4524-4bdd-b3ea-450546727762&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600620386&planNo=PL2600425249&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CGTTRG"
+  },
+  {
+    "package_id": "IB2600617518-00",
+    "package_name": "Mua sắm, lắp đặt hệ thống camera AI giám sát an ninh, trật tự trên địa bàn xã Dục Nông năm 2026",
+    "category": "camera_cctv",
+    "bid_form": "DTRR",
+    "budget_vnd": 1444000000,
+    "winning_price_vnd": 1442005000,
+    "discount_pct": 0.14,
+    "num_bidders": 1,
+    "procuring_entity": "Công an xã Dục Nông, tỉnh Quảng Ngãi",
+    "winner": "CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN THÀNH TÂM TIẾN KON TUM",
+    "bidders": [
+      "CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN THÀNH TÂM TIẾN KON TUM"
+    ],
+    "award_date": "2026-12-07",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=94ffc225-56cc-420f-84e3-8293de4d4963&notifyId=94ffc225-56cc-420f-84e3-8293de4d4963&inputResultId=7cc9b5f8-c5a5-46da-9e21-f0d78494f52b&bidOpenId=9d779c53-bc8f-44a4-ae3e-6ea67a648c2d&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600617518&planNo=PL2600416276&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "IB2600618343-00",
+    "package_name": "Bổ sung hệ thống lưu trữ phục vụ Trung tâm tích hợp dữ liệu thành phố, Trung tâm lưu trữ, xử lý dữ liệu camera thành phố Bắc Ninh",
+    "category": "camera_cctv",
+    "bid_form": "CHCT",
+    "budget_vnd": 8660560000,
+    "winning_price_vnd": 8486800000,
+    "discount_pct": 2.01,
+    "num_bidders": 1,
+    "procuring_entity": "Trung tâm Đổi mới sáng tạo và Chuyển đổi số Bắc Ninh",
+    "winner": "TỔNG CÔNG TY VIỄN THÔNG MOBIFONE",
+    "bidders": [
+      "TỔNG CÔNG TY VIỄN THÔNG MOBIFONE"
+    ],
+    "award_date": "2026-12-09",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=91fd44de-20a2-45a4-9181-87e758044f8d&notifyId=91fd44de-20a2-45a4-9181-87e758044f8d&inputResultId=388606a0-542a-46c1-8dbf-aa6607c76a31&bidOpenId=6b868141-0227-4c4d-8d9a-d40a54ad9741&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600618343&planNo=PL2600417427&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600617339-00",
+    "package_name": "Xây dựng, triển khai hạ tầng camera thông minh phục vụ đảm bảo an toàn trật tự xã hội trên địa bàn phường",
+    "category": "camera_cctv",
+    "bid_form": "DTRR",
+    "budget_vnd": 79501484000,
+    "winning_price_vnd": 76682037000,
+    "discount_pct": 3.55,
+    "num_bidders": 1,
+    "procuring_entity": "Uỷ ban nhân dân phường Long An",
+    "winner": "TẬP ĐOÀN BƯU CHÍNH VIỄN THÔNG VIỆT NAM (LOẠI HÌNH DOANH NGHIỆP: CÔNG TY TNHH)",
+    "bidders": [
+      "TẬP ĐOÀN BƯU CHÍNH VIỄN THÔNG VIỆT NAM (LOẠI HÌNH DOANH NGHIỆP: CÔNG TY TNHH)"
+    ],
+    "award_date": "2026-12-22",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=f9855956-aff5-4689-b6bc-602556d2a54f&notifyId=f9855956-aff5-4689-b6bc-602556d2a54f&inputResultId=e82d12cb-e883-4726-96b1-e3b52df558e6&bidOpenId=d817b0b9-6dbe-4a32-9d20-2fab30bf0186&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600617339&planNo=PL2600418749&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "IB2600612500-00",
+    "package_name": "Nâng cấp, mở rộng, phát triển Hệ thống Trung tâm lưu trữ, xử lý dữ liệu camera an ninh tỉnh Bắc Ninh (nay là thành phố Bắc Ninh)",
+    "category": "camera_cctv",
+    "bid_form": "CHCT",
+    "budget_vnd": null,
+    "winning_price_vnd": 9700300000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Trung tâm Đổi mới sáng tạo và Chuyển đổi số Bắc Ninh",
+    "winner": "BIỂN BẠC-MOBIFONE",
+    "bidders": [
+      "BIỂN BẠC-MOBIFONE"
+    ],
+    "award_date": "2026-12-09",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=55880faa-9e46-4885-9459-60e330f91a3f&notifyId=55880faa-9e46-4885-9459-60e330f91a3f&inputResultId=f07ceddf-0c98-4765-9851-4c7b12c6c9d5&bidOpenId=991f2994-afe9-4be7-861f-961538745a57&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600612500&planNo=PL2600402267&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600612540-00",
+    "package_name": "Mua sắm máy tính, máy in phục vụ công tác vận hành 4.297 camera tại Trung tâm điều khiển giao thông",
+    "category": "camera_cctv",
+    "bid_form": "DTRR",
+    "budget_vnd": null,
+    "winning_price_vnd": 1801440000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Phòng cảnh sát giao thông",
+    "winner": "CÔNG TY CỔ PHẦN ĐIỆN ẢNH TRUYỀN HÌNH",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN ĐIỆN ẢNH TRUYỀN HÌNH"
+    ],
+    "award_date": "2026-12-08",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=356de7af-ea0c-4de5-adfd-543a71e4c119&notifyId=356de7af-ea0c-4de5-adfd-543a71e4c119&inputResultId=3cf0ef4e-c128-4b1e-b1a2-32b1fee3bbd3&bidOpenId=ed96eec5-e673-4b00-8352-f42cb6795db1&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600612540&planNo=PL2600405193&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "DC2600231847-00",
+    "package_name": "Lắp đặt hệ thống Camera tại Trường THPT Nguyễn Văn Chất",
+    "category": "camera_cctv",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 153140000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Trường THPT Nguyễn Văn Chất",
+    "winner": "HỘ KINH DOANH THIẾT BỊ CÔNG NGHỆ VÀ GIÁO DỤC PHÚ THỌ",
+    "bidders": [
+      "HỘ KINH DOANH THIẾT BỊ CÔNG NGHỆ VÀ GIÁO DỤC PHÚ THỌ"
+    ],
+    "award_date": "2026-12-22",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600231847&notifyId=DC2600231847&inputResultId=8cddad39-54c5-40fb-9651-938cb738e14a&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600231847&planNo=PL2600476597&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "DC2600227407-00",
+    "package_name": "Mua sắm tivi, máy tính, camera soi bài (máy chiếu vật thể)",
+    "category": "camera_cctv",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 876800000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "TRƯỜNG TIỂU HỌC NGUYỄN DU",
+    "winner": "Công Ty TNHH Thương Mại Và Dịch Vụ Phú Sỹ",
+    "bidders": [
+      "Công Ty TNHH Thương Mại Và Dịch Vụ Phú Sỹ"
+    ],
+    "award_date": "2026-12-21",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600227407&notifyId=DC2600227407&inputResultId=275aa99f-0374-41e1-9629-31bedf839c19&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600227407&planNo=PL2600473486&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "DC2600217434-00",
+    "package_name": "Cung cấp, lắp đặt Hệ thống xếp hàng tự động và Hệ thống camera quan sát của Phòng PC06",
+    "category": "camera_cctv",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 160814800,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Công an Thành phố Hồ Chí Minh",
+    "winner": "CÔNG TY TNHH CÔNG NGHỆ SỐ SÁNG NGHIỆP",
+    "bidders": [
+      "CÔNG TY TNHH CÔNG NGHỆ SỐ SÁNG NGHIỆP"
+    ],
+    "award_date": "2026-12-18",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600217434&notifyId=DC2600217434&inputResultId=a15ced2b-7051-49c8-ad7d-13cdeea270b2&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600217434&planNo=PL2600466066&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "DC2600231641-00",
+    "package_name": "Hệ thống Camera tòa nhà cho trụ sở cơ quan Tòa án nhân dân tối cao trụ sở số 1 Phạm Văn Bạch",
+    "category": "camera_cctv",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 956559240,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Văn phòng Tòa án nhân dân tối cao",
+    "winner": "CÔNG TY CỔ PHẦN ĐẦU TƯ PHÁT TRIỂN VÀ THƯƠNG MẠI MINH CHÂU",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN ĐẦU TƯ PHÁT TRIỂN VÀ THƯƠNG MẠI MINH CHÂU"
+    ],
+    "award_date": "2026-12-21",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600231641&notifyId=DC2600231641&inputResultId=735a15b4-3810-4c9f-9f42-c1af3228cbc2&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600231641&planNo=PL2600476486&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "DC2600226597-00",
+    "package_name": "Mua sắm, lắp đặt thiết bị Camera giám sát phục vụ xây dựng mô hình “Camera AI giám sát an ninh trên địa bàn xã Xuân Dương”",
+    "category": "camera_cctv",
+    "bid_form": "CDTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 688282000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Văn phòng Hội đồng nhân dân và ủy ban nhân dân xã Xuân Dương",
+    "winner": "CÔNG TY CỔ PHẦN ĐẦU TƯ THƯƠNG MẠI CÔNG NGHỆ ESON",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN ĐẦU TƯ THƯƠNG MẠI CÔNG NGHỆ ESON"
+    ],
+    "award_date": "2026-12-21",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=DC2600226597&notifyId=DC2600226597&inputResultId=ae48d3f3-5b05-46bc-8b67-4263c5d37de4&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=DC2600226597&planNo=PL2600469625&pno=undefined&step=kqlcnt&isInternet=0&caseKHKQ=1&bidForm=CDTRG"
+  },
+  {
+    "package_id": "IB2600628312-00",
+    "package_name": "Mua sắm máy chủ trí tuệ nhân tạo phục vụ chatbot PCCC và các nhu cầu ứng dụng AI trên cổng Thông tin điện tử của Công an tỉnh",
+    "category": "server_storage",
+    "bid_form": "CHCT",
+    "budget_vnd": 2629665000,
+    "winning_price_vnd": 2444600000,
+    "discount_pct": 7.04,
+    "num_bidders": 1,
+    "procuring_entity": "Công an tỉnh Ninh Bình",
+    "winner": "Công ty Cổ phần Tư vấn Giải pháp Công nghệ Thương Tín",
+    "bidders": [
+      "Công ty Cổ phần Tư vấn Giải pháp Công nghệ Thương Tín"
+    ],
+    "award_date": "2026-12-18",
+    "has_full_budget_and_bidders": true,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=f522d9e8-f354-421f-9327-e93562701fcf&notifyId=f522d9e8-f354-421f-9327-e93562701fcf&inputResultId=de72bd45-6ea2-4b50-9338-67c83beff58c&bidOpenId=1a23ad57-3043-429b-994c-2d53086fb4ae&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600628312&planNo=PL2600441264&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600624345-00",
+    "package_name": "Gói thầu số 02: Mua máy chủ và thiết bị lưu trữ NAS; cung cấp bản quyền phần mềm Windows",
+    "category": "server_storage",
+    "bid_form": "CHCT",
+    "budget_vnd": null,
+    "winning_price_vnd": 2218920000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Chi cục Quản lý đất đai, đo đạc bản đồ và viễn thám tỉnh Phú Thọ",
+    "winner": "CÔNG TY CỔ PHẦN PHÁT TRIỂN CÔNG NGHỆ DIGIPRO",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN PHÁT TRIỂN CÔNG NGHỆ DIGIPRO"
+    ],
+    "award_date": "2026-12-18",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=35d7d5aa-7448-44ba-a2af-b38a26af5ec8&notifyId=35d7d5aa-7448-44ba-a2af-b38a26af5ec8&inputResultId=a1af3caf-ca46-4b36-9c05-71a411ddd60a&bidOpenId=14131340-6dae-450b-be47-e7c704f547aa&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600624345&planNo=PL2600429201&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600622935-00",
+    "package_name": "Gói thầu 01: Gia hạn phần mềm quản trị, ảo hóa máy chủ (VMware vSphere Foundation, bản quyền 12 tháng)",
+    "category": "server_storage",
+    "bid_form": "CHCT",
+    "budget_vnd": null,
+    "winning_price_vnd": 3268080000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Trung tâm Chuyển đổi số - Bộ Dân tộc và Tôn giáo",
+    "winner": "CÔNG TY CỔ PHẦN PRO PHƯƠNG NAM",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN PRO PHƯƠNG NAM"
+    ],
+    "award_date": "2026-12-16",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=d8ac5ea9-8b0f-492a-9216-2a5672287b09&notifyId=d8ac5ea9-8b0f-492a-9216-2a5672287b09&inputResultId=5d927540-0d4b-4a3b-a209-68ed6730ba2d&bidOpenId=9de2aa11-2ee3-4b4f-a5e4-117db4501404&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600622935&planNo=PL2600427026&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600620126-00",
+    "package_name": "Cung cấp máy chủ GPU của Trường Đại học Tài chính - Marketing",
+    "category": "server_storage",
+    "bid_form": "DTRR",
+    "budget_vnd": null,
+    "winning_price_vnd": 2325881242,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "TRƯỜNG ĐẠI HỌC TÀI CHÍNH-MARKETING",
+    "winner": "CÔNG TY TNHH MỘT THÀNH VIÊN VIỄN THÔNG QUỐC TẾ FPT",
+    "bidders": [
+      "CÔNG TY TNHH MỘT THÀNH VIÊN VIỄN THÔNG QUỐC TẾ FPT"
+    ],
+    "award_date": "2026-12-18",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=c639953b-0da4-4690-90ba-f39ea8ece5ab&notifyId=c639953b-0da4-4690-90ba-f39ea8ece5ab&inputResultId=0377956e-8528-4c6e-b3d8-40433b3265d0&bidOpenId=f2b3bd7b-a164-4c0a-b13b-1d2be643ab2c&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600620126&planNo=PL2600402921&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "IB2600620052-00",
+    "package_name": "Đầu tư thay thế hệ thống máy chủ, nguồn điện dự phòng (UPS) năm 2026.",
+    "category": "server_storage",
+    "bid_form": "DTRR",
+    "budget_vnd": null,
+    "winning_price_vnd": 8400601368,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "CHI NHÁNH TỔNG CÔNG TY ĐIỆN LỰC MIỀN NAM TNHH - CÔNG TY THÍ NGHIỆM ĐIỆN MIỀN NAM",
+    "winner": "CÔNG TY CỔ PHẦN TẬP ĐOÀN CÔNG NGHỆ THĂNG LONG",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN TẬP ĐOÀN CÔNG NGHỆ THĂNG LONG"
+    ],
+    "award_date": "2026-12-19",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=2591de1c-31eb-4050-b4a6-f50c00651843&notifyId=2591de1c-31eb-4050-b4a6-f50c00651843&inputResultId=3ccd0529-dd8f-492d-8568-36cf8916010f&bidOpenId=3e92ab36-227e-4494-91ec-b8c78014b4b7&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600620052&planNo=PL2600423399&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "IB2600619453-00",
+    "package_name": "Mua sắm các bản quyền phần mềm và dịch vụ triển khai: phần mềm phòng chống thất thoát dữ liệu; phần mềm quản lý truy cập lớp mạng (NAC) cho máy tính thuộc hệ thống mạng nội bộ; phần mềm kiểm toán, giám sát tài khoản định danh tập trung; phần mềm phòng chống mã độc trên máy chủ thư điện tử",
+    "category": "server_storage",
+    "bid_form": "DTRR",
+    "budget_vnd": null,
+    "winning_price_vnd": 18386000000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Cục Công nghệ thông tin và Chuyển đổi số",
+    "winner": "CÔNG TY CỔ PHẦN PHÁT TRIỂN CÔNG NGHỆ VIỄN THÔNG TIN HỌC SUN VIỆT",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN PHÁT TRIỂN CÔNG NGHỆ VIỄN THÔNG TIN HỌC SUN VIỆT"
+    ],
+    "award_date": "2026-12-21",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=29a4f645-d169-435a-9364-5cf39b1cf629&notifyId=29a4f645-d169-435a-9364-5cf39b1cf629&inputResultId=f9b12b60-a03e-43c0-9fa0-7c46fe5145f9&bidOpenId=114196ac-6f54-48fb-9319-57adc473eb9a&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600619453&planNo=PL2600423240&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=DTRR"
+  },
+  {
+    "package_id": "IB2600616572-00",
+    "package_name": "Mua bản quyền phần mềm phòng chống mã độc Kaspersky 01 năm cho máy trạm, máy chủ của MobiFone",
+    "category": "server_storage",
+    "bid_form": "CHCT",
+    "budget_vnd": null,
+    "winning_price_vnd": 2635060000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Trung tâm Mạng lưới MobiFone - Chi nhánh Tổng công ty Viễn thông MobiFone",
+    "winner": "CÔNG TY CỔ PHẦN CÔNG NGHỆ SAO BẮC ĐẨU",
+    "bidders": [
+      "CÔNG TY CỔ PHẦN CÔNG NGHỆ SAO BẮC ĐẨU"
+    ],
+    "award_date": "2026-12-10",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=382b881e-29e3-4951-8adc-4246da813c75&notifyId=382b881e-29e3-4951-8adc-4246da813c75&inputResultId=1dfa812b-706d-4e7b-b403-631ad8b358e9&bidOpenId=270ac3fd-8c23-4e57-a2a4-bd21ae9c4e97&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=KHAC&bidMode=1_MTHS&notifyNo=IB2600616572&planNo=PL2600408708&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600577078-02",
+    "package_name": "Gói thầu số 02: Mở rộng phòng máy chủ Trung tâm dữ liệu phục vụ vận hành mô hình chính quyền địa phương 02 cấp",
+    "category": "server_storage",
+    "bid_form": "CHCT",
+    "budget_vnd": null,
+    "winning_price_vnd": 455280000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Trung tâm Giám sát, điều hành đô thị thông minh thành phố Huế",
+    "winner": "TẬP ĐOÀN BƯU CHÍNH VIỄN THÔNG VIỆT NAM (LOẠI HÌNH DOANH NGHIỆP: CÔNG TY TNHH)",
+    "bidders": [
+      "TẬP ĐOÀN BƯU CHÍNH VIỄN THÔNG VIỆT NAM (LOẠI HÌNH DOANH NGHIỆP: CÔNG TY TNHH)"
+    ],
+    "award_date": "2026-12-07",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=051e9567-a893-4055-962b-1f1e5263eccc&notifyId=051e9567-a893-4055-962b-1f1e5263eccc&inputResultId=0224e251-ff60-4936-90a0-adf8f194da94&bidOpenId=38fd62d8-cf06-4fe9-b2af-4b8cd1f32b11&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600577078&planNo=PL2600327006&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CHCT"
+  },
+  {
+    "package_id": "IB2600611574-00",
+    "package_name": "Mua sắm phần mềm hệ điều hành máy chủ cho hệ thống thông tin tại Bệnh viện Ung bướu Nghệ An",
+    "category": "server_storage",
+    "bid_form": "CGTTRG",
+    "budget_vnd": null,
+    "winning_price_vnd": 321500000,
+    "discount_pct": null,
+    "num_bidders": null,
+    "procuring_entity": "Bệnh viện Ung bướu Nghệ An",
+    "winner": "CÔNG TY TNHH ĐẦU TƯ CÔNG NGHỆ VÀ XÂY LẮP 3T",
+    "bidders": [
+      "CÔNG TY TNHH ĐẦU TƯ CÔNG NGHỆ VÀ XÂY LẮP 3T"
+    ],
+    "award_date": "2026-11-30",
+    "has_full_budget_and_bidders": false,
+    "source_url": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=588e8820-27a6-4b2b-987b-dc02b446824b&notifyId=588e8820-27a6-4b2b-987b-dc02b446824b&inputResultId=36846b44-0f3e-43ee-9d78-3e7cf2f3b36c&bidOpenId=undefined&techReqId=undefined&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600611574&planNo=PL2600407029&pno=undefined&step=kqlcnt&isInternet=1&caseKHKQ=undefined&bidForm=CGTTRG"
+  }
+]

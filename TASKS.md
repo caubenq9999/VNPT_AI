@@ -5,22 +5,22 @@
 > ```bash
 > python scripts/sync_tasks.py set T1-01 done --note "Đã tải 3 E-HSMT + 25 Datasheet"
 > ```
-> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-22T18:32:27+07:00`)*
+> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-23T00:11:11+07:00`)*
 
 ---
 
 ## 📊 Tổng quan Tiến độ
 
-- **Toàn đội:** `2/17` hoàn thành — `██░░░░░░░░░░░░░░ 12%` *(Đang làm: **1** · Review: **0**)*
-- **Mốc 1:** `2/6` — `████░░░░░░░░ 33%`
-- **Mốc 2:** `0/6` — `░░░░░░░░░░░░ 0%`
+- **Toàn đội:** `5/17` hoàn thành — `█████░░░░░░░░░░░ 29%` *(Đang làm: **2** · Review: **0**)*
+- **Mốc 1:** `3/6` — `██████░░░░░░ 50%`
+- **Mốc 2:** `2/6` — `████░░░░░░░░ 33%`
 - **Mốc 3:** `0/5` — `░░░░░░░░░░░░ 0%`
 
 ### Tiến độ theo Thành viên
 
 | File | Vai trò | Thành viên | Hoàn thành | Tiến độ |
 |---|---|---|:---:|---|
-| [`tasks/tech1.json`](./tasks/tech1.json) | Tech #1 — AI / Data (X-Ray, Market Benchmarking & Digest) | **Nguyễn Gia Huy** | `0/4` | `░░░░░░░░░░ 0%` |
+| [`tasks/tech1.json`](./tasks/tech1.json) | Tech #1 — AI / Data (X-Ray, Market Benchmarking & Digest) | **Nguyễn Gia Huy** | `3/4` | `████████░░ 75%` |
 | [`tasks/tech2.json`](./tasks/tech2.json) | Tech #2 — Backend / Thuật toán (Rule, TCO Cost Optimization, Pareto, Monte Carlo) | **Khúc Thế Hồng Phong** | `0/4` | `░░░░░░░░░░ 0%` |
 | [`tasks/tech3.json`](./tasks/tech3.json) | Tech #3 — Frontend / Prototype | **Nguyễn Xuân Hoàng** | `1/3` | `███░░░░░░░ 33%` |
 | [`tasks/tech4.json`](./tasks/tech4.json) | Tech #4 — Lead / Proposal & Business | **Nguyễn Xuân Huy** | `0/4` | `░░░░░░░░░░ 0%` |
@@ -33,8 +33,8 @@
 | Done | ID | Người làm | Đầu việc | Output bàn giao | Điểm | Deadline | Trạng thái | Ghi chú |
 |:---:|:---:|---|---|---|---|---|---|---|
 | [x] | **`S-01`** | Cả team | Chốt tên đội, tên dự án (BidTrap Hunter), phân vai 4 Tech & nộp Form đăng ký trên web BTC | Ảnh/email xác nhận đăng ký thành công | Điều kiện dự thi | `21/12 (20:00)` | ✅ Hoàn thành | Đã xem ảnh email BTC cấp tài khoản nộp bài; không lưu thông tin đăng nhập trong repo. |
-| [ ] | **`T1-01`** | Nguyễn Gia Huy | Tải 2–3 bộ E-HSMT CNTT thật (Mẫu 4A), 20–30 Datasheet đa hãng & bộ dữ liệu lịch sử 30–100 gói thầu CNTT tương tự (giá gói, giá trúng, % giảm, số nhà thầu, chủ đầu tư, nhà thầu trúng) trên muasamcong | data/ehsmt/, data/datasheets/, data/historical_bids_it.json + JSON trích xuất có giữ page_number | Mục 4 & 6 (35đ) | `22/12 (18:00)` | ⬜ Chưa làm | — |
-| [ ] | **`T1-02`** | Nguyễn Gia Huy | Ngày 22/12 (Khai mạc): Nhận tài liệu API từ BTC, test gọi thật SmartReader, SmartBot & vnSocial | Log test API VNPT AI chạy thành công | Mục 4 (25đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
+| [x] | **`T1-01`** | Nguyễn Gia Huy | Tải 2–3 bộ E-HSMT CNTT thật (Mẫu 4A), 20–30 Datasheet đa hãng & bộ dữ liệu lịch sử 30–100 gói thầu CNTT tương tự (giá gói, giá trúng, % giảm, số nhà thầu, chủ đầu tư, nhà thầu trúng) trên muasamcong | data/ehsmt/, data/datasheets/, data/historical_bids_it.json + JSON trích xuất có giữ page_number | Mục 4 & 6 (35đ) | `22/12 (18:00)` | ✅ Hoàn thành | Đã tải 3 E-HSMT thật (160p text-native), 32 datasheet PDF từ 10 hãng (61.25 MB, manifest SHA-256), 44 bản ghi KQLCNT thật (16 gói cạnh tranh) + ehsmt_parsed (279 yêu cầu giữ page_number) |
+| [ ] | **`T1-02`** | Nguyễn Gia Huy | Ngày 22/12 (Khai mạc): Nhận tài liệu API từ BTC, test gọi thật SmartReader, SmartBot & vnSocial | Log test API VNPT AI chạy thành công | Mục 4 (25đ) | `22/12 (22:00)` | 🟡 Đang làm | Đã dựng harness test_vnpt_apis.py (--dry-run PASS) + .env.example + api_smoke_test.md. Chờ API Key từ BTC hoặc Free Trial vnptai.io để chạy live. |
 | [ ] | **`T2-01`** | Khúc Thế Hồng Phong | Thiết kế Rule Engine Audit/Fix, TCO Cost Schema (giá thiết bị, nhà cung cấp/chiết khấu, license, bảo hành, phụ kiện), Pareto 3 mức giá, Calibrated Monte Carlo (input từ Market Benchmarking) & Daily Email; vẽ 3 sơ đồ kiến trúc | 3 sơ đồ PNG (Sovereign Cloud, Hybrid + Monte Carlo Flow, User Flow) | Mục 5 (15đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
 | [x] | **`T3-01`** | Nguyễn Xuân Hoàng | Dựng khung Web Prototype (React/Next.js) cho 4 màn hình: Audit/Fix & X-Ray, Market Benchmark + TCO Cost Optimizer + 3 gói giá, Biểu đồ Monte Carlo Win%/Profit, Daily Digest & Go/No-Go | Repo Frontend chạy local đủ 4 màn hình khung | Mục 5 (15đ) | `22/12 (22:00)` | ✅ Hoàn thành | frontend/ · React + Vite, đủ 4 màn hình mẫu, benchmark/TCO, biểu đồ và CSV. Đã build và thử trên Chrome. Xem frontend/README.md. |
 | [ ] | **`T4-01`** | Nguyễn Xuân Huy | Gửi mini-survey 5 câu lấy phản hồi thực tế + gom số liệu 2025/NĐ 214/TT 79 + lập Outline 6 phần Proposal theo template BTC | Link Survey + Outline 6 phần chốt cứng | Mục 1–3 (50đ) | `22/12 (22:00)` | 🟡 Đang làm | Khảo sát đã xuất bản: https://tally.so/r/Eq0Wrq; đã đăng group Đấu thầu Online, chờ phản hồi. Còn tổng hợp nguồn và chốt outline 6 phần. |
@@ -45,8 +45,8 @@
 
 | Done | ID | Người làm | Đầu việc | Output bàn giao | Điểm | Deadline | Trạng thái | Ghi chú |
 |:---:|:---:|---|---|---|---|---|---|---|
-| [ ] | **`T1-03`** | Nguyễn Gia Huy | POC Spec Fingerprint X-Ray (% trùng hãng + số trang) & Market Benchmarking: tìm gói tương tự, tính phân phối % giảm giá/số đối thủ (μ, σ) theo phân khúc + mẫu tin Daily Digest | xray_result.sample.json + market_benchmark.sample.json (phân phối đối thủ đã hiệu chỉnh) + sample Daily Digest | Mục 3 & 4 (40đ) | `24/12 (15:00)` | ⬜ Chưa làm | — |
-| [ ] | **`T1-04`** | Nguyễn Gia Huy | Viết hoàn chỉnh Mục 4 (5 API VNPT + Market Benchmarking → Calibrated Monte Carlo + TCO/Pareto + 4 Metrics) & Mục 6 (Dữ liệu, NĐ 13, Điều 16) | Bản thảo Tiếng Việt Mục 4 & 6 | Mục 4 & 6 (35đ) | `24/12 (19:00)` | ⬜ Chưa làm | — |
+| [x] | **`T1-03`** | Nguyễn Gia Huy | POC Spec Fingerprint X-Ray (% trùng hãng + số trang) & Market Benchmarking: tìm gói tương tự, tính phân phối % giảm giá/số đối thủ (μ, σ) theo phân khúc + mẫu tin Daily Digest | xray_result.sample.json + market_benchmark.sample.json (phân phối đối thủ đã hiệu chỉnh) + sample Daily Digest | Mục 3 & 4 (40đ) | `24/12 (15:00)` | ✅ Hoàn thành | Đã chạy POC xray_engine.py (494p/10 hãng, 45 req, 3 minh chứng BT-2026-018), market_benchmark.py (16 gói cạnh tranh thật), daily_digest.py (4 updates + vnSocial schema) |
+| [x] | **`T1-04`** | Nguyễn Gia Huy | Viết hoàn chỉnh Mục 4 (5 API VNPT + Market Benchmarking → Calibrated Monte Carlo + TCO/Pareto + 4 Metrics) & Mục 6 (Dữ liệu, NĐ 13, Điều 16) | Bản thảo Tiếng Việt Mục 4 & 6 | Mục 4 & 6 (35đ) | `24/12 (19:00)` | ✅ Hoàn thành | Đã hoàn tất bản thảo Tiếng Việt docs/proposal/sec4_ai.md (Mục 4 – 25đ) và docs/proposal/sec6_risk.md (Mục 6 – 10đ) cập nhật NĐ 13/2023, Luật 91/2025, Luật AI 134/2025, NĐ 214/2025, TT 79/2025. |
 | [ ] | **`T2-02`** | Khúc Thế Hồng Phong | Code chạy thật Rule Engine Audit/Fix + TCO Cost Optimizer (tìm cấu hình giá vốn thấp nhất vẫn đạt 100% kỹ thuật) + Pareto 3 gói Giá rẻ–Vừa–Cao + Calibrated Monte Carlo (Win% & Expected Profit) + mẫu Daily Email | Script chạy thật + tco_optimization.sample.json + pareto_tiers + montecarlo_result (Win%/Profit) + ảnh mẫu Email Digest | Mục 4 & 5 (40đ) | `24/12 (15:00)` | ⬜ Chưa làm | — |
 | [ ] | **`T2-03`** | Khúc Thế Hồng Phong | Viết hoàn chỉnh Mục 5 (Thiết kế 4 trụ cột: Market Benchmarking → TCO Optimization → Pareto → Calibrated Monte Carlo, Kiến trúc Sovereign Cloud & Phạm vi MVP Vòng 2) | Bản thảo Tiếng Việt Mục 5 | Mục 5 (15đ) | `24/12 (19:00)` | ⬜ Chưa làm | — |
 | [ ] | **`T3-02`** | Nguyễn Xuân Hoàng | Đổ dữ liệu thật (X-Ray, benchmark giá trúng thị trường, giá vốn trước/sau tối ưu TCO, 3 gói giá, Win%/Profit, preview Daily Email) lên 4 màn hình; chụp bộ ảnh chèn Proposal | Prototype bấm chạy mượt + 4–6 ảnh UI chất lượng cao | Mục 5 (15đ) | `24/12 (19:00)` | ⬜ Chưa làm | — |

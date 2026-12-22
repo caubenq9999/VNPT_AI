@@ -7,22 +7,18 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 
 ## 1. Tech #1 (Nguyễn Gia Huy) → Tech #2 & Tech #3
 
-- [ ] **Bộ dữ liệu E-HSMT thật (Mẫu 4A CNTT) & Datasheet đa hãng** (`T1-01`)
-  - *Đường dẫn dự kiến:* `data/ehsmt/`, `data/datasheets/`
-  - *Dữ liệu lịch sử 30–100 gói CNTT tương tự (Market Benchmarking):* `data/historical_bids_it.json`
-    - *Trường đề xuất:* `package_id`, `category` (switch/server/camera...), `budget_vnd`, `winning_price_vnd`, `discount_pct`, `num_bidders`, `procuring_entity`, `winner`, `bidders[]`, `award_date`, `source_url`.
-  - *Ghi chú:* Chưa bàn giao.
-- [ ] **Schema JSON trích xuất E-HSMT có `page_number`** (`T1-01`)
-  - *Đường dẫn dự kiến:* `data/samples/ehsmt_parsed.sample.json`
-  - *Trường bắt buộc đề xuất:* `package_id`, `source_file`, `page_number`, `section` (`webform|chapter_3|chapter_5`), `requirement_text`, `numeric_constraints[]`, `unit`.
-  - *Ghi chú:* Chưa bàn giao.
+- [x] **Bộ dữ liệu E-HSMT thật (Mẫu 4A CNTT) & Datasheet đa hãng** (`T1-01`)
+  - *Đường dẫn:* `data/ehsmt/` (3 PDF Chương V thật 2026: `IB2600552382`, `IB2600615415`, `IB2600630190` — 160/160 trang `text_native`), `data/datasheets/manifest.json` (32 PDF chính hãng từ 10 hãng, 61,25 MB — toàn bộ bản PDF gốc lưu trên Google Drive nhóm `2. Data & Pipeline (Tech #1)/datasheets`, Git giữ `manifest.json` + mẫu nhỏ `cisco_cat1300_hi.pdf`).
+  - *Dữ liệu lịch sử 44 gói CNTT thật trên `muasamcong.mof.gov.vn`:* `data/historical_bids_it.json` (**16 gói cạnh tranh DTRR/CHCT** có đủ `budget_vnd`, `winning_price_vnd`, `discount_pct`, `num_bidders`; `switch_network: 16`, `camera_cctv: 14`, `server_storage: 10`, `it_bundle: 4`).
+  - *Ghi chú:* Đã xác minh trực tiếp nguồn công khai ngày `22/12/2026`.
+- [x] **Schema JSON trích xuất E-HSMT có `page_number`** (`T1-01`)
+  - *Đường dẫn:* `data/samples/ehsmt_parsed.sample.json` (279 yêu cầu có cấu trúc, giữ `page_number` 1-indexed + `page_type` của `Smart Page Router`).
 - [ ] **Kết quả test API VNPT AI (`SmartReader`, `SmartBot`, `vnSocial`)** (`T1-02`)
-  - *Đường dẫn dự kiến:* `ai_pipeline/api_smoke_test.md`
-  - *Ghi chú:* Chờ khai mạc 22/12 để nhận API key/docs từ BTC.
-- [ ] **Output mẫu `Spec Fingerprint X-Ray`, `Market Benchmarking` & tin thị trường cho Daily Digest** (`T1-03`)
-  - *Đường dẫn dự kiến:* `data/samples/xray_result.sample.json`, `data/samples/market_benchmark.sample.json`, `data/samples/market_digest.sample.json`
-  - *Contract `market_benchmark` (Tech #1 → Tech #2 làm input Monte Carlo):* `segment`, `n_similar_bids`, `discount_mean`, `discount_std`, `bidders_mean`, `competitive_price_vnd`, `fallback_used` (true nếu dùng 7,29% toàn thị trường).
-  - *Ghi chú:* Chưa bàn giao.
+  - *Đường dẫn:* `ai_pipeline/api_smoke_test.md`, `ai_pipeline/test_vnpt_apis.py` (`--dry-run` PASS), `ai_pipeline/.env.example`.
+  - *Ghi chú:* `in_progress` — chờ API Key/docs từ BTC (hoặc Free Trial `vnptai.io`) để chạy `--live`.
+- [x] **Output mẫu `Spec Fingerprint X-Ray`, `Market Benchmarking` & tin thị trường cho Daily Digest** (`T1-03`)
+  - *Đường dẫn:* `data/samples/xray_result.sample.json` (index 494 trang/10 hãng, 45 yêu cầu, 3 minh chứng thật `BT-2026-018`: Cisco `C1300-24P-4G 195W` vs `C1300-24FP-4G 375W` p.9, Ubiquiti `400W` p.2, TP-Link `250W` p.9), `data/samples/market_benchmark.sample.json` (khớp exact contract `HANDOFF.md` & `frontend/src/data.ts`), `data/samples/market_digest.sample.json` (4 updates + schema `vnSocial` + `addendum_diff_example`).
+  - *Bản thảo Proposal V1 (`T1-04`):* Đã bàn giao `docs/proposal/sec4_ai.md` (Mục 4 — 25đ) & `docs/proposal/sec6_risk.md` (Mục 6 — 10đ).
 
 ---
 
@@ -86,3 +82,4 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 - `2026-12-22` · Tech #4: Mini-survey đã xuất bản tại https://tally.so/r/Eq0Wrq và đã đăng trong group Đấu thầu Online. Đang chờ phản hồi; T4-01 còn cần tổng hợp nguồn và chốt outline 6 phần.
 - `2026-12-22` · Cả team: Người dùng xác nhận đăng ký đội thi thành công; chưa lưu ảnh/email xác nhận trong repo.
 - `2026-12-22` · Cả team: Đã xem ảnh email BTC cấp tài khoản nộp bài làm bằng chứng; không lưu ảnh hoặc thông tin đăng nhập trong repo.
+- `2026-12-23` · Tech #1 (Nguyễn Gia Huy): Hoàn thành `T1-01` (3 E-HSMT Chương V thật 160p text-native + 32 datasheet PDF từ 10 hãng + 44 bản ghi KQLCNT thật trên `muasamcong.mof.gov.vn`), `T1-03` (POC `xray_engine`, `market_benchmark`, `daily_digest` khớp `frontend/src/data.ts`), `T1-04` (`docs/proposal/sec4_ai.md` & `sec6_risk.md`); `T1-02` đang `in_progress` chờ key BTC để chạy `ai_pipeline/test_vnpt_apis.py --live`.

@@ -12,9 +12,9 @@
       "output": "data/ehsmt/, data/datasheets/, data/historical_bids_it.json + JSON trích xuất có giữ page_number",
       "rubric": "Mục 4 & 6 (35đ)",
       "deadline": "22/12 (18:00)",
-      "status": "todo",
-      "note": "",
-      "updated_at": "2026-12-21T20:42:00+07:00"
+      "status": "done",
+      "note": "Đã tải 3 E-HSMT thật (160p text-native), 32 datasheet PDF từ 10 hãng (61.25 MB, manifest SHA-256), 44 bản ghi KQLCNT thật (16 gói cạnh tranh) + ehsmt_parsed (279 yêu cầu giữ page_number)",
+      "updated_at": "2026-12-23T00:11:10+07:00"
     },
     {
       "id": "T1-02",
@@ -25,9 +25,9 @@
       "output": "Log test API VNPT AI chạy thành công",
       "rubric": "Mục 4 (25đ)",
       "deadline": "22/12 (22:00)",
-      "status": "todo",
-      "note": "",
-      "updated_at": "2026-12-21T20:42:00+07:00"
+      "status": "in_progress",
+      "note": "Đã dựng harness test_vnpt_apis.py (--dry-run PASS) + .env.example + api_smoke_test.md. Chờ API Key từ BTC hoặc Free Trial vnptai.io để chạy live.",
+      "updated_at": "2026-12-23T00:11:11+07:00"
     },
     {
       "id": "T1-03",
@@ -38,9 +38,9 @@
       "output": "xray_result.sample.json + market_benchmark.sample.json (phân phối đối thủ đã hiệu chỉnh) + sample Daily Digest",
       "rubric": "Mục 3 & 4 (40đ)",
       "deadline": "24/12 (15:00)",
-      "status": "todo",
-      "note": "",
-      "updated_at": "2026-12-21T20:42:00+07:00"
+      "status": "done",
+      "note": "Đã chạy POC xray_engine.py (494p/10 hãng, 45 req, 3 minh chứng BT-2026-018), market_benchmark.py (16 gói cạnh tranh thật), daily_digest.py (4 updates + vnSocial schema)",
+      "updated_at": "2026-12-23T00:11:11+07:00"
     },
     {
       "id": "T1-04",
@@ -51,9 +51,9 @@
       "output": "Bản thảo Tiếng Việt Mục 4 & 6",
       "rubric": "Mục 4 & 6 (35đ)",
       "deadline": "24/12 (19:00)",
-      "status": "todo",
-      "note": "",
-      "updated_at": "2026-12-21T20:42:00+07:00"
+      "status": "done",
+      "note": "Đã hoàn tất bản thảo Tiếng Việt docs/proposal/sec4_ai.md (Mục 4 – 25đ) và docs/proposal/sec6_risk.md (Mục 6 – 10đ) cập nhật NĐ 13/2023, Luật 91/2025, Luật AI 134/2025, NĐ 214/2025, TT 79/2025.",
+      "updated_at": "2026-12-23T00:11:11+07:00"
     }
   ]
 }

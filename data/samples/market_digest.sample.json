@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-23T00:10:13+07:00",
+  "digest_date": "2026-12-22",
+  "recipient_role": "Giám đốc / Trưởng phòng Đấu thầu",
+  "updates": [
+    {
+      "type": "Sửa đổi hồ sơ",
+      "time": "08:30",
+      "title": "Nâng mức công suất PoE từ 180 W lên 250 W (Minh họa BT-2026-018)",
+      "body": "Bản sửa đổi 01 thay đổi chỉ tiêu KT-01 ở trang 32. Đã xác minh trên PDF Cisco Catalyst 1300 (trang 9): C1300-24P-4G chỉ đạt 195 W, cần nâng lên C1300-24FP-4G (375 W) hoặc phương án thay thế TP-Link / Ubiquiti.",
+      "link": "audit"
+    },
+    {
+      "type": "Thị trường",
+      "time": "08:10",
+      "title": "Cập nhật 16 gói CNTT cạnh tranh thật trên muasamcong.mof.gov.vn",
+      "body": "Trung bình giảm giá 4.95% (trung vị 3.04%). Riêng nhóm có ≥2 nhà thầu (n=8) giảm trung bình 7.81% với 2.5 nhà thầu/gói.",
+      "link": "simulation"
+    },
+    {
+      "type": "X-Ray Kỹ thuật",
+      "time": "07:45",
+      "title": "Đã quét 45 yêu cầu kỹ thuật trên 10 hãng",
+      "body": "Phát hiện 0 dòng nghi vấn tương thích tập trung 1 hãng và 3 dòng cần kỹ sư kiểm tra lại (trích dẫn 100% số trang gốc).",
+      "link": "audit"
+    },
+    {
+      "type": "Giá tham khảo",
+      "time": "07:30",
+      "title": "Chênh lệch mức giảm giá giữa gói Switch và gói Camera",
+      "body": "Switch/mạng (n=10): giảm TB 6.56% (trung vị 4.22%). Camera/CCTV (n=6): giảm TB 1.62% (trung vị 1.33%).",
+      "link": "cost"
+    }
+  ],
+  "vnsocial_sentiment_schema": {
+    "status": "mock_until_t1_02_live_key",
+    "note": "Schema sẵn sàng cắm trực tiếp API VNPT vnSocial sau khi nhận key từ BTC.",
+    "signals": [
+      {
+        "entity": "Công an TP Đà Nẵng (IB2600615415-01)",
+        "sentiment": "neutral",
+        "score": 0.62,
+        "summary": "Chưa ghi nhận phản ánh tiêu cực về hủy thầu/kiến nghị trên nguồn công khai."
+      }
+    ]
+  },
+  "addendum_diff_example": {
+    "package_id": "IB2600615415-01",
+    "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+    "page_number": 1,
+    "detected_change": "Phiên bản thông báo -01 (có sửa đổi so với -00) — bắt buộc kỹ sư đối chiếu lại bảng giá & hiệu lực bảo lãnh.",
+    "severity": "high"
+  }
+}

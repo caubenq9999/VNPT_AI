@@ -1,0 +1,4876 @@
+{
+  "schema_version": "1.0",
+  "generated_by": "ai_pipeline/ehsmt_parser.py",
+  "corpus_summary": {
+    "total_files": 3,
+    "total_pages": 160,
+    "total_text_native_pages": 160,
+    "total_scanned_pages": 0,
+    "overall_scan_ratio_pct": 0.0,
+    "naive_smartreader_ocr_vnd_ex_vat": 109600,
+    "smart_router_ocr_vnd_ex_vat": 0,
+    "packages": [
+      {
+        "package_id": "IB2600552382",
+        "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+        "total_pages": 17,
+        "text_native_pages": 17,
+        "scanned_image_pages": 0,
+        "scan_ratio_pct": 0.0,
+        "extracted_requirements": 148,
+        "smart_router_ocr_savings_pct": 100.0,
+        "naive_smartreader_cost_vnd": 11645,
+        "routed_smartreader_cost_vnd": 0
+      },
+      {
+        "package_id": "IB2600615415",
+        "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+        "total_pages": 6,
+        "text_native_pages": 6,
+        "scanned_image_pages": 0,
+        "scan_ratio_pct": 0.0,
+        "extracted_requirements": 39,
+        "smart_router_ocr_savings_pct": 100.0,
+        "naive_smartreader_cost_vnd": 4110,
+        "routed_smartreader_cost_vnd": 0
+      },
+      {
+        "package_id": "IB2600630190",
+        "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+        "total_pages": 137,
+        "text_native_pages": 137,
+        "scanned_image_pages": 0,
+        "scan_ratio_pct": 0.0,
+        "extracted_requirements": 453,
+        "smart_router_ocr_savings_pct": 100.0,
+        "naive_smartreader_cost_vnd": 93845,
+        "routed_smartreader_cost_vnd": 0
+      }
+    ]
+  },
+  "requirements": [
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 3,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Cổng kết nối: 1x 100 Mbps/1 Gbps/2,5 Gbps BASE-T Ethernet",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 100.0,
+          "unit": "Mbps",
+          "raw": "100 Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "Gbps",
+          "raw": "1 Gbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 2.5,
+          "unit": "Gbps",
+          "raw": "2,5 Gbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ tối thiểu 8 cổng 2.5G 60W PoE++",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 8.0,
+          "unit": "cổng",
+          "raw": "tối thiểu 8 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "W",
+          "raw": "60W"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ tối thiểu 16 cổng 2.5G 30W PoE+",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 16.0,
+          "unit": "cổng",
+          "raw": "tối thiểu 16 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "30W"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Mỗi nhóm hỗ trợ tối đa 08 cổng hoạt động, với tối đa 16 cổng",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 8.0,
+          "unit": "cổng",
+          "raw": "tối đa 08 cổng"
+        },
+        {
+          "operator": "<=",
+          "value": 16.0,
+          "unit": "cổng",
+          "raw": "tối đa 16 cổng"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "735W khi chạy 01 nguồn. Hỗ trợ tối thiểu 90W mỗi cổng và IEEE",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 735.0,
+          "unit": "W",
+          "raw": "735W"
+        },
+        {
+          "operator": ">=",
+          "value": 90.0,
+          "unit": "W",
+          "raw": "tối thiểu 90W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "2.0 (cấp nguồn chuẩn 4.5W) cho phép gắn thêm các module định",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.5,
+          "unit": "W",
+          "raw": "4.5W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Thời gian bảo hành: Tối thiểu 5 năm kể từ ngày giao hàng",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 5.0,
+          "unit": "năm",
+          "raw": "Tối thiểu 5 năm"
+        }
+      ],
+      "unit": "năm"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "phải đạt mức tối thiểu 24 Gbps.",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 24.0,
+          "unit": "Gbps",
+          "raw": "tối thiểu 24 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 7,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Cổng kết nối: 2x 100M/ 1G/ 2.5G/ 5G/ 10G BASE-T Ethernet",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 100.0,
+          "unit": "M",
+          "raw": "100M"
+        }
+      ],
+      "unit": "M"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 7,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "(RJ45), Management console port (RJ-45), USB 2.0 at 9W",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 9.0,
+          "unit": "W",
+          "raw": "9W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 8,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Thời gian bảo hành: Tối thiểu 5 năm kể từ ngày giao hàng",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 5.0,
+          "unit": "năm",
+          "raw": "Tối thiểu 5 năm"
+        }
+      ],
+      "unit": "năm"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Forwarding rate): tối thiểu 148.8 Mpps",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 148.8,
+          "unit": "Mpps",
+          "raw": "tối thiểu 148.8 Mpps"
+        }
+      ],
+      "unit": "Mpps"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Bộ nhớ lưu trữ (Flash) tích hợp đạt tối thiểu 1GB, yêu cầu sử",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 1.0,
+          "unit": "GB",
+          "raw": "tối thiểu 1GB"
+        }
+      ],
+      "unit": "GB"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ DRAM: tối thiểu 2 GB DDR4",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 2.0,
+          "unit": "GB",
+          "raw": "tối thiểu 2 GB"
+        }
+      ],
+      "unit": "GB"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Nguồn điện tiêu chuẩn tích hợp sẵn 100-240V 50-60 Hz",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Hz",
+          "raw": "60 Hz"
+        }
+      ],
+      "unit": "Hz"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Tổng công suất cấp nguồn tối thiểu 740W. Hỗ trợ cấp nguồn",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 740.0,
+          "unit": "W",
+          "raw": "tối thiểu 740W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ IEEE 802.1W Rapid Spanning Tree Protocol (RSTP),",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 802.1,
+          "unit": "W",
+          "raw": "802.1W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 11,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Thời gian bảo hành: Tối thiểu 12 tháng kể từ ngày giao hàng",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 12.0,
+          "unit": "tháng",
+          "raw": "Tối thiểu 12 tháng"
+        }
+      ],
+      "unit": "tháng"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 11,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Dịch vụ hỗ trợ tối thiểu 12 tháng",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 12.0,
+          "unit": "tháng",
+          "raw": "tối thiểu 12 tháng"
+        }
+      ],
+      "unit": "tháng"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 11,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Gbps, xếp chồng tối thiểu 1,880 Gbps",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 1.88,
+          "unit": "Gbps",
+          "raw": "tối thiểu 1,880 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 11,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Forwarding rate): tối thiểu 654.7 Mpps, xếp chồng tối thiểu",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 654.7,
+          "unit": "Mpps",
+          "raw": "tối thiểu 654.7 Mpps"
+        }
+      ],
+      "unit": "Mpps"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 11,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ DRAM: tối thiểu 16 GB",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 16.0,
+          "unit": "GB",
+          "raw": "tối thiểu 16 GB"
+        }
+      ],
+      "unit": "GB"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 11,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "tối thiểu 1Tbps trên tất cả các mô hình",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 1.0,
+          "unit": "Tbps",
+          "raw": "tối thiểu 1Tbps"
+        }
+      ],
+      "unit": "Tbps"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Tổng công suất cấp nguồn tối thiểu 1835W khi chạy 02 nguồn,",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 1835.0,
+          "unit": "W",
+          "raw": "tối thiểu 1835W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Có sẵn tối thiểu 16 module thu phát quang tốc độ 10Gbps",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.0,
+          "unit": "Gbps",
+          "raw": "10Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "đồng RJ45 tốc độ 10Gbps (10GBASE-T), yêu cầu đảm bảo tương",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.0,
+          "unit": "Gbps",
+          "raw": "10Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 13,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Bản quyền phần mềm tối thiểu 36 tháng",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 36.0,
+          "unit": "tháng",
+          "raw": "tối thiểu 36 tháng"
+        }
+      ],
+      "unit": "tháng"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 13,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Thời gian bảo hành: Tối thiểu 12 tháng kể từ ngày giao hàng",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 12.0,
+          "unit": "tháng",
+          "raw": "Tối thiểu 12 tháng"
+        }
+      ],
+      "unit": "tháng"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 13,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Dịch vụ hỗ trợ tối thiểu 12 tháng",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 12.0,
+          "unit": "tháng",
+          "raw": "tối thiểu 12 tháng"
+        }
+      ],
+      "unit": "tháng"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 14,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Thời gian bảo hành: Tối thiểu 12 tháng kể từ ngày giao hàng",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 12.0,
+          "unit": "tháng",
+          "raw": "Tối thiểu 12 tháng"
+        }
+      ],
+      "unit": "tháng"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 14,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Dịch vụ hỗ trợ tối thiểu 12 tháng",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 12.0,
+          "unit": "tháng",
+          "raw": "tối thiểu 12 tháng"
+        }
+      ],
+      "unit": "tháng"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 16,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "quyền/dịch vụ của thiết bị chuyển mạch lõi tại STT 4: tối thiểu 03 năm và đáp ứng các quyền sử",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 3.0,
+          "unit": "năm",
+          "raw": "tối thiểu 03 năm"
+        }
+      ],
+      "unit": "năm"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 16,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Bảo hành phần cứng đối với thiết bị chuyển mạch lõi tại STT 4 tối thiểu 12 tháng, kèm",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 12.0,
+          "unit": "tháng",
+          "raw": "tối thiểu 12 tháng"
+        }
+      ],
+      "unit": "tháng"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 16,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Trong vòng 48 giờ kể từ khi nhận được yêu cầu bảo hành chính thức bằng văn bản, điện",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 48.0,
+          "unit": "giờ",
+          "raw": "48 giờ"
+        }
+      ],
+      "unit": "giờ"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 16,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "không thể bảo hành tại chỗ mà phải mang thiết bị đi nơi khác thì tối đa trong vòng 48 giờ Nhà",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 48.0,
+          "unit": "giờ",
+          "raw": "48 giờ"
+        }
+      ],
+      "unit": "giờ"
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Tên dự toán: Mua sắm thiết bị Switch và Wifi",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Tên gói thầu: Mua sắm thiết bị Switch và Wifi",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Nguồn vốn: Quỹ phát triển hoạt động sự nghiệp",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Hàng hóa phải có nguồn gốc, xuất xứ rõ ràng, hợp pháp.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Đáp ứng yêu cầu về bảo hành theo quy định của E-HSMT.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Yêu cầu cấp nguồn: Nguồn cấp và ngân sách PoE phải bảo đảm",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "thiết bị hoạt động đầy đủ ở cấu hình vô tuyến và cổng mạng được",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "chào; nhà thầu nêu công suất đặt trước, chuẩn PoE và phương án",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Chuẩn kết nối: Phải hỗ trợ công nghệ Wi-Fi 7 (IEEE 802.11be)",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "nhằm tập trung băng thông cho các thiết bị hiện hữu.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": " Hiệu suất truyền tải tổng hợp: Tốc độ khung dữ liệu (frame",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "nhập (WIDS/WIPS) mà không làm suy giảm hiệu năng của mạng",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Khả năng mở rộng ngoại vi: Thiết bị phải tích hợp cổng USB",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 3,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "mạng Wi-Fi lân cận, cải thiện hiệu suất trong môi trường mật độ",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 3,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Hỗ trợ 802.11ax trên băng tần 6 GHz đối với radio/băng tần",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ WMM (Wi-Fi Multimedia) Access Categories, cho phép",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ Traffic Shaping, có khả năng giới hạn băng thông (Rate",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "limiting) hoặc ưu tiên băng thông cho từng nhóm ứng dụng, từng",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Call, các ứng dụng học tập, bóp băng thông của các dịch vụ tải",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tiêu chuẩn IEEE: Hỗ trợ IEEE 802.11a/b/g/n/ac/ax/be, IEEE",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Bảo hành tại nơi sử dụng; trường hợp thiết bị lỗi không thể khắc",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Nguồn cấp và ngân sách PoE phải bảo đảm thiết bị hoạt động",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "đầy đủ ở cấu hình vô tuyến và cổng mạng được chào; nhà thầu",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "nêu công suất đặt trước, chuẩn PoE và phương án cấp nguồn.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Chuẩn kết nối: Phải hỗ trợ công nghệ Wi-Fi 7 (IEEE 802.11be)",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "cả chuẩn 802.11ax trên băng tần 6 GHz) và đảm bảo tính tương",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "thích ngược hoàn toàn với các chuẩn cũ (802.11a/b/g/n/ac/ax).",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "nhập (WIDS/WIPS) mà không làm ảnh hưởng đến lưu",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "MIMO, tương thích hoàn toàn với tiêu chuẩn 802.11be",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "(Wi-Fi 7) nhằm đáp ứng xử lý luồng dữ liệu từ nhiều thiết",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Hiệu suất truyền tải tổng hợp: Tốc độ khung dữ liệu (frame",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "mạng Wi-Fi lân cận, cải thiện hiệu suất trong môi trường mật độ",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 7,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Hỗ trợ 802.11ax trên băng tần 6 GHz đối với radio/băng tần",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 7,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Chuẩn bảo mật Wi-Fi: WPA2-PSK, WPA2-Enterprise, WPA3-",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 7,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ WMM (Wi-Fi Multimedia) Access Categories, cho phép",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 7,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ Traffic Shaping, có khả năng giới hạn băng thông (Rate",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 7,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "limiting) hoặc ưu tiên băng thông cho từng nhóm ứng dụng, từng",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 8,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Call, các ứng dụng học tập, bóp băng thông của các dịch vụ tải",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 8,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tiêu chuẩn IEEE: Hỗ trợ IEEE 802.11a/b/g/n/ac/ax/be, IEEE",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 8,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Bảo hành tại nơi sử dụng; trường hợp thiết bị lỗi không thể khắc",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Dung lượng chuyển mạch (Switching capacity): tối thiểu 200",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Tốc độ chuyển mạch gói tin (Layer 2/3 throughput hoặc",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ CPU: ARM dual-core tối thiểu 1.5 GHz",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ cấp nguồn PoE theo chuẩn IEEE 802.3af/802.3at; và hỗ",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "trợ IEEE 802.3bt Type 3 hoặc tương đương",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Có sẵn tối thiểu 4 x SFP28 (10G Uplink, 25G dùng để stacking)",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ tối đa 4094 VLAN ID, trong đó một số VLAN có thể",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ VLAN theo: Cổng vật lý (Port-based VLAN); Thẻ IEEE",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ Private VLAN, bao gồm các loại cổng Promiscuous,",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ Private VLAN Edge (PVE)/Protected Port, bao gồm khả",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ Guest VLAN và Unauthenticated VLAN.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ gán VLAN động thông qua RADIUS, kết hợp với cơ chế",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ Customer Premises Equipment (CPE) VLAN.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ Auto Surveillance VLAN (ASV) cho các thiết bị",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ VLAN Translation / Q-in-Q: Hỗ trợ ánh xạ C-VLAN sang S-",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "VLAN, Q-in-Q và Selective Q-in-Q; cho phép nhiều ánh xạ C-",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "VLAN/S-VLAN trên từng cổng, cấu hình TPID của S-VLAN và",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Jumbo frames: tối thiểu 9000 bytes",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ IEEE 802.3ad Link Aggregation Control Protocol",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ IEEE 802.1D Spanning Tree Protocol (STP)",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ IEEE 802.1S Multiple Spanning Tree Protocol (MSTP),",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ Per-VLAN Spanning Tree Plus (PVST+) và Rapid",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "hoặc lỗi cổng mạng, từ đó hạn chế nguy cơ hình thành vòng lặp",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "hoặc mất lưu lượng trong mạng chuyển mạch.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "DHCP đến máy chủ DHCP đặt tại VLAN khác.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "hoặc cổng truy cập của thiết bị đầu cuối.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ IGMP Snooping v1/v2/v3, tối thiểu 2.000 nhóm",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cho phép cấu hình giao diện Layer 3 trên: Cổng vật lý; Nhóm liên",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 10,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kết LAG; Giao diện VLAN SVI; Giao diện Loopback.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 11,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "DHCP giữa các miền IP/VLAN khác nhau.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 11,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Dung lượng chuyển mạch (Switching capacity): tối thiểu 800",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 11,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Tốc độ chuyển mạch gói tin (Layer 2/3 throughput hoặc",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 11,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "bị logic dùng chung 01 tập tin cấu hình, với băng thông xếp chồng",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Nguồn điện: tối thiểu 2 nguồn 1100WAC",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ nguồn dự phòng: hỗ trợ thay thế nóng ở cả 02 nguồn",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Hỗ trợ cấp nguồn PoE theo chuẩn IEEE 802.3af/802.3at; và hỗ",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "trợ IEEE 802.3bt (Type 3/Type 4) hoặc tương đương",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "802.3bt Type 4 trên tối thiểu 21 ports",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Có sẵn tối thiểu 24 ports hỗ trợ IEEE 802.3bt (Type 3/Type 4),",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Có sẵn tối thiểu 8 x 10G/25G, Network Module SFP+/SFP28",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "(SFP+), yêu cầu đảm bảo tương thích hoạt động 100% với thiết",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "bị chuyển mạch chính và hạ tầng mạng hiện hữu của Trường.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "thích hoạt động 100% với thiết bị chuyển mạch chính và hạ tầng",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Jumbo frames: tối thiểu 9198 bytes",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 12,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "+ Số lượng STP virtual ports (port* VLANs) cho giao thức PVST:",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "24 cổng 10/100/1000 Base-T; 04 cổng",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 24.0,
+          "unit": "cổng",
+          "raw": "24 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.0,
+          "unit": "cổng",
+          "raw": "04 cổng"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "DRAM: 512 MB; Flash: 256 MB",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 512.0,
+          "unit": "MB",
+          "raw": "512 MB"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 256.0,
+          "unit": "MB",
+          "raw": "256 MB"
+        }
+      ],
+      "unit": "MB"
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Capacity): 128 Gbps; Tốc độ chuyển tiếp gói",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 128.0,
+          "unit": "Gbps",
+          "raw": "128 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "tin (Forwarding Rate): 95.2 Mpps",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 95.2,
+          "unit": "Mpps",
+          "raw": "95.2 Mpps"
+        }
+      ],
+      "unit": "Mpps"
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Có tối thiểu 01 cổng Console chuyên dụng",
+      "numeric_constraints": [
+        {
+          "operator": ">=",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "tối thiểu 01 cổng"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "IEEE 802.3 10BASE-T; 802.3u 100BASE-",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 802.3,
+          "unit": "u",
+          "raw": "802.3u"
+        }
+      ],
+      "unit": "u"
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tên gói thầu: Mua sắm Switch thiết bị chuyển mạch và dịch vụ lắp đặt, cấu hình.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tóm tắt công việc chính của gói thầu: Mua sắm 93 Switch Thiết bị chuyển",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Nguồn vốn: Kinh phí thường xuyên.",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Hàng hóa chính hãng, mới 100%, chưa qua sử dụng, có nguồn",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Hàng hóa và phụ kiện kèm theo được bảo hành theo tiêu chuẩn",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "của nhà sản xuất; thời gian bảo hành (tính từ ngày nghiệm thu,",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 1,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Hàng hóa được đóng gói, vận chuyển, bàn giao, bảo hành tại địa",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "đương) và cổng USB phục vụ quản trị/nâng",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "tuyến IPv4: 512 IPv4 routes; VLAN hoạt",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "bị chuyển mạch thành một hệ thống logic",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "duy nhất (stacking/virtual chassis hoặc công",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "phòng của hệ thống (Virtual Stacking: Xếp",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Virtual Stacking: Xếp chồng ảo hỗn hợp).",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "VLAN hoặc công nghệ tương đương Private",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 2,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "phân loại VLAN theo MAC / Protocol / IP",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 3,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "VLAN. Hỗ trợ cơ chế đăng ký/phân phối",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 3,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Multicast: IGMP Snooping (kèm Querier và",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 3,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Fast Leave), Multicast VLAN, IGMP Filter",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 3,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "thống stacking; hỗ trợ tự động cô lập hoặc",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 3,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Hỗ trợ L2~L4-based ACL (bao gồm Port",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 3,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "802.1x authentication, Port Security, DHCP",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 3,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "cơ chế bảo vệ mặt phẳng điều khiển/CPU",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 3,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "CPU Protection hoặc công nghệ tương",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "trọng số WRR/WDRR hoặc tương đương;",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "phép switch tích hợp và tương tác linh hoạt",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "IEEE 802.3az EEE; 802.3x Flow Control;",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "IEEE 802.3ah (EFM); 802.lag CFM; 802.1D",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "IEEE 802.1x Port-Based Network Access",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Classification by Protocol & Port; 802.1AB",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 5,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "RFC 1157 (SNMP); 1213 (MIB-II); 1239;",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "lắp đặt, đấu nối và cấu hình thiết bị mới; cấu hình các thông số mạng, VLAN, định tuyến,",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "nghiệm thu tại từng Công an xã, phường; bảo đảm thiết bị hoạt động ổn định, các cổng kết",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600615415",
+      "source_file": "IB2600615415_ChuongV_Switch_CATPDN.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "nối hoạt động theo thiết kế, kết nối được với hệ thống mạng hiện có, các VLAN/chính sách",
+      "numeric_constraints": [],
+      "unit": null
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "-Độ phân giải: 12 MP; 8 MP; 6 MP; 5 MP; 4 MP; 3 MP; 1080p; 720p; 960p; D1; CIF;",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.0,
+          "unit": "MP",
+          "raw": "4 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 3.0,
+          "unit": "MP",
+          "raw": "3 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 22,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "12 MP; 8 MP; 6 MP; 5 MP; 4 MP; 3 MP; 1080p; 720p;",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.0,
+          "unit": "MP",
+          "raw": "4 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 3.0,
+          "unit": "MP",
+          "raw": "3 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 38,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "12 MP; 8 MP; 6 MP; 5 MP; 4 MP; 3 MP; 1080p; 720p;",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.0,
+          "unit": "MP",
+          "raw": "4 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 3.0,
+          "unit": "MP",
+          "raw": "3 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 54,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "12 MP; 8 MP; 6 MP; 5 MP; 4 MP; 3 MP; 1080p; 720p;",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.0,
+          "unit": "MP",
+          "raw": "4 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 3.0,
+          "unit": "MP",
+          "raw": "3 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 70,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "12 MP; 8 MP; 6 MP; 5 MP; 4 MP; 3 MP; 1080p; 720p;",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.0,
+          "unit": "MP",
+          "raw": "4 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 3.0,
+          "unit": "MP",
+          "raw": "3 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 87,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "12 MP; 8 MP; 6 MP; 5 MP; 4 MP; 3 MP; 1080p; 720p;",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.0,
+          "unit": "MP",
+          "raw": "4 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 3.0,
+          "unit": "MP",
+          "raw": "3 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 104,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "12 MP; 8 MP; 6 MP; 5 MP; 4 MP; 3 MP; 1080p; 720p;",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.0,
+          "unit": "MP",
+          "raw": "4 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 3.0,
+          "unit": "MP",
+          "raw": "3 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 120,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "12 MP; 8 MP; 6 MP; 5 MP; 4 MP; 3 MP; 1080p; 720p;",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.0,
+          "unit": "MP",
+          "raw": "4 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 3.0,
+          "unit": "MP",
+          "raw": "3 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Tắt AI: 160 Mbps đầu vào, 128 Mbps ghi hình và 60 Mbps đầu ra",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 160.0,
+          "unit": "Mbps",
+          "raw": "160 Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 128.0,
+          "unit": "Mbps",
+          "raw": "128 Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Mbps",
+          "raw": "60 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Tắt AI: 1 kênh 12 MP@30 fps; 2 kênh 8 MP@30 fps; 2 kênh 6 MP@30 fps; 3 kênh 5",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 1 kênh 12 MP@30 fps; 1 kênh 8 MP@30 fps; 2 kênh 6 MP@30 fps; 2 kênh 5",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tần số nguồn: 50 Hz, 60Hz.",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 50.0,
+          "unit": "Hz",
+          "raw": "50 Hz"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Hz",
+          "raw": "60Hz"
+        }
+      ],
+      "unit": "Hz"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "4K@60Hz)hỗ trợ tối đa 4K@30Hz, một số nguồn ghi nhận nhận tín hiệu đầu vào",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Hz",
+          "raw": "60Hz"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 30.0,
+          "unit": "Hz",
+          "raw": "30Hz"
+        }
+      ],
+      "unit": "Hz"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Chuẩn HDMI: HDMI 1.4. Độ phân giải: 4K@30Hz. Bằng thông: 10.2Gbps.",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 30.0,
+          "unit": "Hz",
+          "raw": "30Hz"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.2,
+          "unit": "Gbps",
+          "raw": "10.2Gbps"
+        }
+      ],
+      "unit": "Hz"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Chuẩn HDMI: HDMI 2.0. Độ phân giải: 4K@30Hz. Bằng thông: 10.2Gbps.",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 30.0,
+          "unit": "Hz",
+          "raw": "30Hz"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.2,
+          "unit": "Gbps",
+          "raw": "10.2Gbps"
+        }
+      ],
+      "unit": "Hz"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 80 Mbps đầu vào, 80 Mbps ghi hình và 60 Mbps đầu ra.",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 80.0,
+          "unit": "Mbps",
+          "raw": "80 Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Mbps",
+          "raw": "60 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 13,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Nguồn tích hợp sẵn: 100–240 VAC/VDC, 47–63 Hz,",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 240.0,
+          "unit": "VAC",
+          "raw": "240 VAC"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 63.0,
+          "unit": "Hz",
+          "raw": "63 Hz"
+        }
+      ],
+      "unit": "VAC"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 15,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 90.0,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        },
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 16,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Công suất PoE: Cổng 1–8 ≤ 30 W, tổng công suất ≤ 60 W.",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        },
+        {
+          "operator": "<=",
+          "value": 60.0,
+          "unit": "W",
+          "raw": "≤ 60 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 17,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        },
+        {
+          "operator": "<=",
+          "value": 36.0,
+          "unit": "W",
+          "raw": "≤ 36 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 18,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "Gbps",
+          "raw": "1 Gbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.0,
+          "unit": "Gbps",
+          "raw": "10 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 20,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Loại: Gigabit (1000Mbps)/ 16 Cổng/ Vỏ Thép).",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 16.0,
+          "unit": "Cổng",
+          "raw": "16 Cổng"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 21,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 80 Mbps đầu vào, 80 Mbps ghi hình và 60 Mbps",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 80.0,
+          "unit": "Mbps",
+          "raw": "80 Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Mbps",
+          "raw": "60 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 22,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Tắt AI: 1 kênh 12 MP@30 fps; 2 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 22,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 3 kênh 5 MP@30 fps; 4 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 22,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 1 kênh 12 MP@30 fps; 1 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 22,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 2 kênh 5 MP@30 fps; 3 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 23,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "2 cổng (1 cổng USB 2.0 mặt trước, 1 cổng USB 2.0 mặt",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 2.0,
+          "unit": "cổng",
+          "raw": "2 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 24,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "1 cổng (Cổng Ethernet 10/100/1000 Mbps, RJ-45)",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000 Mbps"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 31,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Nguồn tích hợp sẵn: 100–240 VAC/VDC, 47–63 Hz,",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 240.0,
+          "unit": "VAC",
+          "raw": "240 VAC"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 63.0,
+          "unit": "Hz",
+          "raw": "63 Hz"
+        }
+      ],
+      "unit": "VAC"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 32,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 90.0,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        },
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 34,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        },
+        {
+          "operator": "<=",
+          "value": 36.0,
+          "unit": "W",
+          "raw": "≤ 36 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 35,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "Gbps",
+          "raw": "1 Gbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.0,
+          "unit": "Gbps",
+          "raw": "10 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 36,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Loại: Gigabit (1000Mbps)/ 16 Cổng/ Vỏ Thép).",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 16.0,
+          "unit": "Cổng",
+          "raw": "16 Cổng"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 37,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 80 Mbps đầu vào, 80 Mbps ghi hình và 60 Mbps",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 80.0,
+          "unit": "Mbps",
+          "raw": "80 Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Mbps",
+          "raw": "60 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 38,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Tắt AI: 1 kênh 12 MP@30 fps; 2 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 38,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 3 kênh 5 MP@30 fps; 4 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 38,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 1 kênh 12 MP@30 fps; 1 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 38,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 2 kênh 5 MP@30 fps; 3 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 39,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "2 cổng (1 cổng USB 2.0 mặt trước, 1 cổng USB 2.0 mặt",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 2.0,
+          "unit": "cổng",
+          "raw": "2 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 40,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "1 cổng (Cổng Ethernet 10/100/1000 Mbps, RJ-45)",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000 Mbps"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 47,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Nguồn tích hợp sẵn: 100–240 VAC/VDC, 47–63 Hz,",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 240.0,
+          "unit": "VAC",
+          "raw": "240 VAC"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 63.0,
+          "unit": "Hz",
+          "raw": "63 Hz"
+        }
+      ],
+      "unit": "VAC"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 48,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 90.0,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        },
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 50,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        },
+        {
+          "operator": "<=",
+          "value": 36.0,
+          "unit": "W",
+          "raw": "≤ 36 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 51,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "Gbps",
+          "raw": "1 Gbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.0,
+          "unit": "Gbps",
+          "raw": "10 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 52,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Loại: Gigabit (1000Mbps)/ 16 Cổng/ Vỏ Thép).",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 16.0,
+          "unit": "Cổng",
+          "raw": "16 Cổng"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 53,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 80 Mbps đầu vào, 80 Mbps ghi hình và 60 Mbps",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 80.0,
+          "unit": "Mbps",
+          "raw": "80 Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Mbps",
+          "raw": "60 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 54,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Tắt AI: 1 kênh 12 MP@30 fps; 2 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 54,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 3 kênh 5 MP@30 fps; 4 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 54,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 1 kênh 12 MP@30 fps; 1 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 54,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 2 kênh 5 MP@30 fps; 3 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 55,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "2 cổng (1 cổng USB 2.0 mặt trước, 1 cổng USB 2.0 mặt",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 2.0,
+          "unit": "cổng",
+          "raw": "2 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 56,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "1 cổng (Cổng Ethernet 10/100/1000 Mbps, RJ-45)",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000 Mbps"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 63,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Nguồn tích hợp sẵn: 100–240 VAC/VDC, 47–63 Hz,",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 240.0,
+          "unit": "VAC",
+          "raw": "240 VAC"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 63.0,
+          "unit": "Hz",
+          "raw": "63 Hz"
+        }
+      ],
+      "unit": "VAC"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 64,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 90.0,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        },
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 66,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        },
+        {
+          "operator": "<=",
+          "value": 36.0,
+          "unit": "W",
+          "raw": "≤ 36 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 67,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "Gbps",
+          "raw": "1 Gbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.0,
+          "unit": "Gbps",
+          "raw": "10 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 68,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Loại: Gigabit (1000Mbps)/ 16 Cổng/ Vỏ Thép).",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 16.0,
+          "unit": "Cổng",
+          "raw": "16 Cổng"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 69,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 80 Mbps đầu vào, 80 Mbps ghi hình và 60 Mbps",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 80.0,
+          "unit": "Mbps",
+          "raw": "80 Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Mbps",
+          "raw": "60 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 70,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Tắt AI: 1 kênh 12 MP@30 fps; 2 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 70,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 3 kênh 5 MP@30 fps; 4 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 70,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 1 kênh 12 MP@30 fps; 1 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 70,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 2 kênh 5 MP@30 fps; 3 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 71,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "2 cổng (1 cổng USB 2.0 mặt trước, 1 cổng USB 2.0 mặt",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 2.0,
+          "unit": "cổng",
+          "raw": "2 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 72,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "1 cổng (Cổng Ethernet 10/100/1000 Mbps, RJ-45)",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000 Mbps"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 79,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Nguồn tích hợp sẵn: 100–240 VAC/VDC, 47–63 Hz,",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 240.0,
+          "unit": "VAC",
+          "raw": "240 VAC"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 63.0,
+          "unit": "Hz",
+          "raw": "63 Hz"
+        }
+      ],
+      "unit": "VAC"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 80,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 90.0,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        },
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 81,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Công suất PoE: Cổng 1–8 ≤ 30 W, tổng công suất ≤ 60 W.",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        },
+        {
+          "operator": "<=",
+          "value": 60.0,
+          "unit": "W",
+          "raw": "≤ 60 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 82,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        },
+        {
+          "operator": "<=",
+          "value": 36.0,
+          "unit": "W",
+          "raw": "≤ 36 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 84,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "Gbps",
+          "raw": "1 Gbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.0,
+          "unit": "Gbps",
+          "raw": "10 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 85,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Loại: Gigabit (1000Mbps)/ 16 Cổng/ Vỏ Thép).",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 16.0,
+          "unit": "Cổng",
+          "raw": "16 Cổng"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 86,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 80 Mbps đầu vào, 80 Mbps ghi hình và 60 Mbps",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 80.0,
+          "unit": "Mbps",
+          "raw": "80 Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Mbps",
+          "raw": "60 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 87,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Tắt AI: 1 kênh 12 MP@30 fps; 2 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 87,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 3 kênh 5 MP@30 fps; 4 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 87,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 1 kênh 12 MP@30 fps; 1 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 87,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 2 kênh 5 MP@30 fps; 3 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 88,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "2 cổng (1 cổng USB 2.0 mặt trước, 1 cổng USB 2.0 mặt",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 2.0,
+          "unit": "cổng",
+          "raw": "2 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 89,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "1 cổng (Cổng Ethernet 10/100/1000 Mbps, RJ-45)",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000 Mbps"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 96,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Nguồn tích hợp sẵn: 100–240 VAC/VDC, 47–63 Hz,",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 240.0,
+          "unit": "VAC",
+          "raw": "240 VAC"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 63.0,
+          "unit": "Hz",
+          "raw": "63 Hz"
+        }
+      ],
+      "unit": "VAC"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 97,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 90.0,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        },
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 98,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Công suất PoE: Cổng 1–8 ≤ 30 W, tổng công suất ≤ 60 W.",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        },
+        {
+          "operator": "<=",
+          "value": 60.0,
+          "unit": "W",
+          "raw": "≤ 60 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 99,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        },
+        {
+          "operator": "<=",
+          "value": 36.0,
+          "unit": "W",
+          "raw": "≤ 36 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 101,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "Gbps",
+          "raw": "1 Gbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.0,
+          "unit": "Gbps",
+          "raw": "10 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 102,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Loại: Gigabit (1000Mbps)/ 16 Cổng/ Vỏ Thép).",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 16.0,
+          "unit": "Cổng",
+          "raw": "16 Cổng"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 103,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 80 Mbps đầu vào, 80 Mbps ghi hình và 60 Mbps",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 80.0,
+          "unit": "Mbps",
+          "raw": "80 Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Mbps",
+          "raw": "60 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 104,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Tắt AI: 1 kênh 12 MP@30 fps; 2 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 104,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 3 kênh 5 MP@30 fps; 4 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 104,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 1 kênh 12 MP@30 fps; 1 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 104,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 2 kênh 5 MP@30 fps; 3 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 105,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "2 cổng (1 cổng USB 2.0 mặt trước, 1 cổng USB 2.0 mặt",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 2.0,
+          "unit": "cổng",
+          "raw": "2 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 106,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "1 cổng (Cổng Ethernet 10/100/1000 Mbps, RJ-45)",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000 Mbps"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 113,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Nguồn tích hợp sẵn: 100–240 VAC/VDC, 47–63 Hz,",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 240.0,
+          "unit": "VAC",
+          "raw": "240 VAC"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 63.0,
+          "unit": "Hz",
+          "raw": "63 Hz"
+        }
+      ],
+      "unit": "VAC"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 114,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 90.0,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        },
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 116,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        },
+        {
+          "operator": "<=",
+          "value": 36.0,
+          "unit": "W",
+          "raw": "≤ 36 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 117,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "Gbps",
+          "raw": "1 Gbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.0,
+          "unit": "Gbps",
+          "raw": "10 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 118,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Loại: Gigabit (1000Mbps)/ 16 Cổng/ Vỏ Thép).",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 16.0,
+          "unit": "Cổng",
+          "raw": "16 Cổng"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 119,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 80 Mbps đầu vào, 80 Mbps ghi hình và 60 Mbps",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 80.0,
+          "unit": "Mbps",
+          "raw": "80 Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 60.0,
+          "unit": "Mbps",
+          "raw": "60 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 120,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Tắt AI: 1 kênh 12 MP@30 fps; 2 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 120,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 3 kênh 5 MP@30 fps; 4 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 120,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Bật AI: 1 kênh 12 MP@30 fps; 1 kênh 8 MP@30 fps; 2",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "MP",
+          "raw": "12 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 8.0,
+          "unit": "MP",
+          "raw": "8 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 120,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "kênh 6 MP@30 fps; 2 kênh 5 MP@30 fps; 3 kênh 4",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 6.0,
+          "unit": "MP",
+          "raw": "6 MP"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 5.0,
+          "unit": "MP",
+          "raw": "5 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 121,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "2 cổng (1 cổng USB 2.0 mặt trước, 1 cổng USB 2.0 mặt",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 2.0,
+          "unit": "cổng",
+          "raw": "2 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 122,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "1 cổng (Cổng Ethernet 10/100/1000 Mbps, RJ-45)",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "cổng",
+          "raw": "1 cổng"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000 Mbps"
+        }
+      ],
+      "unit": "cổng"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 129,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Nguồn tích hợp sẵn: 100–240 VAC/VDC, 47–63 Hz,",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 240.0,
+          "unit": "VAC",
+          "raw": "240 VAC"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 63.0,
+          "unit": "Hz",
+          "raw": "63 Hz"
+        }
+      ],
+      "unit": "VAC"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 130,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–2 ≤ 90 W, Cổng 3–16 ≤ 30 W, tổng công suất ≤",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 90.0,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        },
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 132,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Cổng 1–4 ≤ 30 W, tổng công suất ≤ 36 W",
+      "numeric_constraints": [
+        {
+          "operator": "<=",
+          "value": 30.0,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        },
+        {
+          "operator": "<=",
+          "value": 36.0,
+          "unit": "W",
+          "raw": "≤ 36 W"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 133,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Tốc độ truyền tải: 1 Gbps (một số nhà phân phối ghi nhận hỗ trợ tới 10 Gbps ở điều kiện",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1.0,
+          "unit": "Gbps",
+          "raw": "1 Gbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.0,
+          "unit": "Gbps",
+          "raw": "10 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 134,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Loại: Gigabit (1000Mbps)/ 16 Cổng/ Vỏ Thép).",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000Mbps"
+        },
+        {
+          "operator": "exact_or_unspecified",
+          "value": 16.0,
+          "unit": "Cổng",
+          "raw": "16 Cổng"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 4,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Đầu vào: HDMI (hỗ trợ tối đa 4K@30Hz, một số nguồn ghi nhận nhận tín hiệu đầu vào",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 30.0,
+          "unit": "Hz",
+          "raw": "30Hz"
+        }
+      ],
+      "unit": "Hz"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "MP@30 fps; 4 kênh 4 MP@30 fps; 8 kênh 1080p@30 fps",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.0,
+          "unit": "MP",
+          "raw": "4 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "MP@30 fps; 3 kênh 4 MP@30 fps; 7 kênh 1080p@30 fps",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 4.0,
+          "unit": "MP",
+          "raw": "4 MP"
+        }
+      ],
+      "unit": "MP"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 6,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Nguồn cấp: 12 VDC, 4A.",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 12.0,
+          "unit": "VDC",
+          "raw": "12 VDC"
+        }
+      ],
+      "unit": "VDC"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 9,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "6 (Tổng băng thông: 24 M)",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 24.0,
+          "unit": "M",
+          "raw": "24 M"
+        }
+      ],
+      "unit": "M"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 13,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "6 (Tổng băng thông: 24 M)",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 24.0,
+          "unit": "M",
+          "raw": "24 M"
+        }
+      ],
+      "unit": "M"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 13,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Dung lượng: 10TB.",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 10.0,
+          "unit": "TB",
+          "raw": "10TB"
+        }
+      ],
+      "unit": "TB"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 13,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "Mô tả các khe cắm chức năng Cổng 1–16: 16 × RJ-45 10/100 Mbps (PoE); Cổng 17–",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 100.0,
+          "unit": "Mbps",
+          "raw": "100 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 13,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "18: 2 × RJ-45 10/100/1000 Mbps (combo); Cổng 17–",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 13,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "18: 2 × SFP 1000 Mbps (combo)",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 1000.0,
+          "unit": "Mbps",
+          "raw": "1000 Mbps"
+        }
+      ],
+      "unit": "Mbps"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 14,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "IEEE802.3; IEEE802.3u; IEEE802.3x; IEEE802.3ab;",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 802.3,
+          "unit": "u",
+          "raw": "802.3u"
+        }
+      ],
+      "unit": "u"
+    },
+    {
+      "package_id": "IB2600630190",
+      "source_file": "IB2600630190_ChuongV_Camera_ThueTQ.pdf",
+      "page_number": 15,
+      "page_type": "text_native",
+      "section": "chapter_5",
+      "requirement_text": "- Dung lượng chuyển mạch: 2 Gbps.",
+      "numeric_constraints": [
+        {
+          "operator": "exact_or_unspecified",
+          "value": 2.0,
+          "unit": "Gbps",
+          "raw": "2 Gbps"
+        }
+      ],
+      "unit": "Gbps"
+    }
+  ]
+}
