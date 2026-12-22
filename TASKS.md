@@ -5,13 +5,13 @@
 > ```bash
 > python scripts/sync_tasks.py set T1-01 done --note "Đã tải 3 E-HSMT + 25 Datasheet"
 > ```
-> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-21T21:12:59+07:00`)*
+> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-22T17:31:25+07:00`)*
 
 ---
 
 ## 📊 Tổng quan Tiến độ
 
-- **Toàn đội:** `1/17` hoàn thành — `█░░░░░░░░░░░░░░░ 6%` *(Đang làm: **0** · Review: **0**)*
+- **Toàn đội:** `1/17` hoàn thành — `█░░░░░░░░░░░░░░░ 6%` *(Đang làm: **1** · Review: **0**)*
 - **Mốc 1:** `1/6` — `██░░░░░░░░░░ 17%`
 - **Mốc 2:** `0/6` — `░░░░░░░░░░░░ 0%`
 - **Mốc 3:** `0/5` — `░░░░░░░░░░░░ 0%`
@@ -37,7 +37,7 @@
 | [ ] | **`T1-02`** | Nguyễn Gia Huy | Ngày 22/12 (Khai mạc): Nhận tài liệu API từ BTC, test gọi thật SmartReader, SmartBot & vnSocial | Log test API VNPT AI chạy thành công | Mục 4 (25đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
 | [ ] | **`T2-01`** | Khúc Thế Hồng Phong | Thiết kế Rule Engine Audit/Fix, TCO Cost Schema (giá thiết bị, nhà cung cấp/chiết khấu, license, bảo hành, phụ kiện), Pareto 3 mức giá, Calibrated Monte Carlo (input từ Market Benchmarking) & Daily Email; vẽ 3 sơ đồ kiến trúc | 3 sơ đồ PNG (Sovereign Cloud, Hybrid + Monte Carlo Flow, User Flow) | Mục 5 (15đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
 | [x] | **`T3-01`** | Nguyễn Xuân Hoàng | Dựng khung Web Prototype (React/Next.js) cho 4 màn hình: Audit/Fix & X-Ray, Market Benchmark + TCO Cost Optimizer + 3 gói giá, Biểu đồ Monte Carlo Win%/Profit, Daily Digest & Go/No-Go | Repo Frontend chạy local đủ 4 màn hình khung | Mục 5 (15đ) | `22/12 (22:00)` | ✅ Hoàn thành | frontend/ · React + Vite, đủ 4 màn hình mẫu, benchmark/TCO, biểu đồ và CSV. Đã build và thử trên Chrome. Xem frontend/README.md. |
-| [ ] | **`T4-01`** | Nguyễn Xuân Huy | Gửi mini-survey 5 câu lấy phản hồi thực tế + gom số liệu 2025/NĐ 214/TT 79 + lập Outline 6 phần Proposal theo template BTC | Link Survey + Outline 6 phần chốt cứng | Mục 1–3 (50đ) | `22/12 (22:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T4-01`** | Nguyễn Xuân Huy | Gửi mini-survey 5 câu lấy phản hồi thực tế + gom số liệu 2025/NĐ 214/TT 79 + lập Outline 6 phần Proposal theo template BTC | Link Survey + Outline 6 phần chốt cứng | Mục 1–3 (50đ) | `22/12 (22:00)` | 🟡 Đang làm | Đang chuẩn bị mini-survey; outline và tổng hợp nguồn chưa hoàn tất |
 
 ---
 

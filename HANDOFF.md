@@ -82,3 +82,4 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 - `2026-12-21`: Khởi tạo hệ thống Multi-Agent (`tasks/*.json`, `scripts/sync_tasks.py`, `TASKS.md`, `AGENTS.md`, `HANDOFF.md`).
 - `2026-12-21`: Nâng cấp Trụ cột 2 & 3 — thêm **Market Benchmarking** (Tech #1) và **TCO Cost Optimization** (Tech #2); Monte Carlo chuyển sang **Calibrated** theo phân khúc. Thêm đối thủ **Anovatech Bid Intelligence** vào phân tích cạnh tranh.
 - `2026-12-21 21:11 GMT+7` · Tech #3 bàn giao T3-01 trong `frontend/` với bốn màn hình React và kịch bản kiểm tra tại `frontend/README.md`.
+- `2026-12-22` · Tech #4: Soạn mini-survey 5 câu tại `docs/proposal/SURVEY.md`; chưa tạo form, chưa gửi và chưa có phản hồi. T4-01 còn cần link khảo sát, tổng hợp nguồn và outline.
