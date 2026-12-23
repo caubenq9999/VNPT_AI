@@ -64,9 +64,9 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 
 - [x] **Xác nhận đăng ký đội thi thành công** (`S-01`)
   - *Ghi chú:* Đã xem ảnh email BTC cấp tài khoản nộp bài; không lưu ảnh hoặc thông tin đăng nhập trong repo.
-- [ ] **Link mini-survey 5 câu & Outline chốt cứng 6 phần Proposal** (`T4-01`)
-  - *Đường dẫn dự kiến:* `docs/proposal/OUTLINE.md`
-  - *Ghi chú:* Chưa bàn giao.
+- [x] **Link mini-survey 5 câu & Outline chốt cứng 6 phần Proposal** (`T4-01`)
+  - *Link khảo sát:* https://tally.so/r/Eq0Wrq (thiết kế câu hỏi tại [`docs/proposal/SURVEY.md`](docs/proposal/SURVEY.md), đã đăng group Đấu thầu Online, đang tiếp tục thu thập phản hồi).
+  - *Outline 6 phần (100đ / 16 tiêu chí con):* [`docs/proposal/OUTLINE.md`](docs/proposal/OUTLINE.md) — đồng bộ đầy đủ với `sec4_ai.md` & `sec6_risk.md` (Tech #1), kèm bảng tham chiếu chung & từ điển thuật ngữ Việt–Anh.
 - [ ] **Bản Proposal Tiếng Việt Freeze (`GATE-2`) & Tiếng Anh (`T4-03`)**
   - *Đường dẫn dự kiến:* `docs/proposal/FINAL_VI.md`, `docs/proposal/FINAL_EN.md`
   - *Ghi chú:* Chưa bàn giao.
@@ -83,3 +83,4 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 - `2026-12-22` · Cả team: Người dùng xác nhận đăng ký đội thi thành công; chưa lưu ảnh/email xác nhận trong repo.
 - `2026-12-22` · Cả team: Đã xem ảnh email BTC cấp tài khoản nộp bài làm bằng chứng; không lưu ảnh hoặc thông tin đăng nhập trong repo.
 - `2026-12-23` · Tech #1 (Nguyễn Gia Huy): Hoàn thành `T1-01` (3 E-HSMT Chương V thật 160p text-native + 32 datasheet PDF từ 10 hãng + 44 bản ghi KQLCNT thật trên `muasamcong.mof.gov.vn`), `T1-03` (POC `xray_engine`, `market_benchmark`, `daily_digest` khớp `frontend/src/data.ts`), `T1-04` (`docs/proposal/sec4_ai.md` & `sec6_risk.md`); `T1-02` đang `in_progress` chờ key BTC để chạy `ai_pipeline/test_vnpt_apis.py --live`.
+- `2026-12-23` · Tech #4 (Nguyễn Xuân Huy): Hoàn thành `T4-01` — chốt dàn ý 6 phần / 16 tiêu chí con (100đ), bảng tham chiếu chung và từ điển thuật ngữ Việt–Anh tại `docs/proposal/OUTLINE.md` (đồng bộ với `sec4_ai.md`, `sec6_risk.md` và khảo sát https://tally.so/r/Eq0Wrq).
