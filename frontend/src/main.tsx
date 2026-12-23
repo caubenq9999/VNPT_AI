@@ -1,18 +1,29 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useMemo, useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
-  Bell, ChartNoAxesCombined, ChevronRight, CircleHelp, ClipboardCheck, Download,
-  FileSpreadsheet, Files, FileText, FolderOpen, Menu, Newspaper, RotateCcw,
+  Bell, CalendarClock, ChartNoAxesCombined, ChevronRight, CircleHelp, ClipboardCheck, Download,
+  FileSpreadsheet, Files, FileText, LayoutGrid, Search, Menu, Pause, Play, Newspaper, RotateCcw,
   ShieldCheck, SlidersHorizontal, X,
 } from 'lucide-react'
-import { ciscoPdf, costs, findings, money, project, simulation, tiers, updates } from './data'
+import { ciscoEvidence } from './tech1Data'
+import { money, simulation } from './data'
+import { Liquid } from './Liquid'
 import { Audit } from './Audit'
 import { Pricing, Simulation, Digest } from './Strategy'
 import { Dialog, download } from './ui'
-import '@fontsource-variable/inter'
+import '@fontsource-variable/plus-jakarta-sans'
+import { LayoutGroup, MotionConfig } from 'framer-motion'
+import { FileInput } from 'lucide-react'
+import { TenderProvider, formatDeadline, useTender } from './TenderData'
+import { Copilot } from './Copilot'
+const ImportTender = lazy(() => import('./ImportTender'))
 import './style.css'
+import './studio.css'
+
+const Overview = lazy(() => import('./Overview'))
 
 const pages = {
+  overview: { label: 'Tổng quan', icon: LayoutGrid },
   audit: { label: 'Kiểm tra hồ sơ', icon: ClipboardCheck },
   cost: { label: 'Tối ưu giá', icon: SlidersHorizontal },
   simulation: { label: 'Mô phỏng cạnh tranh', icon: ChartNoAxesCombined },
@@ -33,13 +44,22 @@ const panelNames = {
   catalog: 'Catalogue thiết bị',
 }
 
-function currentPage(): Page {
-  const key = location.hash.slice(1)
-  return Object.hasOwn(pages, key) ? key as Page : 'audit'
-}
+function Workspace() {
+  const { data, source } = useTender()
+  const { project, findings, costs, pricing_tiers: tiers, market, updates } = data
+  const [importing, setImporting] = useState(false)
+  const [emailOpen, setEmailOpen] = useState(false)
+  const [inspected, setInspected] = useState('')
 
-function App() {
-  const [page, setPage] = useState(currentPage)
+  const [route, setRoute] = useState(location.hash)
+  const [key, target] = route.slice(1).split('/')
+  const page = Object.hasOwn(pages, key) ? key as Page : 'overview'
+  const [paused, setPaused] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+  const [collapsed, setCollapsed] = useState(false)
+  const [query, setQuery] = useState('')
+  const matches = (text: string) => text.toLowerCase().includes(query.toLowerCase().trim())
+  const links = Object.entries(pages).filter(([, item]) => matches(item.label))
+  const docs = documents.filter(doc => matches(doc.title) && (source === 'sample' || doc.key !== 'catalog'))
   const [menu, setMenu] = useState(false)
   const [panel, setPanel] = useState<Panel | null>(null)
   const [fixed, setFixed] = useState<string[]>([])
@@ -55,12 +75,16 @@ function App() {
   const reduced = costs.reduce((sum, c) => sum + c.optimized, 0)
   const cost = optimized ? reduced : baseline
   const selected = tiers[tier]
-  const evaluate = simulation(count, shift)
+  const evaluate = useMemo(() => simulation(count, shift, project.budget, market), [count, shift, project.budget, market])
   const results = tiers.map(t => ({ ...t, ...evaluate(t.price, cost + t.extra) }))
 
   useEffect(() => {
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
+    const updateMotion = () => setPaused(motion.matches)
+    motion.addEventListener('change', updateMotion)
     const navigate = () => {
-      setPage(currentPage())
+      setRoute(location.hash)
+      setQuery('')
       setMenu(false)
       setPanel(null)
       window.scrollTo(0, 0)
@@ -69,6 +93,7 @@ function App() {
     window.addEventListener('hashchange', navigate)
     window.addEventListener('keydown', escape)
     return () => {
+      motion.removeEventListener('change', updateMotion)
       window.removeEventListener('hashchange', navigate)
       window.removeEventListener('keydown', escape)
     }
@@ -91,7 +116,7 @@ function App() {
 
   function exportReport() {
     const rows = [
-      ['Gói thầu', project.id, project.title, 'Dữ liệu minh họa'],
+      ['Gói thầu', project.id, project.title, source === 'sample' ? 'Hồ sơ mẫu · benchmark e-GP' : 'JSON đã nhập'],
       ['Mã', 'Tiêu chí', 'Trang mời thầu', 'Yêu cầu', 'Tài liệu', 'Trang', 'Dữ liệu ban đầu', 'Kết quả', 'Sau xác nhận'],
       ...findings.map(f => [
         f.id, f.title, f.page_number, f.requirement, f.source, f.draftPage, f.value,
@@ -109,25 +134,30 @@ function App() {
     ).join('\r\n'), 'text/csv')
   }
 
-  return <>
+  const agentFinding = (page === 'audit' && findings.find(f => f.id === inspected)) || remaining.find(f => f.status === 'fail') || remaining[0]
+  return <MotionConfig reducedMotion={paused ? 'always' : 'user'} transition={{type:'spring',stiffness:380,damping:30}}><LayoutGroup><div className={collapsed ? 'shell compact' : 'shell'} data-paused={paused}>
     {menu && <button className="scrim" onClick={() => setMenu(false)} aria-label="Đóng điều hướng" />}
     <aside className={'sidebar' + (menu ? ' open' : '')}>
-      <a className="brand" href="#audit" onClick={() => setMenu(false)}>
-        <ShieldCheck size={35} strokeWidth={2.4} />
+      <a className="brand" href="#overview" onClick={() => setMenu(false)}>
+        <ShieldCheck />
         <span>BidTrap <b>Hunter</b></span>
       </a>
       <button className="mobile closeNav" aria-label="Đóng menu" onClick={() => setMenu(false)}><X /></button>
-      <nav>
-        <h2>Không gian làm việc</h2>
-        {Object.entries(pages).map(([id, item]) =>
-          <a key={id} href={'#' + id} aria-current={page === id ? 'page' : undefined} onClick={() => setMenu(false)}>
+      <label className="navSearch"><Search />
+        <input type="search" placeholder="Tìm trong menu…" aria-label="Tìm trong menu" value={query} onChange={e => setQuery(e.target.value)} />
+      </label>
+      <nav aria-label="Điều hướng">
+        {!links.length && !docs.length && <p>Không tìm thấy mục phù hợp.</p>}
+        {links.length > 0 && <h2>Không gian làm việc</h2>}
+        {links.map(([id, item]) =>
+          <a key={id} href={'#' + id} aria-current={page === id ? 'page' : undefined} onClick={() => { setMenu(false); setQuery('') }}>
             <item.icon />{item.label}
           </a>
         )}
-        <h2>Tài liệu gói thầu</h2>
-        {documents.map(doc =>
-          <button key={doc.key} onClick={() => { setMenu(false); setPanel(doc.key) }}>
-            <doc.icon />{doc.title}<ChevronRight className="trailing" />
+        {docs.length > 0 && <h2>Tài liệu gói thầu</h2>}
+        {docs.map(doc =>
+          <button key={doc.key} onClick={() => { setMenu(false); setPanel(doc.key); setQuery('') }}>
+            <doc.icon className={doc.key} />{doc.title}<ChevronRight className="trailing" />
           </button>
         )}
       </nav>
@@ -139,27 +169,44 @@ function App() {
     </aside>
     <div className="workspace">
       <header>
+        <button className="fold" aria-expanded={!collapsed} aria-label={collapsed ? 'Mở rộng menu' : 'Thu gọn menu'} onClick={() => setCollapsed(!collapsed)}><ChevronRight /></button>
         <button className="mobile" aria-label="Mở điều hướng" onClick={() => setMenu(true)}><Menu /></button>
-        <div className="crumbs"><FolderOpen /> <span>Gói thầu</span><ChevronRight /> <b>{project.id}</b></div>
+        <div className="crumbs"><span>Gói thầu</span><span>/</span> <b>{project.id}</b></div>
         <div className="tools">
-          <span className="sample">Dữ liệu mẫu</span>
+          <span className="deadline"><CalendarClock />Đóng thầu {formatDeadline(project.deadline)}</span>
+          <button className="importTrigger" title="Nhập gói thầu JSON" aria-label="Nhập gói thầu JSON" onClick={() => setImporting(true)}><FileInput/><span>Nhập JSON</span></button>
+          <span className="sample">{source === 'sample' ? 'Hồ sơ mẫu' : 'JSON đã nhập'}</span>
+          <button className="motion icon" onClick={() => setPaused(!paused)}
+            title={paused ? 'Bật chuyển động' : 'Tạm dừng chuyển động'} aria-label={paused ? 'Bật chuyển động' : 'Tạm dừng chuyển động'}>
+            {paused ? <Play /> : <Pause />}
+          </button>
           <a className="bell" href="#digest" aria-label={'Mở bản tin, ' + unread + ' tin chưa đọc'}><Bell />{unread > 0 && <i />}</a>
         </div>
       </header>
       <main>
         <div className="pageTitle">
-          <div><h1>{pages[page].label}</h1><p>{project.title}</p></div>
-          <button className="primary" aria-label="Xuất báo cáo" onClick={exportReport}><Download /> Xuất báo cáo</button>
+          <Liquid paused={paused} />
+          <div className="pageCopy"><h1>{pages[page].label}</h1><p>{project.title}</p></div>
+          <div className="pageActions">
+            <button className="secondary" aria-label="Xuất báo cáo" onClick={exportReport}><Download /><span>Xuất báo cáo</span></button>
+            {page === 'overview' && <a href="#audit" className="primary">Kiểm tra hồ sơ <ChevronRight /></a>}
+          </div>
         </div>
-        {page === 'audit' && <Audit fixed={fixed} onChange={items => { setFixed(items); invalidate() }} />}
+        {page === 'overview' && <Suspense fallback={<p>Đang tải tổng quan…</p>}>
+          <Overview {...strategy} remaining={remaining} count={count} evaluate={evaluate} />
+        </Suspense>}
+        {page === 'audit' && <Audit key={route} target={target} onInspect={setInspected} fixed={fixed} onChange={items => { setFixed(items); invalidate() }} />}
         {page === 'cost' && <Pricing {...strategy} baseline={baseline} reduced={reduced} optimized={optimized}
           onOptimize={() => { setOptimized(!optimized); invalidate() }} />}
         {page === 'simulation' && <Simulation {...strategy} evaluate={evaluate} count={count} shift={shift}
           onCount={n => { setCount(n); invalidate() }} onShift={s => { setShift(s); invalidate() }} />}
         {page === 'digest' && <Digest remaining={remaining} result={results[tier]} cost={cost + selected.extra}
-          decision={decision} onDecision={setDecision} read={read} onRead={setRead} />}
+          preview={emailOpen} onPreview={setEmailOpen} decision={decision} onDecision={setDecision} read={read} onRead={setRead} />}
       </main>
     </div>
+    <Copilot screen={pages[page].label} finding={agentFinding || undefined} fixed={!!agentFinding && fixed.includes(agentFinding.id)} reduced={paused}
+      results={results} choose={strategy.choose} openEmail={() => { location.hash = 'digest'; setEmailOpen(true) }}/>
+    {importing && <Suspense fallback={<Dialog title="Nhập gói thầu" close={() => setImporting(false)}>Đang tải…</Dialog>}><ImportTender close={() => setImporting(false)} /></Suspense>}
     {panel && <Dialog title={panelNames[panel]} close={() => setPanel(null)}>
       {panel === 'reset' && <>
         <p>Xóa các xác nhận, lựa chọn giá và quyết định trong phiên thử này?</p>
@@ -173,9 +220,9 @@ function App() {
         <p>Dữ liệu giả lập cho T3-01. Thông số switch có liên kết tới tài liệu Cisco. Xác nhận ở đây chỉ cập nhật bản nháp mẫu.</p>
       </>}
       {panel === 'catalog' && <>
-        <p>Cisco Catalyst 1300 · Công suất dành cho PoE, trang 20</p>
+        <p>Cisco Catalyst 1300 · Công suất dành cho PoE, trang 9</p>
         <p>C1300-24P-4G · 195 W · 24 cổng<br/>C1300-24FP-4G · 375 W · 24 cổng</p>
-        <a className="textLink" target="_blank" rel="noreferrer" href={ciscoPdf}>Mở PDF gốc của Cisco ↗</a>
+        <a className="textLink" target="_blank" rel="noreferrer" href={ciscoEvidence}>Mở PDF gốc của Cisco ↗</a>
       </>}
       {(panel === 'requirements' || panel === 'proposal') && findings.map(item =>
         <div key={item.id} className="docRow"><b>{item.title}</b>
@@ -183,7 +230,12 @@ function App() {
           <small>{panel === 'requirements' ? 'E-HSMT · trang ' + item.page_number : item.source + ' · trang ' + item.draftPage}</small>
         </div>)}
     </Dialog>}
-  </>
+  </div></LayoutGroup></MotionConfig>
 }
 
-createRoot(document.getElementById('root')!).render(<App />)
+function App() {
+  const {version} = useTender()
+  return <Workspace key={version}/>
+}
+
+createRoot(document.getElementById('root')!).render(<TenderProvider><App /></TenderProvider>)

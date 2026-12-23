@@ -5,13 +5,13 @@
 > ```bash
 > python scripts/sync_tasks.py set T1-01 done --note "Đã tải 3 E-HSMT + 25 Datasheet"
 > ```
-> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-23T23:37:55+07:00`)*
+> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-24T01:02:23+07:00`)*
 
 ---
 
 ## 📊 Tổng quan Tiến độ
 
-- **Toàn đội:** `6/17` hoàn thành — `██████░░░░░░░░░░ 35%` *(Đang làm: **2** · Review: **0**)*
+- **Toàn đội:** `6/17` hoàn thành — `██████░░░░░░░░░░ 35%` *(Đang làm: **3** · Review: **0**)*
 - **Mốc 1:** `4/6` — `████████░░░░ 67%`
 - **Mốc 2:** `2/6` — `████░░░░░░░░ 33%`
 - **Mốc 3:** `0/5` — `░░░░░░░░░░░░ 0%`
@@ -49,7 +49,7 @@
 | [x] | **`T1-04`** | Nguyễn Gia Huy | Viết hoàn chỉnh Mục 4 (5 API VNPT + Market Benchmarking → Calibrated Monte Carlo + TCO/Pareto + 4 Metrics) & Mục 6 (Dữ liệu, NĐ 13, Điều 16) | Bản thảo Tiếng Việt Mục 4 & 6 | Mục 4 & 6 (35đ) | `24/12 (19:00)` | ✅ Hoàn thành | Đã hoàn tất bản thảo Tiếng Việt docs/proposal/sec4_ai.md (Mục 4 – 25đ) và docs/proposal/sec6_risk.md (Mục 6 – 10đ) cập nhật NĐ 13/2023, Luật 91/2025, Luật AI 134/2025, NĐ 214/2025, TT 79/2025. |
 | [ ] | **`T2-02`** | Khúc Thế Hồng Phong | Code chạy thật Rule Engine Audit/Fix + TCO Cost Optimizer (tìm cấu hình giá vốn thấp nhất vẫn đạt 100% kỹ thuật) + Pareto 3 gói Giá rẻ–Vừa–Cao + Calibrated Monte Carlo (Win% & Expected Profit) + mẫu Daily Email | Script chạy thật + tco_optimization.sample.json + pareto_tiers + montecarlo_result (Win%/Profit) + ảnh mẫu Email Digest | Mục 4 & 5 (40đ) | `24/12 (15:00)` | ⬜ Chưa làm | — |
 | [ ] | **`T2-03`** | Khúc Thế Hồng Phong | Viết hoàn chỉnh Mục 5 (Thiết kế 4 trụ cột: Market Benchmarking → TCO Optimization → Pareto → Calibrated Monte Carlo, Kiến trúc Sovereign Cloud & Phạm vi MVP Vòng 2) | Bản thảo Tiếng Việt Mục 5 | Mục 5 (15đ) | `24/12 (19:00)` | ⬜ Chưa làm | — |
-| [ ] | **`T3-02`** | Nguyễn Xuân Hoàng | Đổ dữ liệu thật (X-Ray, benchmark giá trúng thị trường, giá vốn trước/sau tối ưu TCO, 3 gói giá, Win%/Profit, preview Daily Email) lên 4 màn hình; chụp bộ ảnh chèn Proposal | Prototype bấm chạy mượt + 4–6 ảnh UI chất lượng cao | Mục 5 (15đ) | `24/12 (19:00)` | ⬜ Chưa làm | — |
+| [ ] | **`T3-02`** | Nguyễn Xuân Hoàng | Đổ dữ liệu thật (X-Ray, benchmark giá trúng thị trường, giá vốn trước/sau tối ưu TCO, 3 gói giá, Win%/Profit, preview Daily Email) lên 4 màn hình; chụp bộ ảnh chèn Proposal | Prototype bấm chạy mượt + 4–6 ảnh UI chất lượng cao | Mục 5 (15đ) | `24/12 (19:00)` | 🟡 Đang làm | Đã tích hợp T1-03: X-Ray 45 tiêu chí có trích dẫn, benchmark 16 gói e-GP, 4 tin; 6 ảnh tại slides/screenshots/demo/. Chờ T2-02 cho Audit/Fix, TCO, Pareto, Monte Carlo backend và mẫu email cuối. |
 | [ ] | **`T4-02`** | Nguyễn Xuân Huy | Viết Mục 1 (Vấn đề + Survey), Mục 2 (TAM-SAM-SOM + case 940tr: giá vốn 925tr→880tr, chào 930tr lời 50tr), Mục 3 (Cạnh tranh ≥30% vs DauThau.info, AI HSMT, Anovatech Bid Intelligence + GTM) & ghép Proposal Tiếng Việt 100% | GATE 2: Proposal Tiếng Việt hoàn chỉnh (Freeze Content) | Mục 1–3 (50đ) | `24/12 (23:00)` | 🟡 Đang làm | Đã hoàn thiện & push sec1_problem.md, sec2_value.md, sec3_innovation.md (50đ) khớp sec4/sec6; chờ khảo sát cuối, sec5_arch.md (Tech #2) & ảnh UI (Tech #3) để ghép FINAL_VI.md. |
 
 ---

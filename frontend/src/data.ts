@@ -27,7 +27,9 @@ export interface Finding {
   value: string
   reason: string
   action?: string
+  suggestedModel?: string
   correction?: string
+  minimumCheck?: { actual: number, minimum: number, unit: string }
 }
 
 export const findings: Finding[] = [
@@ -35,14 +37,17 @@ export const findings: Finding[] = [
     id: 'KT-01', title: 'Công suất cấp nguồn PoE', group: 'Kỹ thuật', status: 'fail',
     page_number: 32, requirement: 'Tổng công suất PoE ≥ 250 W',
     source: 'Catalogue Cisco', draftPage: 20, value: 'C1300-24P-4G · 195 W',
+    minimumCheck: { actual: 195, minimum: 250, unit: 'W' },
     reason: 'Thiết bị trong bản khai thiếu 55 W so với mức tối thiểu.',
-    action: 'Kiểm tra lại mã C1300-24FP-4G trong bảng hàng kỹ thuật. Mẫu này có 24 cổng PoE và cấp được 375 W. Xác nhận lại báo giá trước khi đổi mã.',
+    action: 'Mẫu này cấp 375 W cho 24 cổng PoE. Kiểm tra báo giá trước khi đổi mã.',
+    suggestedModel: 'C1300-24FP-4G',
     correction: 'C1300-24FP-4G · 375 W',
   },
   {
     id: 'BL-01', title: 'Hiệu lực bảo lãnh dự thầu', group: 'Bảo lãnh', status: 'fail',
     page_number: 8, requirement: 'Ít nhất 120 ngày từ ngày đóng thầu',
     source: 'Thư bảo lãnh', draftPage: 1, value: '110 ngày từ ngày đóng thầu',
+    minimumCheck: { actual: 110, minimum: 120, unit: 'ngày' },
     reason: 'Thư bảo lãnh còn thiếu 10 ngày hiệu lực theo yêu cầu của gói.',
     action: 'Đề nghị ngân hàng cấp lại bảo lãnh đủ thời hạn và đối chiếu ngày hiệu lực trên thư mới.',
     correction: '120 ngày từ ngày đóng thầu',
@@ -112,6 +117,13 @@ export const findings: Finding[] = [
   },
 ]
 
+export const matches = [
+  ['24 cổng PoE trở lên', 12],
+  ['Công suất từ 250 W', 7],
+  ['Uplink tối thiểu 4 cổng', 4],
+  ['Đúng kích thước 445 × 288 × 44 mm', 1],
+] as const
+
 export const market = {
   segment: 'Thiết bị mạng và camera',
   n_similar_bids: 42,
@@ -145,7 +157,7 @@ export function money(value: number) {
 }
 
 // One synthetic minimum competing price per scenario. Reuse the same draws across tiers.
-export function simulation(count: number, shift: number) {
+export function simulation(count: number, shift: number, budget = project.budget, benchmark: Pick<typeof market, 'discount_mean' | 'discount_std'> = market) {
   let seed = 174
   function random() {
     seed = (seed * 16807) % 2147483647
@@ -153,11 +165,19 @@ export function simulation(count: number, shift: number) {
   }
   const samples = Array.from({ length: count }, () => {
     const normal = Math.sqrt(-2 * Math.log(random())) * Math.cos(2 * Math.PI * random())
-    const discount = market.discount_mean + shift + normal * market.discount_std
-    return Math.min(project.budget, Math.max(0, project.budget * (1 - discount / 100)))
+    const discount = benchmark.discount_mean + shift + normal * benchmark.discount_std
+    return Math.min(budget, Math.max(0, budget * (1 - discount / 100)))
   })
   return (price: number, cost: number) => {
     const rate = samples.filter(minBid => price < minBid).length / count
     return { price, win: rate * 100, profit: (price - cost) * rate }
   }
+}
+
+export function priceCurve(evaluate: ReturnType<typeof simulation>, cost: number, prices = tiers.map(t => t.price)) {
+  const min = Math.min(...prices), max = Math.max(...prices)
+  const pad = Math.max((max - min) / 4, max * .01)
+  const low = Math.max(0, min - pad), high = max + pad
+  const grid = Array.from({length: 21}, (_, i) => Number((low + (high - low) * i / 20).toPrecision(7)))
+  return [...new Set([...grid, ...prices])].sort((a,b) => a-b).map(price => evaluate(price, cost))
 }

@@ -1,4 +1,6 @@
 import { useEffect, useRef, type ReactNode } from 'react'
+import { motion } from 'framer-motion'
+import { spring } from './Motion'
 import { X } from 'lucide-react'
 
 export function Dialog({ title, children, close }: { title: string, children: ReactNode, close: () => void }) {
@@ -10,10 +12,10 @@ export function Dialog({ title, children, close }: { title: string, children: Re
   }, [])
   return <dialog ref={dialog} aria-label={title} onCancel={close}
     onClick={e => { if (e.target === dialog.current) close() }}>
-    <div className="dialogBody">
+    <motion.div initial={{ y: 10, scale: .985 }} animate={{ y: 0, scale: 1 }} transition={spring} className="dialogBody">
       <div className="between"><h2>{title}</h2><button className="icon" aria-label="Đóng" onClick={close}><X /></button></div>
       {children}
-    </div>
+    </motion.div>
   </dialog>
 }
 

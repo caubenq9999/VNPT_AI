@@ -25,9 +25,9 @@
       "output": "Prototype bấm chạy mượt + 4–6 ảnh UI chất lượng cao",
       "rubric": "Mục 5 (15đ)",
       "deadline": "24/12 (19:00)",
-      "status": "todo",
-      "note": "",
-      "updated_at": "2026-12-21T20:42:00+07:00"
+      "status": "in_progress",
+      "note": "Đã tích hợp T1-03: X-Ray 45 tiêu chí có trích dẫn, benchmark 16 gói e-GP, 4 tin; 6 ảnh tại slides/screenshots/demo/. Chờ T2-02 cho Audit/Fix, TCO, Pareto, Monte Carlo backend và mẫu email cuối.",
+      "updated_at": "2026-12-23T23:36:49+07:00"
     },
     {
       "id": "T3-03",
