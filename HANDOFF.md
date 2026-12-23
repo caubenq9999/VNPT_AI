@@ -68,8 +68,8 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
   - *Link khảo sát:* https://tally.so/r/Eq0Wrq (thiết kế câu hỏi tại [`docs/proposal/SURVEY.md`](docs/proposal/SURVEY.md), đã đăng group Đấu thầu Online, đang tiếp tục thu thập phản hồi).
   - *Outline 6 phần (100đ / 16 tiêu chí con):* [`docs/proposal/OUTLINE.md`](docs/proposal/OUTLINE.md) — đồng bộ đầy đủ với `sec4_ai.md` & `sec6_risk.md` (Tech #1), kèm bảng tham chiếu chung & từ điển thuật ngữ Việt–Anh.
 - [ ] **Bản Proposal Tiếng Việt Freeze (`GATE-2`) & Tiếng Anh (`T4-03`)**
-  - *Đường dẫn dự kiến:* `docs/proposal/FINAL_VI.md`, `docs/proposal/FINAL_EN.md`
-  - *Ghi chú:* Chưa bàn giao.
+  - *Đường dẫn:* Đã hoàn thiện & push `docs/proposal/sec1_problem.md` (20đ), `sec2_value.md` (15đ), `sec3_innovation.md` (15đ) — khớp `sec4_ai.md`, `sec6_risk.md` & `OUTLINE.md`.
+  - *Còn thiếu để ghép `FINAL_VI.md`:* cập nhật số `n` khảo sát cuối từ `https://tally.so/r/Eq0Wrq`, nhận `sec5_arch.md` + 3 sơ đồ PNG (`T2-01/T2-03` — Tech #2) và 4–6 ảnh UI (`T3-02` — Tech #3).
 
 ---
 
@@ -84,3 +84,4 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 - `2026-12-22` · Cả team: Đã xem ảnh email BTC cấp tài khoản nộp bài làm bằng chứng; không lưu ảnh hoặc thông tin đăng nhập trong repo.
 - `2026-12-23` · Tech #1 (Nguyễn Gia Huy): Hoàn thành `T1-01` (3 E-HSMT Chương V thật 160p text-native + 32 datasheet PDF từ 10 hãng + 44 bản ghi KQLCNT thật trên `muasamcong.mof.gov.vn`), `T1-03` (POC `xray_engine`, `market_benchmark`, `daily_digest` khớp `frontend/src/data.ts`), `T1-04` (`docs/proposal/sec4_ai.md` & `sec6_risk.md`); `T1-02` đang `in_progress` chờ key BTC để chạy `ai_pipeline/test_vnpt_apis.py --live`.
 - `2026-12-23` · Tech #4 (Nguyễn Xuân Huy): Hoàn thành `T4-01` — chốt dàn ý 6 phần / 16 tiêu chí con (100đ), bảng tham chiếu chung và từ điển thuật ngữ Việt–Anh tại `docs/proposal/OUTLINE.md` (đồng bộ với `sec4_ai.md`, `sec6_risk.md` và khảo sát https://tally.so/r/Eq0Wrq).
+- `2026-12-23` · Tech #4 (Nguyễn Xuân Huy): Hoàn thiện và push bản nộp Mục 1–3 (50/100đ): `docs/proposal/sec1_problem.md`, `sec2_value.md` (TAM/SAM/SOM bottom-up + ví dụ TCO minh họa), `sec3_innovation.md` (ma trận 10 năng lực chứng minh 60% khác biệt, Unit Economics từ COGS `sec4_ai.md`, GTM 4 giai đoạn). Chờ `sec5_arch.md` (Tech #2), ảnh UI (Tech #3) & kết quả khảo sát cuối để ghép `FINAL_VI.md`.
