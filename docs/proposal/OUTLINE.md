@@ -26,7 +26,7 @@
 - **Tên đội, tên dự án, bảng thi, đề bài, danh sách 4 thành viên** (ghi rõ vai trò).
 - **Bài toán 1 câu:** Rút ngắn thời gian đọc–đối chiếu E-HSMT/Catalog và giảm rủi ro trượt thầu oan trên `muasamcong.mof.gov.vn` mà không tăng nhân lực, tuân thủ chủ quyền dữ liệu tại Việt Nam.
 - **4 trụ cột cốt lõi:** *(1) Audit/Fix & Spec Fingerprint X-Ray* · *(2) TCO Cost Optimization + Pareto 3 gói* · *(3) Market Benchmarking + Calibrated Monte Carlo* · *(4) Daily Tender Digest & Addendum Watch*.
-- **Ví dụ minh họa giả định** *(ghi chú rõ là phép tính minh họa trước thuế/chi phí ngoài giá vốn)*: Giá tham chiếu **940tr**, giá vốn ban đầu **925tr** (chênh lệch 15tr) → cấu hình thay thế giả định đạt kỹ thuật có giá vốn **880tr** → chào **930tr**, chênh lệch **50tr** (gấp ~3,3×).
+- **Ví dụ minh họa giả định** *(ghi chú rõ là phép tính minh họa trước thuế/chi phí ngoài giá vốn)*: Mốc tham chiếu demo **940tr** *(trung vị 8 gói đa nhà thầu e-GP: **944,9tr** trên ngân sách quy chiếu 1 tỷ)*, giá vốn ban đầu **925tr** → tối ưu **880tr** → chào Cân bằng **930tr**: mô phỏng 10.000 lượt (`seed 174`) cho **`Win 77,85%`**, lãi kỳ vọng **`38,925tr`** (so với **`3,8925tr`** ở vốn cũ).
 - **Tóm tắt bằng chứng POC đã có:** 3 E-HSMT thật (160 trang), 32 Datasheet/10 hãng (494 trang index), 44 bản ghi KQLCNT thật (16 gói cạnh tranh), Prototype 4 màn hình React+Vite.
 
 ---
@@ -70,12 +70,12 @@
   - **`4.1` Cơ sở ứng dụng AI (5đ):** Bảng so sánh *Thủ công vs. Pure LLM/ChatGPT vs. Chỉ dùng công cụ săn tin vs. Hybrid Sovereign AI (BidTrap Hunter)*.
   - **`4.2` Phương pháp và công nghệ AI (15đ):**
     - Phân vai **5 nền tảng VNPT AI** (kèm giới hạn thực tế & lớp bao quanh): `VNPT SmartReader`, `VNPT SmartBot nâng cao`, `vnSocial`, `vnFace`, `SmartUX` *(+ tùy chọn `VNPT eKYC` ở V2)*.
-    - **4 lớp IP lõi tự phát triển:** *(1)* `Smart Page Router` & `Red-Channel Cleaning` (tiết kiệm **100%** chi phí OCR trên 160/160 trang text-native thật; ước tính COGS gói hỗn hợp 100p có 30% scan ≈ **33.175 VNĐ chưa VAT**); *(2)* `Rule Engine Python` tất định & `Spec Fingerprint X-Ray`; *(3)* `Market Benchmarking → TCO Cost Optimizer → Pareto 3-Tier`; *(4)* `Calibrated Monte Carlo Engine` (*First-Price Sealed-Bid Auction*).
+    - **4 lớp IP lõi tự phát triển:** *(1)* `Smart Page Router` & `Red-Channel Cleaning` (tiết kiệm **100%** chi phí OCR trên 160/160 trang text-native thật; gói giả định 100p có 30% scan: **OCR riêng tiết kiệm `3,33×`** [`68.500đ → 20.550đ`], **tổng 3 nhóm API tiết kiệm `2,45×`** [`81.125đ → 33.175đ` chưa VAT]); *(2)* `Rule Engine Python` tất định & `Spec Fingerprint X-Ray`; *(3)* `Market Benchmarking → TCO Cost Optimizer → Pareto 3-Tier`; *(4)* `Calibrated Monte Carlo Engine` (*First-Price Sealed-Bid Auction*).
   - **`4.3` Phương pháp đánh giá chất lượng & hiệu quả (5đ):** 4 metrics kèm số đo POC thật:
     1. *Page-Citation Grounding Accuracy* (target ≥ 95%; POC đạt **100% trên 45/45 yêu cầu & 3/3 minh chứng SKU `BT-2026-018`**).
     2. *Rule Engine Exact-Match* (target **100%**; ca `KT-01`: `195W < 250W` FAIL → `375W ≥ 250W` PASS; bảng Blind Holdout 15 lỗi ở V2).
     3. *Trap Recall / Precision* (target Recall ≥ 90%, Precision ≥ 80%; POC index 494 trang/32 datasheet/10 hãng, 45 yêu cầu → 0 cờ đỏ giả, 3 cờ vàng `medium_review`).
-    4. *Latency, OCR Savings & Benchmark Calibration* (POC CPU **13s**, phát hiện chênh lệch giảm giá giữa gói ≥ 2 nhà thầu **`7,81%` (n=8)** vs. camera 1 nhà thầu **`1,62%` (n=6)**, tự bật fallback `7,29%` cho `server_storage` `n=1 < 5`).
+    4. *Latency, OCR Savings & Benchmark Calibration* (POC CPU cục bộ **13s**, phát hiện chênh lệch giảm giá giữa gói ≥ 2 nhà thầu **`7,81%` (n=8, trung vị `5,51%`)** vs. camera 1 nhà thầu **`1,62%` (n=6)**, tự bật fallback `7,29%` cho `server_storage` `n=1 < 5`).
     - *Bổ sung `[TBD — T1-02 live log]`* nếu chạy live được trước `GATE-2`.
 
 ---
@@ -106,10 +106,10 @@
 | :--- | :--- | :--- |
 | **Cổng đấu thầu quốc gia** | `muasamcong.mof.gov.vn` *(ưu tiên URL hiện hành khớp `sec4`/`sec6`)* | Đồng nhất toàn bộ 6 mục khi ghép `FINAL_VI.md` |
 | **Dữ liệu POC `T1-01`** | `3` E-HSMT (`160` trang text-native, `279` yêu cầu) · `32` Datasheet (`10` hãng, `494` trang index, `61,25 MB`) · `44` KQLCNT (`16` gói cạnh tranh) | `data/samples/ehsmt_parsed.sample.json`, `data/datasheets/manifest.json`, `data/historical_bids_it.json` |
-| **Ví dụ minh họa TCO** | Thị trường `940tr` · giá vốn cũ `925tr` (chênh `15tr`) · tối ưu `880tr` · chào `930tr` (chênh `50tr`) | **Phải ghi rõ:** giả định minh họa trước thuế & chi phí ngoài giá vốn |
+| **Ví dụ minh họa TCO & Monte Carlo** | Mốc demo `940tr` (vs trung vị e-GP `944,9tr` trên ngân sách `1 tỷ`) · vốn `925tr → 880tr` · chào `930tr`: `Win 77,85%`, lãi kỳ vọng `38,925tr` (vs `3,8925tr` vốn cũ) | **Phải ghi rõ:** phép tính minh họa trước thuế; `10.000` lượt, `seed 174` (`sec5_arch.md`) |
 | **Minh chứng SKU thật** | `BT-2026-018` / `KT-01`: Cisco `C1300-24P-4G = 195W` (< 250W FAIL) vs `C1300-24FP-4G = 375W` (p.9; bảng p.15 ghi `370W`) | `data/datasheets/cisco_cat1300_hi.pdf` & `data/samples/xray_result.sample.json` |
 | **Benchmark thực nghiệm** | Gói ≥ 2 nhà thầu: `n=8`, giảm TB `7,81%`, TB `2,50` nhà thầu · Camera 1 nhà thầu: `n=6`, giảm TB `1,62%` · `server_storage` `n=1 < 5` → fallback `7,29%` | `data/samples/market_benchmark.sample.json` |
-| **Đơn giá tham chiếu SmartReader** | `685 VNĐ/trang` (chưa VAT, gói `Reader 10`) · COGS ước tính gói hỗn hợp 100p (30% scan) ≈ `33.175 VNĐ` chưa VAT | Kiểm tra lại nguồn báo giá VNPT trước `GATE-2` |
+| **Đơn giá tham chiếu SmartReader** | `685 VNĐ/trang` (chưa VAT, gói `Reader 10`) · OCR riêng `3,33×` (`68.500→20.550đ`) · Tổng 3 API `2,45×` (`81.125→33.175đ` chưa VAT) | Đồng bộ `sec3_innovation.md`, `sec4_ai.md` & `sec5_arch.md` |
 | **Khảo sát `T4-01`** | `https://tally.so/r/Eq0Wrq` (5 câu, thiết kế tại `docs/proposal/SURVEY.md`) | Cập nhật `n` thực tế trước `24/12 · 23:00` |
 | **Chế độ đối thủ Mục 3** | `DauThau.info` (`dauthau.asia/page/bang-gia.html`) · `Anovatech Bid Intelligence` (Microsoft Marketplace & `dauthau.anovatech.vn/chinh-sach-dich-vu`) | Không nêu con số chưa xác minh nguồn gốc hoặc tuyên bố đối thủ "không có" tính năng họ đã công bố |
 

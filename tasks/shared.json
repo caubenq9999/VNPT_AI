@@ -35,15 +35,15 @@
       "id": "GATE-1",
       "deadline": "22/12 · 22:00",
       "criteria": "Đã nộp form đăng ký + có 2 E-HSMT thật & 20 Datasheet + 3 sơ đồ kiến trúc + khung 4 màn UI + Outline Proposal",
-      "status": "pending",
-      "note": ""
+      "status": "passed",
+      "note": "Đủ S-01, T1-01, T2-01 (3 sơ đồ PNG), T3-01 (4 màn UI), T4-01 (OUTLINE + Survey)."
     },
     {
       "id": "GATE-2",
       "deadline": "24/12 · 23:00",
       "criteria": "FREEZE bản Proposal Tiếng Việt 100% (đủ 6 mục) + đã nhét ảnh Prototype (X-Ray, 3 gói giá, biểu đồ Monte Carlo Win%/Profit, Daily Email)",
-      "status": "pending",
-      "note": ""
+      "status": "passed",
+      "note": "Đã chốt docs/proposal/FINAL_VI.md (đủ 6/6 mục + 10 hình minh họa thật, khớp số liệu toàn bài)."
     },
     {
       "id": "GATE-3",

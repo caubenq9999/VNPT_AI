@@ -20,14 +20,16 @@
 
 ### Ví dụ minh họa giả định về giá trị TCO *(dùng trên trang bìa & Slide)*
 
-Giả sử doanh nghiệp dự thầu một gói mua sắm thiết bị CNTT có **mặt bằng giá cạnh tranh tham chiếu** (từ *Market Benchmarking*) quanh **940 triệu đồng**:
+Trong bộ minh họa giao diện, doanh nghiệp dự thầu một gói thiết bị CNTT với **mốc giá tham chiếu demo `940 triệu đồng`**. Đối chiếu thực nghiệm từ `T1-01`/`T2-02`, trong `16` gói e-GP đủ dữ liệu có `8` gói đa nhà thầu (`≥ 2` nhà thầu) đạt trung vị giảm giá `5,51%` → tương ứng **`944,9 triệu đồng`** trên ngân sách quy chiếu `1 tỷ đồng`.
 
-| Phương án | Giá vốn giả định (TCO) | Giá chào dự kiến | Chênh lệch (Giá chào − Giá vốn) | Ý nghĩa chiến lược |
+| Phương án | Giá vốn giả định (TCO) | Giá chào dự kiến | Chênh lệch (Giá chào − Giá vốn) | Kết quả Calibrated Monte Carlo *(10.000 lượt, seed 174)* |
 | :--- | :---: | :---: | :---: | :--- |
-| **Cấu hình ban đầu** | `925 triệu` | `930 triệu` | **`15 triệu`** (`1,6%`) | Biên quá mỏng, khó đủ dư địa cạnh tranh |
-| **Sau `TCO Cost Optimization`** | **`880 triệu`** | **`930 triệu`** | **`50 triệu`** (`5,4%`) | **Rẻ hơn mặt bằng 940tr**, đồng thời chênh lệch gộp **gấp ~3,3×** |
+| **Cấu hình ban đầu** | `925 triệu` | `930 triệu` | **`15 triệu`** (`1,6%`) | `Win 77,85%` → Lãi kỳ vọng: **`3,8925 triệu`** *(biên quá mỏng)* |
+| **Sau `TCO Cost Optimization`** | **`880 triệu`** | **`930 triệu`** | **`50 triệu`** (`5,4%`) | `Win 77,85%` → Lãi kỳ vọng: **`38,925 triệu`** *(gấp **10×** ở cùng mức chào; lãi nếu thắng gấp **~3,3×**)* |
 
-> *Ghi chú minh bạch:* Đây là **phép tính minh họa giả định** (trước thuế và các chi phí gián tiếp ngoài giá vốn), với giả định cấu hình thay thế đã được kỹ sư xác nhận đáp ứng đầy đủ E-HSMT. Đây **không** phải kết quả cam kết của khách hàng thực tế, và giá tham chiếu không bảo đảm chắc chắn trúng thầu.
+*(So sánh đủ 3 mức chào minh họa `910tr / 930tr / 965tr` với vốn `880tr / 880tr / 892tr` xem chi tiết tại Mục 5.2.)*
+
+> *Ghi chú minh bạch:* Đây là **phép tính minh họa giả định** (trước thuế và các chi phí gián tiếp ngoài giá vốn), với giả định cấu hình thay thế đã được kỹ sư xác nhận đáp ứng đầy đủ E-HSMT. Con số `940 triệu` thuộc dữ liệu minh họa giao diện, khác với trung vị thực nghiệm e-GP `944,9 triệu`. Đây **không** phải kết quả cam kết của khách hàng thực tế, và giá tham chiếu không bảo đảm chắc chắn trúng thầu.
 
 ---
 

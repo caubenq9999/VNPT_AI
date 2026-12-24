@@ -57,7 +57,9 @@ Thị trường hỗ trợ đấu thầu tại Việt Nam đã có các nền t�
 
 ### B. Unit Economics sơ bộ (Nối trực tiếp với COGS API từ `sec4_ai.md`)
 
-- **COGS API biến đổi trên 1 gói hỗn hợp 100 trang** (giả định 30% scan qua `SmartReader` 685đ/tr, 70% text-native đọc miễn phí bằng `Smart Page Router`, 15 lượt `SmartBot` 575đ, 5 lượt `eKYC` 800đ): **`~33.175 VNĐ/gói` (chưa VAT)** ≈ `36.500 VNĐ/gói` gồm VAT *(tiết kiệm **3,3×** so với OCR thô toàn bộ)*.
+- **COGS API biến đổi trên 1 gói giả định 100 trang (30 trang scan, 70 trang text-native đọc trực tiếp qua `Smart Page Router`):**
+  - **Riêng OCR (`SmartReader` 685đ/tr):** giảm từ `68.500 VNĐ` (100 trang) xuống **`20.550 VNĐ`** (30 trang) → **tiết kiệm `3,33×`**.
+  - **Tổng 3 nhóm API** (OCR + `15` lượt `SmartBot` × `575đ` + `5` lượt `eKYC` × `800đ`): giảm từ `81.125 VNĐ` xuống **`33.175 VNĐ/gói` (chưa VAT)** ≈ `36.500 VNĐ/gói` gồm VAT → **tiết kiệm `2,45×`**. *(Các đơn giá tham chiếu theo giả định Mục 4; tập 160 trang text-native ở `T1-01` chưa kiểm chứng chi phí scan.)*
 - **Ví dụ gói `Pro` (4,0 triệu/tháng, tối đa 15 gói/tháng):** Chi phí API biến đổi chỉ **`~497.625 VNĐ/tháng`** (chưa VAT) → **biên gộp trên chi phí API đạt `~87,6%`** *(chưa bao gồm chi phí máy chủ, hỗ trợ vận hành và bán hàng; thực tế với gói 100% text-native như 3 bộ Chương V thật ở `T1-01`, COGS OCR bằng `0`)*.
 - **Cơ chế giữ chân khách hàng (Retention):** **`Daily Tender Digest`** và **`Addendum Watch`** tạo điểm chạm hằng ngày ngay cả trong tuần không nộp hồ sơ mới, giúp giảm tỷ lệ rời bỏ (*churn*).
 

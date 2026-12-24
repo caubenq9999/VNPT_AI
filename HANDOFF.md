@@ -66,9 +66,10 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 - [x] **Link mini-survey 5 câu & Outline chốt cứng 6 phần Proposal** (`T4-01`)
   - *Link khảo sát:* https://tally.so/r/Eq0Wrq (thiết kế câu hỏi tại [`docs/proposal/SURVEY.md`](docs/proposal/SURVEY.md), đã đăng group Đấu thầu Online, đang tiếp tục thu thập phản hồi).
   - *Outline 6 phần (100đ / 16 tiêu chí con):* [`docs/proposal/OUTLINE.md`](docs/proposal/OUTLINE.md) — đồng bộ đầy đủ với `sec4_ai.md` & `sec6_risk.md` (Tech #1), kèm bảng tham chiếu chung & từ điển thuật ngữ Việt–Anh.
-- [ ] **Bản Proposal Tiếng Việt Freeze (`GATE-2`) & Tiếng Anh (`T4-03`)**
-  - *Đường dẫn:* Đã hoàn thiện & push `docs/proposal/sec1_problem.md` (20đ), `sec2_value.md` (15đ), `sec3_innovation.md` (15đ) — khớp `sec4_ai.md`, `sec6_risk.md` & `OUTLINE.md`.
-  - *Còn thiếu để ghép `FINAL_VI.md`:* cập nhật số `n` khảo sát cuối từ `https://tally.so/r/Eq0Wrq`, nhận `sec5_arch.md` + 3 sơ đồ PNG (`T2-01/T2-03` — Tech #2) và 4–6 ảnh UI (`T3-02` — Tech #3).
+- [x] **Bản Proposal Tiếng Việt Freeze (`GATE-2`)** — *Chờ dịch Tiếng Anh (`T4-03`)*
+  - *Đường dẫn:* [`docs/proposal/FINAL_VI.md`](docs/proposal/FINAL_VI.md) (522 dòng, đủ **6/6 mục / 100 điểm** + **10/10 hình minh họa thật** đã kiểm chứng tồn tại trên đĩa: 3 sơ đồ PNG `docs/architecture/`, 1 ảnh Email Preview `backend/samples/`, 6 ảnh UI `slides/screenshots/demo/`).
+  - *Đã đồng bộ số liệu chéo:* OCR riêng `3,33×` / tổng 3 API `2,45×`; `13s` POC CPU cục bộ; mốc demo `940tr` vs trung vị e-GP `944,9tr`; `930tr` → `Win 77,85%`, lãi kỳ vọng `38,925tr` (10.000 lượt, `seed 174`); bổ sung tham chiếu pháp lý 2025–2026 từ Mục 5.
+  - *Bước tiếp theo (25/12):* `T4-03` dịch sang `docs/proposal/FINAL_EN.md`, `T3-03` đóng gói Slide & `T2-04` quay Video demo sau khi `T3-02` nối xong API `T2-02`.
 
 ---
 
@@ -87,3 +88,4 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 
 - Tech #3 · T3-02 đã nối 3 JSON T1-03 vào prototype: Spec X-Ray (45 tiêu chí, 3 mục rà lại, mở đúng trang PDF), benchmark e-GP (16 gói, giá tham chiếu 969,6 triệu trên gói 1 tỷ), và 4 tin thị trường. Bộ 6 ảnh để ráp proposal ở slides/screenshots/demo/. Các hình Audit/Fix, TCO/Pareto, Monte Carlo và email vẫn minh họa phần đang chờ T2-02. Mốc 940 triệu trong ví dụ TCO của proposal là giả định minh họa.
 - `2026-12-24 21:05 GMT+7` · Tech #2 (Khúc Thế Hồng Phong): Hoàn tất bàn giao `T2-01` (3 sơ đồ 2880×1640), `T2-02` (schema 1.1: 5 mô-đun Python, FastAPI, 6 tệp trong `backend/samples/`, tái lập từng byte 2 lượt, 17/17 test PASS) và `T2-03` (`docs/proposal/sec5_arch.md`, 85/100 điểm thẩm định độc lập). Sẵn sàng để Tech #3 nối nốt phần backend cho `T3-02` và Tech #4 ghép `FINAL_VI.md` (`GATE-2`).
+- `2026-12-24` · Tech #4 (Nguyễn Xuân Huy): Đã rà khớp số liệu (`sec2_value.md`, `sec3_innovation.md`, `OUTLINE.md`), ghép & freeze **`docs/proposal/FINAL_VI.md`** (đủ 6/6 mục 100đ + 10 hình minh họa thật, kiểm chứng 100% link ảnh), đóng `T4-02`, chốt `GATE-1` & `GATE-2` = `passed`. Sẵn sàng sang `T4-03` (dịch `FINAL_EN.md`) ngày 25/12.
