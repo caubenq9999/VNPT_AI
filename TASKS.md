@@ -5,7 +5,7 @@
 > ```bash
 > python scripts/sync_tasks.py set T1-01 done --note "Đã tải 3 E-HSMT + 25 Datasheet"
 > ```
-> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-24T21:54:41+07:00`)*
+> *(Hạn chót nội bộ nộp bài Vòng 1: **16:00 ngày 26/12/2026** | Cập nhật lần cuối: `2026-12-24T21:57:31+07:00`)*
 
 ---
 
