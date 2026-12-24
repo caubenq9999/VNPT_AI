@@ -77,7 +77,6 @@ function Catalogue() {
       <div><b>{xraySummary.total_vendors}</b><span>Hãng đối chiếu</span></div>
       <div><b>{xraySummary.medium_review_flags}</b><span>Cần rà lại</span></div>
     </div>
-    <p>Mở từng tiêu chí để xem yêu cầu và trang catalogue đối chiếu.</p>
   </section>
   const last = specs[specs.length - 1]
   return <section className="card plate catalogue">

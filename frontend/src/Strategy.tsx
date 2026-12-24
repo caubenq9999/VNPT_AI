@@ -47,16 +47,15 @@ function Options({ tier, choose, results, showWin = false }: StrategyProps & { s
           <span className="radio">{tier === i && <motion.i layoutId="tier-indicator" transition={spring}><Check /></motion.i>}</span>
         </div>
         {(item.recommended || item.tech_score !== undefined) && <div className="tierMeta">
-          {item.recommended && <span className="techBadge suggested">Gợi ý · chờ duyệt</span>}
-          {item.tech_score !== undefined && <span className="techBadge">{item.tech_score} điểm KT</span>}
-          {item.config_id && <span className="techBadge muted">{item.config_id}</span>}
+          {item.recommended && <span className="techBadge suggested" title="Gợi ý chờ duyệt">Gợi ý</span>}
+          {item.tech_score !== undefined && <span className="techBadge">{item.tech_score} đ KT</span>}
         </div>}
         <strong>{item.price} <small>triệu ₫</small></strong>
         {showWin ? <>
           <div className="between"><span>Thắng mô phỏng</span><b>{money2(item.win)}%</b></div>
           <div className="between"><span>Lãi kỳ vọng</span><b>{money2(item.profit)} triệu</b></div>
         </> : <>
-          <p>{item.detail}</p>
+          <p className="detailClamp" title={item.detail}>{item.detail}</p>
           <div className="between"><span>Giá vốn</span><b>{money(item.tierCost)} triệu</b></div>
           <div className="between"><span>Lãi khi thắng</span><b className={item.price >= item.tierCost ? 'green' : 'red'}>{money(item.price - item.tierCost)} triệu</b></div>
         </>}
@@ -108,13 +107,12 @@ export function Pricing(props: PriceProps) {
       <section className="card pad">
         <h2>Tham chiếu thị trường</h2>
         {source === 'sample' ? <>
-          <p>{multiSeg.n_similar_bids} gói đa nhà thầu e-GP (trên {market.n_similar_bids} gói CNTT cạnh tranh)</p>
+          <p>{multiSeg.n_similar_bids} gói đa nhà thầu e-GP · trung vị giảm {money2(multiSeg.discount_median)}%</p>
           <div className="amount">{money(egpMultiRef)} <small>triệu ₫</small></div>
-          <p>Quy đổi ngân sách 1 tỷ theo trung vị giảm <b>{money2(multiSeg.discount_median)}%</b> (giảm TB {money2(multiSeg.discount_mean)}%, độ lệch {money2(multiSeg.discount_std)} điểm %, {money2(multiSeg.bidders_mean)} nhà thầu/gói).</p>
-          <div className="between stat"><span>Tất cả 16 gói CNTT e-GP</span><b>{money(egpAllRef)} triệu (trung vị {money2(egpBenchmark.discount_median)}%)</b></div>
-          <div className="between stat"><span>Mốc minh họa giao diện mẫu</span><b>{money(demoRef)} triệu · 42 gói giả định</b></div>
+          <div className="between stat"><span>16 gói CNTT e-GP</span><b>{money(egpAllRef)} triệu</b></div>
+          <div className="between stat"><span>Mốc minh họa mẫu</span><b>{money(demoRef)} triệu (42 gói)</b></div>
           <div className="between stat"><span>Giá gói thầu</span><b>{money(project.budget)} triệu</b></div>
-          <div className="block" key={tier}>Giá chào {tiers[tier].price} triệu {delta < 0 ? 'thấp hơn' : 'cao hơn'} mốc 8 gói đa nhà thầu e-GP {money(Math.abs(delta))} triệu.</div>
+          <div className="block" key={tier}>Chào {tiers[tier].price} tr {delta < 0 ? 'thấp hơn' : 'cao hơn'} mốc e-GP {money(Math.abs(delta))} tr.</div>
         </> : <>
           <p>{market.n_similar_bids} gói đối chiếu · {market.segment}</p>
           <div className="amount">{money(benchmarkRef)} <small>triệu ₫</small></div>
@@ -126,8 +124,16 @@ export function Pricing(props: PriceProps) {
       </section>
     </div>
 
-    {source === 'sample' && <details className="card pad extraPanel" open>
-      <summary>Chi tiết giá vốn từng dòng BoQ ({tco.items.length} dòng) & ứng viên bị loại ({tco.rejected_non_compliant_candidates.length})</summary>
+    <div className="between sectionHead"><h2>Ba phương án chào giá</h2>
+      <a href="#simulation" className="textLink">Mô phỏng cạnh tranh <ArrowRight /></a></div>
+    <Options {...props} />
+    <div className="tierOutcome" aria-live="polite"><span>{props.results[tier].name}</span>
+      <span>Thắng mô phỏng <b><Counter value={props.results[tier].win} decimals={2} />%</b></span>
+      <span>Lãi kỳ vọng <b><Counter value={props.results[tier].profit} decimals={2} /> triệu</b></span>
+    </div>
+
+    {source === 'sample' && <details className="card pad extraPanel">
+      <summary>Chi tiết {tco.items.length} dòng BoQ & {tco.rejected_non_compliant_candidates.length} ứng viên bị loại</summary>
       <p className="caption">{tco.optimization_scope}</p>
       <div className="detailTableWrap">
         <table className="detailTable">
@@ -160,7 +166,7 @@ export function Pricing(props: PriceProps) {
     </details>}
 
     {source === 'sample' && <details className="card pad extraPanel">
-      <summary>Biên Pareto ({pareto.pareto_frontier.length} đạt biên · {pareto.dominated_configs_pruned.length} bị trội · {pareto.rejected_below_tech_threshold.length} bị loại dưới ngưỡng {pareto.min_tech_threshold} điểm)</summary>
+      <summary>Biên Pareto ({pareto.pareto_frontier.length} đạt biên · {pareto.dominated_configs_pruned.length} bị trội · {pareto.rejected_below_tech_threshold.length} bị loại)</summary>
       <p className="caption">{pareto.scope_note} {pareto.threshold_note}</p>
       <div className="detailTableWrap">
         <table className="detailTable">
@@ -175,21 +181,12 @@ export function Pricing(props: PriceProps) {
     </details>}
 
     {source === 'sample' && <details className="card pad extraPanel">
-      <summary>Benchmark theo nhóm gói e-GP</summary>
+      <summary>Benchmark 6 phân khúc e-GP</summary>
       {Object.values(egpBenchmark.segments).map(group => <div key={group.segment} className="between stat">
-        <b>{group.segment}</b><span>{group.n_similar_bids} gói · TB {money2(group.discount_mean)}% · TV {money2(group.discount_median)}% {group.fallback_used ? '· dự phòng' : ''}</span>
+        <b>{group.segment}</b><span>{group.n_similar_bids} gói · TB {money2(group.discount_mean)}% · TV {money2(group.discount_median)}% · {money2(group.bidders_mean)} NT{group.fallback_used ? ' · dự phòng' : ''}</span>
       </div>)}
       <p>Các nhóm có thể trùng gói. Nhóm thiếu mẫu (&lt; 5) dùng mức giảm dự phòng 7,29%.</p>
     </details>}
-
-    <div className="between sectionHead"><h2>Ba phương án chào giá</h2>
-      <a href="#simulation" className="textLink">Mô phỏng cạnh tranh <ArrowRight /></a></div>
-    <Options {...props} />
-    <div className="tierOutcome" aria-live="polite"><span>{props.results[tier].name}</span>
-      <span>Thắng mô phỏng <b><Counter value={props.results[tier].win} decimals={2} />%</b></span>
-      <span>Lãi kỳ vọng <b><Counter value={props.results[tier].profit} decimals={2} /> triệu</b></span>
-    </div>
-    <p className="caption">Giả định hai báo giá cùng đáp ứng điều kiện kỹ thuật sau khi xử lý các mục còn mở. Giá vốn từng phương án gồm cả chi phí bổ sung tương ứng (không nhân lại số lượng).</p>
   </>
 }
 
@@ -221,8 +218,8 @@ export function Simulation(props: SimulationProps) {
         <h2>Mô phỏng Monte Carlo</h2>
         <div className="simControls">
           {source === 'sample' && <div className="modeToggle" role="group" aria-label="Chế độ mô phỏng">
-            <button type="button" aria-pressed={mcMode === 'egp'} onClick={() => onMcMode('egp')}>e-GP · 8 gói đa NT</button>
-            <button type="button" aria-pressed={mcMode === 'demo'} onClick={() => onMcMode('demo')}>Mẫu · 6% / 1 đối thủ</button>
+            <button type="button" aria-pressed={mcMode === 'egp'} onClick={() => onMcMode('egp')}>e-GP (8 gói)</button>
+            <button type="button" aria-pressed={mcMode === 'demo'} onClick={() => onMcMode('demo')}>Mẫu (6%)</button>
           </div>}
           <select aria-label="Số kịch bản" value={count} onChange={e => onCount(Number(e.target.value))}>
             {[1000, 5000, 10000].map(n => <option key={n} value={n}>{money(n)} kịch bản</option>)}
@@ -230,13 +227,11 @@ export function Simulation(props: SimulationProps) {
         </div>
       </div>
       {source === 'sample' && mcScenario && <div className="metaStrip">
-        <span>Chế độ <b>{mcScenario.mode === 'egp' ? 'e-GP' : 'Mẫu'}</b></span>
+        <span><b>{mcScenario.n_rivals_effective}</b> đối thủ</span>
         <span>Seed <b>{mcScenario.seed}</b></span>
-        <span>Lượt <b>{money(mcScenario.n_trials)}</b></span>
-        <span>Dịch <b>{mcScenario.shift_pp > 0 ? `+${mcScenario.shift_pp}` : mcScenario.shift_pp} điểm %</b></span>
         <span>Vốn <b>{money(vndToMillion(mcScenario.cost_vnd))} tr</b></span>
-        <span>Đối thủ <b>{mcScenario.n_rivals_effective}</b></span>
-        {optimalGridPrice !== null && <span>Tối ưu lưới <b>{money(optimalGridPrice)} tr</b></span>}
+        {optimalGridPrice !== null && <span>Tối ưu <b>{money(optimalGridPrice)} tr</b></span>}
+        {mcScenario.shift_pp !== 0 && <span>Dịch <b>{mcScenario.shift_pp > 0 ? `+${mcScenario.shift_pp}` : mcScenario.shift_pp} đ%</b></span>}
       </div>}
       <div className="forecast">
         <div><span>Giá chào · {selected.name}</span><strong><Counter value={selected.price} /> <small>triệu ₫</small></strong></div>
@@ -329,12 +324,11 @@ export function Digest({ result, remaining, cost, decision, onDecision, read, on
           <CheckCheck />{read.length === updates.length ? 'Đã đọc hết' : 'Đánh dấu đã đọc'}
         </button>
       </div>
-      {source === 'sample' && <p className="metaNote">Cảnh báo PoE <b>BT-2026-018-01</b> là tình huống giả định, tách riêng với hậu tố <code>-01</code> của mã công khai <b>IB2600615415-01</b>. Chưa kết nối khóa API <code>vnSocial</code> (T1-02).</p>}
       {updates.map((u, idx) => {
         const key = updateKeys[idx]
         const Icon = newsIcons[u.link]
         const unread = !read.includes(key)
-        return <a key={key} className="update" href={source === 'sample' && u.type === 'X-Ray Kỹ thuật' ? '#audit/xray' : '#' + u.link}
+        return <a key={key} className="update" title={u.body} href={source === 'sample' && u.type === 'X-Ray Kỹ thuật' ? '#audit/xray' : '#' + u.link}
           onClick={() => { if (unread) onRead([...read, key]) }}>
           <Icon className={'newsIcon ' + u.link} />
           <div>
@@ -344,6 +338,7 @@ export function Digest({ result, remaining, cost, decision, onDecision, read, on
         </a>
       })}
       <button className="secondary" onClick={() => onPreview(true)}><Mail />Xem trước email</button>
+      {source === 'sample' && <p className="quietFoot">BT-2026-018-01 giả định, tách riêng IB2600615415-01 · vnSocial chờ khóa API.</p>}
     </section>
     <section className="card pad decisionPanel">
       <h2>Quyết định dự thầu</h2>

@@ -50,10 +50,6 @@ function Evidence({ item, done, toggle }: { item: Finding, done: boolean, toggle
       <Badge status={done ? 'pass' : item.status} />
     </div>
     <h3 className="criterion">{item.title}</h3>
-    {(item.rule_code || item.source_file) && <div className="ruleMeta">
-      {item.rule_code && <code>{item.rule_code}</code>}
-      {item.source_file && <span>{item.source_file}</span>}
-    </div>}
     <div className="documentStrip"><FileText /> Trích đoạn đối chiếu</div>
     <div className="evidence documentPages">
       <button onClick={() => setSource('requirement')}>
@@ -72,34 +68,44 @@ function Evidence({ item, done, toggle }: { item: Finding, done: boolean, toggle
       </div>
       <div aria-hidden="true"><i style={{ width: check.actual / check.minimum * 100 + '%' }} /></div>
     </div> : <p className="reason">{done ? 'Đã xác nhận xử lý trong hồ sơ mẫu.' : item.reason}</p>}
-    {bl01Dates && <p className="metaNote">Đối chiếu ngày lịch GMT+7: đóng thầu <b>{bl01Dates.closing}</b> → hết hạn bảo lãnh <b>{bl01Dates.expiry}</b>.</p>}
-    {bl02Words && typeof bl02Words.words_vi === 'string' && <p className="metaNote">
-      Khớp số và chữ: <b>{Number(bl02Words.amount_vnd ?? 0).toLocaleString('vi-VN')} ₫</b> ↔ “{bl02Words.words_vi}”.
-    </p>}
-    {item.evidence_refs && item.evidence_refs.length > 0 && <div className="evidenceRefs">
-      <small><b>Đối chiếu bảng gốc Cisco</b>{item.spec_table_discrepancy_w ? ` (chênh ${item.spec_table_discrepancy_w} W · mức bảo thủ ${item.conservative_power_w} W)` : ''}</small>
-      <ul>
-        {item.evidence_refs.map((ref, idx) => {
-          const isExternal = ref.source.startsWith('https://')
-          return <li key={idx}>
-            <span>{isExternal ? 'Bản web Cisco' : ref.source} · tr.{ref.pdf_page} ({ref.table})</span>
-            <b>{ref.value_w} W</b>
-          </li>
-        })}
-      </ul>
-    </div>}
     {item.action && !done && <div className="recommend">
       <b><Sparkles />Đề xuất xử lý</b>
-      <p>{item.suggestedModel && <><mark>{item.suggestedModel}</mark> · </>}{item.action}</p>
+      <p>{item.id === 'KT-01'
+        ? <><mark>C1300-24FP-4G</mark> · 370–375 W (đạt ≥ 250 W). Xác nhận chênh 5 W với hãng hoặc xem Ubiquiti / TP-Link.</>
+        : <>{item.suggestedModel && <><mark>{item.suggestedModel}</mark> · </>}{item.action}</>}</p>
     </div>}
-    {item.verified_alternatives && item.verified_alternatives.length > 0 && <div className="altLinks">
-      <small><b>Phương án thay thế đã kiểm chứng PDF</b></small>
-      {item.verified_alternatives.map(alt => (
-        <a key={alt.id} className="textLink" href={alt.source_url + '#page=' + alt.page_number} target="_blank" rel="noreferrer">
-          {alt.vendor}: {alt.model_compliant_alt} · tr.{alt.page_number} <ArrowUpRight />
-        </a>
-      ))}
-    </div>}
+    {(item.rule_code || item.source_file || (item.evidence_refs && item.evidence_refs.length > 0) || (item.verified_alternatives && item.verified_alternatives.length > 0) || bl01Dates || bl02Words) && <details className="compactDetails">
+      <summary>{item.id === 'KT-01' ? 'Nguồn đối chiếu & 2 hãng thay thế' : 'Chi tiết quy tắc & nguồn'}</summary>
+      {(item.rule_code || item.source_file) && <div className="ruleMeta">
+        {item.rule_code && <code>{item.rule_code}</code>}
+        {item.source_file && <span>{item.source_file}</span>}
+      </div>}
+      {item.id === 'KT-01' && item.action && <p className="metaNote">{item.action}</p>}
+      {bl01Dates && <p className="metaNote">Đối chiếu ngày lịch GMT+7: đóng thầu <b>{bl01Dates.closing}</b> → hết hạn bảo lãnh <b>{bl01Dates.expiry}</b>.</p>}
+      {bl02Words && typeof bl02Words.words_vi === 'string' && <p className="metaNote">
+        Khớp số và chữ: <b>{Number(bl02Words.amount_vnd ?? 0).toLocaleString('vi-VN')} ₫</b> ↔ “{bl02Words.words_vi}”.
+      </p>}
+      {item.evidence_refs && item.evidence_refs.length > 0 && <div className="evidenceRefs">
+        <small><b>Bảng gốc Cisco</b>{item.spec_table_discrepancy_w ? ` (chênh ${item.spec_table_discrepancy_w} W · bảo thủ ${item.conservative_power_w} W)` : ''}</small>
+        <ul>
+          {item.evidence_refs.map((ref, idx) => {
+            const isExternal = ref.source.startsWith('https://')
+            return <li key={idx}>
+              <span>{isExternal ? 'Bản web Cisco' : ref.source} · tr.{ref.pdf_page} ({ref.table})</span>
+              <b>{ref.value_w} W</b>
+            </li>
+          })}
+        </ul>
+      </div>}
+      {item.verified_alternatives && item.verified_alternatives.length > 0 && <div className="altLinks">
+        <small><b>Phương án thay thế đã kiểm chứng PDF</b></small>
+        {item.verified_alternatives.map(alt => (
+          <a key={alt.id} className="textLink" href={alt.source_url + '#page=' + alt.page_number} target="_blank" rel="noreferrer">
+            {alt.vendor}: {alt.model_compliant_alt} · tr.{alt.page_number} <ArrowUpRight />
+          </a>
+        ))}
+      </div>}
+    </details>}
     {item.action && <button className={done ? 'secondary full' : 'primary full'} onClick={() => setConfirm(true)}>
       {done ? <><RotateCcw />Hoàn tác xác nhận</> : <><Check />Xác nhận đã xử lý</>}
     </button>}
@@ -112,6 +118,10 @@ function Evidence({ item, done, toggle }: { item: Finding, done: boolean, toggle
     </Dialog>}
     {source && <Dialog title="Trích dẫn đối chiếu" close={() => setSource(null)}>
       <p>{item.title}</p>
+      {(item.rule_code || item.source_file) && <div className="ruleMeta">
+        {item.rule_code && <code>{item.rule_code}</code>}
+        {item.source_file && <span>{item.source_file}</span>}
+      </div>}
       {source === 'requirement' ? <div className="block"><small>E-HSMT mẫu · Trang {item.page_number}</small><h3>{item.requirement}</h3></div>
         : <><div className="block"><small>{item.source} · Trang {item.draftPage}</small>
           <h3>{item.value}</h3>{done && <p>Đã xác nhận trong bản nháp · {item.correction}</p>}</div>
@@ -233,7 +243,7 @@ export function Audit({ target, fixed, onChange, onInspect }: AuditProps) {
         </Dialog>}
       </div>
       {source === 'sample' && <details className="card pad auditCorpus">
-        <summary>Đối chiếu {corpus.total_sample_rows} dòng mẫu E-HSMT thật (tách riêng khỏi 12 tiêu chí BT-2026-018)</summary>
+        <summary>Đối chiếu {corpus.total_sample_rows} dòng E-HSMT thật ({corpus.rule_ready_rows} sẵn sàng · {corpus.manual_review_rows} rà tay)</summary>
         <p className="caption">{corpus.note}</p>
         <div className="corpusGrid">
           <div><small>Có số trang gốc</small><b>{corpus.rows_with_page_number}/{corpus.total_sample_rows} ({corpus.rows_with_page_number_pct}%)</b></div>
@@ -260,7 +270,7 @@ export function Audit({ target, fixed, onChange, onInspect }: AuditProps) {
           <p>Thiếu bản nháp: <Badge status="review" /> · Bản nháp 8 cổng: <Badge status="pass" /> · Bản nháp 7 cổng: <Badge status="fail" /></p>
         </div>
       </details>}
-      {source === 'sample' && <p className="disclaimerNote">{tech2.audit.compliance_disclaimer}</p>}
+      {source === 'sample' && <p className="quietFoot">{tech2.audit.compliance_disclaimer}</p>}
     </>}
   </>
 }

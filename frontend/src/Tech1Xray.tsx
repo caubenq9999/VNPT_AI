@@ -32,16 +32,18 @@ export default function Tech1Xray() {
     </section>
     <section className="card pad">
       <h2>Minh chứng PoE trong gói demo</h2>
-      <p>{demo.model_baseline} → {demo.model_compliant_alt}</p>
-      <a className="textLink" href={ciscoEvidence} target="_blank" rel="noreferrer">Mở catalogue · Trang {demo.page_number} <ArrowUpRight /></a>
-      <p>{demo.note}</p>
-      {demoEvidence.filter(item => item.id !== demo.id).map(item => <div className="stat" key={item.id}>
-        <b>{item.model_compliant_alt}</b><br/>
-        <a className="textLink" href={item.source_url + '#page=' + item.page_number} target="_blank" rel="noreferrer">Catalogue · Trang {item.page_number} <ArrowUpRight /></a>
-      </div>)}
+      <p><b>C1300-24P-4G (195 W)</b> → <b>C1300-24FP-4G (375 W)</b> <a className="textLink" href={ciscoEvidence} target="_blank" rel="noreferrer">Catalogue tr.{demo.page_number} <ArrowUpRight /></a></p>
+      <p className="quietFoot">Bảng PoE tr.9: 375 W · bảng đặt hàng tr.15: 370 W.</p>
+      <div className="altInline">
+        {demoEvidence.filter(item => item.id !== demo.id).map(item => (
+          <a key={item.id} className="textLink" href={item.source_url + '#page=' + item.page_number} target="_blank" rel="noreferrer">
+            {item.vendor} {item.vendor === 'Ubiquiti' ? '400 W' : '250 W'} tr.{item.page_number} <ArrowUpRight />
+          </a>
+        ))}
+      </div>
       <div className="sectionHead"><h2>Yêu cầu làm rõ</h2></div>
-      <p>Rà lại căn cứ và điền tiêu chí, số trang trước khi gửi bên mời thầu.</p>
-      <textarea rows={8} aria-label="Bản nháp yêu cầu làm rõ" value={question} onChange={e => setQuestion(e.target.value)} />
+      <p className="caption">Rà lại tiêu chí, số trang trước khi gửi.</p>
+      <textarea rows={5} aria-label="Bản nháp yêu cầu làm rõ" value={question} onChange={e => setQuestion(e.target.value)} />
       <button className="primary" disabled={!question.trim()} onClick={() => download('yeu-cau-lam-ro.txt', question)}><Download />Tải bản nháp</button>
     </section>
   </div>
