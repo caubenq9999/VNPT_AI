@@ -3,7 +3,7 @@ import {
   ArrowUpRight, Check, ChevronRight, X,
   Download, FileSearch, FileText, ListChecks, RotateCcw, ScanLine, Search, Sparkles, TriangleAlert,
 } from 'lucide-react'
-import { ciscoEvidence } from './tech1Data'
+import { ciscoEvidence, tenderPage } from './tech1Data'
 import { statuses, type Finding, type Status } from './data'
 import { Dialog, download } from './ui'
 
@@ -25,15 +25,36 @@ function Badge({ status }: { status: Status }) {
   return <span className={'badge ' + status}>{statuses[status]}</span>
 }
 
+function formatIsoDateVn(value: unknown) {
+  if (typeof value !== 'string') return ''
+  const parts = value.split('-')
+  return parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : value
+}
+
 function Evidence({ item, done, toggle }: { item: Finding, done: boolean, toggle: () => void }) {
   const [confirm, setConfirm] = useState(false)
   const [source, setSource] = useState<'requirement' | 'draft' | null>(null)
   const check = item.minimumCheck
   const isCisco = useTender().source === 'sample' && item.source === 'Catalogue Cisco'
+  const detail = item.check_detail
+  const bl01Dates = item.id === 'BL-01' && detail && typeof detail.closing_date === 'string' && typeof detail.guarantee_expiry === 'string'
+    ? { closing: formatIsoDateVn(detail.closing_date), expiry: formatIsoDateVn(detail.guarantee_expiry) }
+    : null
+  const bl02Words = item.id === 'BL-02' && detail && detail.words_cross_check && typeof detail.words_cross_check === 'object'
+    ? detail.words_cross_check as Record<string, unknown>
+    : null
+
   return <>
-    <div className="detailTitle"><motion.span layoutId={'finding-' + item.id}>{item.id}</motion.span><Badge status={done ? 'pass' : item.status} /></div>
+    <div className="detailTitle">
+      <motion.span layoutId={'finding-' + item.id}>{item.id}</motion.span>
+      <Badge status={done ? 'pass' : item.status} />
+    </div>
     <h3 className="criterion">{item.title}</h3>
-    <div className="documentStrip"><FileText/> Trích đoạn đối chiếu</div>
+    {(item.rule_code || item.source_file) && <div className="ruleMeta">
+      {item.rule_code && <code>{item.rule_code}</code>}
+      {item.source_file && <span>{item.source_file}</span>}
+    </div>}
+    <div className="documentStrip"><FileText /> Trích đoạn đối chiếu</div>
     <div className="evidence documentPages">
       <button onClick={() => setSource('requirement')}>
         <small><FileText />E-HSMT · Trang {item.page_number}<ArrowUpRight /></small>
@@ -51,9 +72,33 @@ function Evidence({ item, done, toggle }: { item: Finding, done: boolean, toggle
       </div>
       <div aria-hidden="true"><i style={{ width: check.actual / check.minimum * 100 + '%' }} /></div>
     </div> : <p className="reason">{done ? 'Đã xác nhận xử lý trong hồ sơ mẫu.' : item.reason}</p>}
+    {bl01Dates && <p className="metaNote">Đối chiếu ngày lịch GMT+7: đóng thầu <b>{bl01Dates.closing}</b> → hết hạn bảo lãnh <b>{bl01Dates.expiry}</b>.</p>}
+    {bl02Words && typeof bl02Words.words_vi === 'string' && <p className="metaNote">
+      Khớp số và chữ: <b>{Number(bl02Words.amount_vnd ?? 0).toLocaleString('vi-VN')} ₫</b> ↔ “{bl02Words.words_vi}”.
+    </p>}
+    {item.evidence_refs && item.evidence_refs.length > 0 && <div className="evidenceRefs">
+      <small><b>Đối chiếu bảng gốc Cisco</b>{item.spec_table_discrepancy_w ? ` (chênh ${item.spec_table_discrepancy_w} W · mức bảo thủ ${item.conservative_power_w} W)` : ''}</small>
+      <ul>
+        {item.evidence_refs.map((ref, idx) => {
+          const isExternal = ref.source.startsWith('https://')
+          return <li key={idx}>
+            <span>{isExternal ? 'Bản web Cisco' : ref.source} · tr.{ref.pdf_page} ({ref.table})</span>
+            <b>{ref.value_w} W</b>
+          </li>
+        })}
+      </ul>
+    </div>}
     {item.action && !done && <div className="recommend">
       <b><Sparkles />Đề xuất xử lý</b>
       <p>{item.suggestedModel && <><mark>{item.suggestedModel}</mark> · </>}{item.action}</p>
+    </div>}
+    {item.verified_alternatives && item.verified_alternatives.length > 0 && <div className="altLinks">
+      <small><b>Phương án thay thế đã kiểm chứng PDF</b></small>
+      {item.verified_alternatives.map(alt => (
+        <a key={alt.id} className="textLink" href={alt.source_url + '#page=' + alt.page_number} target="_blank" rel="noreferrer">
+          {alt.vendor}: {alt.model_compliant_alt} · tr.{alt.page_number} <ArrowUpRight />
+        </a>
+      ))}
     </div>}
     {item.action && <button className={done ? 'secondary full' : 'primary full'} onClick={() => setConfirm(true)}>
       {done ? <><RotateCcw />Hoàn tác xác nhận</> : <><Check />Xác nhận đã xử lý</>}
@@ -62,7 +107,7 @@ function Evidence({ item, done, toggle }: { item: Finding, done: boolean, toggle
       <p>{item.title}</p>
       <div className="block"><small>Trước khi thay đổi</small><p>{done ? item.correction : item.value}</p>
         <small>Sau khi thay đổi</small><p>{done ? item.value : item.correction}</p></div>
-      <p>Thay đổi này sẽ mở lại bước duyệt quyết định của gói.</p>
+      <p>Thay đổi này sẽ mở lại bước duyệt quyết định của gói (Human-in-the-loop, Điều 16).</p>
       <button className="primary" onClick={() => { setConfirm(false); toggle() }}>{done ? 'Hoàn tác' : 'Duyệt thay đổi'}</button>
     </Dialog>}
     {source && <Dialog title="Trích dẫn đối chiếu" close={() => setSource(null)}>
@@ -70,21 +115,28 @@ function Evidence({ item, done, toggle }: { item: Finding, done: boolean, toggle
       {source === 'requirement' ? <div className="block"><small>E-HSMT mẫu · Trang {item.page_number}</small><h3>{item.requirement}</h3></div>
         : <><div className="block"><small>{item.source} · Trang {item.draftPage}</small>
           <h3>{item.value}</h3>{done && <p>Đã xác nhận trong bản nháp · {item.correction}</p>}</div>
-        {isCisco && <><p>C1300-24P-4G · 195 W · 24 cổng<br/>C1300-24FP-4G · 375 W · 24 cổng</p>
+        {item.evidence_refs && item.evidence_refs.length > 0 && <div className="evidenceRefs">
+          <small><b>Chi tiết chứng cứ kỹ thuật ({item.conservative_power_w} W bảo thủ)</b></small>
+          <ul>{item.evidence_refs.map((ref, idx) => <li key={idx}>
+            <span>{ref.source.startsWith('https://') ? <a className="textLink" href={ref.source + '#page=' + ref.pdf_page} target="_blank" rel="noreferrer">Bản web Cisco · tr.{ref.pdf_page} <ArrowUpRight /></a> : `${ref.source} · tr.${ref.pdf_page}`} ({ref.table})</span>
+            <b>{ref.value_w} W</b>
+          </li>)}</ul>
+        </div>}
+        {isCisco && <><p>C1300-24P-4G · 195 W · 24 cổng<br />C1300-24FP-4G · 375 W (bảng PoE tr.9/tr.20) · 370 W (bảng đặt hàng tr.15/tr.36)</p>
           <a href={ciscoEvidence} target="_blank" rel="noreferrer" className="textLink">Xem bảng gốc của Cisco ↗</a></>}</>}
     </Dialog>}
   </>
 }
 
 function Xray() {
-  const {data: {specs}} = useTender()
-  const last = specs[specs.length-1]
+  const { data: { specs } } = useTender()
+  const last = specs[specs.length - 1]
   const [question, setQuestion] = useState('Kính đề nghị làm rõ cơ sở kỹ thuật của điều kiện “' + last.label + '” và khả năng chấp nhận thiết bị tương đương.')
   return <div className="split">
     <section className="card pad">
       <h2>Độ phù hợp của catalogue</h2>
       <p>Đối chiếu {specs[0].count} mẫu thiết bị. Mỗi dòng áp dụng thêm một điều kiện.</p>
-      {specs.map(({label, count}) => <div className="match" key={label}>
+      {specs.map(({ label, count }) => <div className="match" key={label}>
         <div className="between"><span>{label}</span><b>{count}/{specs[0].count}</b></div>
         <div className="track"><div style={{ width: count / specs[0].count * 100 + '%' }} /></div>
       </div>)}
@@ -100,7 +152,7 @@ function Xray() {
 }
 
 export function Audit({ target, fixed, onChange, onInspect }: AuditProps) {
-  const {data: {findings}, source} = useTender()
+  const { data: { findings }, source, tech2 } = useTender()
   const [filter, setFilter] = useState<Filter>(target === 'passed' ? 'pass' : 'all')
   const linked = findings.find(f => f.id === target)
   const [selected, setSelected] = useState(linked?.id ?? findings[0].id)
@@ -115,6 +167,9 @@ export function Audit({ target, fixed, onChange, onInspect }: AuditProps) {
     [f.id, f.title, f.group].join(' ').toLowerCase().includes(search.trim().toLowerCase())
   )
   const active = items.find(f => f.id === selected) ?? items[0]
+  const corpus = tech2.audit.ehsmt_corpus_audit
+  const worked = corpus.worked_example
+  const workedPdf = tenderPage(worked.source_file, worked.page_number)
   useEffect(() => onInspect(xray ? '' : active?.id ?? ''), [active?.id, onInspect, xray])
   function selectFilter(key: Filter) {
     setFilter(key === filter ? 'all' : key)
@@ -152,29 +207,60 @@ export function Audit({ target, fixed, onChange, onInspect }: AuditProps) {
       <button aria-pressed={!xray} onClick={() => setXray(false)}><ListChecks />Ma trận đối chiếu</button>
       <button aria-pressed={xray} onClick={() => setXray(true)}><ScanLine />Spec X-Ray</button>
     </div>
-    {xray ? (source === 'sample' ? <Suspense fallback={<p>Đang mở Spec X-Ray…</p>}><Tech1Xray /></Suspense> : <Xray />) : <div className="split audit">
-      <section className="card matrix">
-        <div className="between tableTop">
-          <h2>Danh sách tiêu chí <span>{items.length}</span></h2>
-          <div className="search"><Search /><input type="search" placeholder="Tìm kiếm…" aria-label="Tìm tiêu chí" value={search} onChange={e => setSearch(e.target.value)} /></div>
+    {xray ? (source === 'sample' ? <Suspense fallback={<p>Đang mở Spec X-Ray…</p>}><Tech1Xray /></Suspense> : <Xray />) : <>
+      <div className="split audit">
+        <section className="card matrix">
+          <div className="between tableTop">
+            <h2>Danh sách tiêu chí <span>{items.length}</span></h2>
+            <div className="search"><Search /><input type="search" placeholder="Tìm kiếm…" aria-label="Tìm tiêu chí" value={search} onChange={e => setSearch(e.target.value)} /></div>
+          </div>
+          <div className="columns tableHead"><span>Tiêu chí</span><span>Nhóm</span><span>Trạng thái</span><span /></div>
+          {items.map(f => <button key={f.id} className="columns line" aria-pressed={active?.id === f.id} onClick={() => {
+            setSelected(f.id)
+            setMobileDetail(window.matchMedia('(max-width: 960px)').matches)
+          }}>
+            <span>{f.title}<small>{f.id} · Trang {f.page_number}</small></span>
+            <span>{f.group}</span><Badge status={status(f)} /><ChevronRight />
+          </button>)}
+          {!items.length && <div className="empty"><FileSearch />Không tìm thấy tiêu chí
+            <button className="textLink" onClick={() => selectFilter('all')}>Xóa bộ lọc</button></div>}
+        </section>
+        {active && <section className="card detail" aria-label="Chi tiết đối chiếu">
+          {!mobileDetail && <Evidence key={active.id} item={active} done={fixed.includes(active.id)} toggle={updateFinding} />}
+        </section>}
+        {active && mobileDetail && <Dialog title="Chi tiết đối chiếu" close={() => setMobileDetail(false)}>
+          <Evidence key={active.id} item={active} done={fixed.includes(active.id)} toggle={updateFinding} />
+        </Dialog>}
+      </div>
+      {source === 'sample' && <details className="card pad auditCorpus">
+        <summary>Đối chiếu {corpus.total_sample_rows} dòng mẫu E-HSMT thật (tách riêng khỏi 12 tiêu chí BT-2026-018)</summary>
+        <p className="caption">{corpus.note}</p>
+        <div className="corpusGrid">
+          <div><small>Có số trang gốc</small><b>{corpus.rows_with_page_number}/{corpus.total_sample_rows} ({corpus.rows_with_page_number_pct}%)</b></div>
+          <div><small>Sẵn sàng kiểm rule</small><b>{corpus.rule_ready_rows} dòng (thiếu bản nháp)</b></div>
+          <div><small>Cần rà thủ công</small><b>{corpus.manual_review_rows} dòng</b></div>
+          <div><small>Phân loại rà tay</small><span>{corpus.manual_review_breakdown.no_numeric_constraint} thiếu số · {corpus.manual_review_breakdown.operator_not_supported} toán tử lạ · {corpus.manual_review_breakdown.unit_not_supported} đơn vị lạ</span></div>
         </div>
-        <div className="columns tableHead"><span>Tiêu chí</span><span>Nhóm</span><span>Trạng thái</span><span /></div>
-        {items.map(f => <button key={f.id} className="columns line" aria-pressed={active?.id === f.id} onClick={() => {
-          setSelected(f.id)
-          setMobileDetail(window.matchMedia('(max-width: 960px)').matches)
-        }}>
-          <span>{f.title}<small>{f.id} · Trang {f.page_number}</small></span>
-          <span>{f.group}</span><Badge status={status(f)} /><ChevronRight />
-        </button>)}
-        {!items.length && <div className="empty"><FileSearch />Không tìm thấy tiêu chí
-          <button className="textLink" onClick={() => selectFilter('all')}>Xóa bộ lọc</button></div>}
-      </section>
-      {active && <section className="card detail" aria-label="Chi tiết đối chiếu">
-        {!mobileDetail && <Evidence key={active.id} item={active} done={fixed.includes(active.id)} toggle={updateFinding} />}
-      </section>}
-      {active && mobileDetail && <Dialog title="Chi tiết đối chiếu" close={() => setMobileDetail(false)}>
-        <Evidence key={active.id} item={active} done={fixed.includes(active.id)} toggle={updateFinding} />
-      </Dialog>}
-    </div>}
+        <div className="detailTableWrap">
+          <table className="detailTable">
+            <thead><tr><th>Gói e-GP</th><th>Tổng dòng mẫu</th><th>Sẵn sàng rule</th><th>Cần rà tay</th></tr></thead>
+            <tbody>
+              {Object.entries(corpus.per_package).map(([pkg, stats]) => (
+                <tr key={pkg}><td><b>{pkg}</b></td><td>{stats.rows}</td><td>{stats.rule_ready}</td><td>{stats.manual_review}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="workedBox">
+          <div className="between">
+            <b>Ví dụ kiểm rule trên E-HSMT thật · {worked.package_id} (tr.{worked.page_number})</b>
+            {workedPdf && <a className="textLink" href={workedPdf} target="_blank" rel="noreferrer">Mở PDF tr.{worked.page_number} <ArrowUpRight /></a>}
+          </div>
+          <p>“{worked.requirement_text}” → điều kiện <code>{worked.constraint.operator} {worked.constraint.value} {worked.constraint.unit}</code>.</p>
+          <p>Thiếu bản nháp: <Badge status="review" /> · Bản nháp 8 cổng: <Badge status="pass" /> · Bản nháp 7 cổng: <Badge status="fail" /></p>
+        </div>
+      </details>}
+      {source === 'sample' && <p className="disclaimerNote">{tech2.audit.compliance_disclaimer}</p>}
+    </>}
   </>
 }

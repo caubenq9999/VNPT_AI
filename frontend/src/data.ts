@@ -15,6 +15,23 @@ export const statuses = {
 }
 export type Status = keyof typeof statuses
 
+export interface EvidenceRef {
+  source: string
+  pdf_page: number
+  table: string
+  value_w: number
+}
+
+export interface VerifiedAlternative {
+  id: string
+  vendor: string
+  model_compliant_alt: string
+  source_file: string
+  page_number: number
+  source_url: string
+  verified_in_pdf: boolean
+}
+
 export interface Finding {
   id: string
   title: string
@@ -30,6 +47,16 @@ export interface Finding {
   suggestedModel?: string
   correction?: string
   minimumCheck?: { actual: number, minimum: number, unit: string }
+  rule_code?: string
+  source_file?: string
+  check_detail?: Record<string, unknown>
+  evidence_refs?: EvidenceRef[]
+  verified_alternatives?: VerifiedAlternative[]
+  spec_table_discrepancy_w?: number
+  conservative_power_w?: number
+  post_fix_conservative_check_passed?: boolean
+  deterministic?: boolean
+  evaluation_mode?: string
 }
 
 export const findings: Finding[] = [
@@ -154,6 +181,10 @@ export const updates = [
 
 export function money(value: number) {
   return value.toLocaleString('vi-VN', { maximumFractionDigits: 1 })
+}
+
+export function money2(value: number) {
+  return value.toLocaleString('vi-VN', { maximumFractionDigits: 2 })
 }
 
 // One synthetic minimum competing price per scenario. Reuse the same draws across tiers.

@@ -31,14 +31,24 @@ Nút **Xuất báo cáo** tạo CSV ở trình duyệt. Hộp thoại duyệt ch
 
 ## Dữ liệu và bàn giao T3-02
 
-Gói BT-2026-018, kết quả audit, TCO và các mức chào dùng số liệu minh họa trong `src/data.ts`. X-Ray, tham chiếu e-GP và bản tin đọc ba JSON bàn giao trong `../data/samples/`. Mô phỏng dùng trung bình và độ lệch chuẩn từ benchmark e-GP để chạy thuật toán demo phía trình duyệt. Kết quả Monte Carlo, Pareto, TCO và email từ backend thuộc T2-02.
+Frontend đã tích hợp đầy đủ đầu ra **T1-03** (`../data/samples/`) và **T2-02 schema 1.1** (`../backend/samples/`):
 
-- `src/Audit.tsx` hiển thị tiêu chí, trích dẫn và X-Ray. Khi nhận kết quả từ Tech 1 và Tech 2, ánh xạ `page_number` cùng vị trí chứng cứ về từng tiêu chí.
-- `src/Strategy.tsx` dùng dữ liệu giá, chi phí, phương án, tin và kết quả mô phỏng. `src/PriceChart.tsx` tải khi mở biểu đồ. Khi nối JSON thật, quy đổi các trường `*_vnd` sang triệu đồng ở lớp nhận dữ liệu.
-- `src/tech1Data.ts` nối JSON bàn giao với màn Tổng quan, Spec X-Ray, Tối ưu giá và Bản tin. Mở **Spec X-Ray** để xem ba dòng cần rà lại hoặc bỏ lọc để xem đủ 45 tiêu chí.
-- `src/main.tsx` quản lý lựa chọn liên màn hình, báo cáo và điều hướng. Các file đầu vào dự kiến được liệt kê trong [bảng bàn giao](../HANDOFF.md).
+- **Tự động phát hiện FastAPI cục bộ:** Khi khởi động, `src/TenderData.tsx` thăm dò `http://127.0.0.1:8000/api/v1/health` (timeout 1,2s; có thể đổi qua `VITE_API_BASE`). Nếu backend chạy, ứng dụng nạp live từ `/audit`, `/tco`, `/pareto`, `/digest/preview` và `/montecarlo`. Nếu backend tắt, ứng dụng dùng thẳng bộ fixtures `schema_version="1.1"` đã kiểm chứng.
+- **Adapter & mô phỏng khớp Python:** `src/tech2Data.ts` kiểm tra `schema_version === "1.1"`, giữ số tiền VND nguyên trong tính toán, chỉ chia `1e6` khi hiển thị, và cài đặt đúng bộ sinh số Park-Miller (`seed 174`) + `EXPECTED_MAX` của `backend/montecarlo_engine.py`. Ở chế độ `e-GP` (10.000 lượt, shift `0`, vốn `880`/`892` triệu), giao diện dùng trực tiếp `price_curve_by_cost` trong `montecarlo_result.sample.json`.
+- **Tách bạch dữ liệu thật và minh họa:**
+  - 12 tiêu chí `BT-2026-018` tách riêng khỏi `279` dòng mẫu E-HSMT thật (`ehsmt_corpus_audit`).
+  - Benchmark thực `16` gói CNTT (`969,6 tr`) và `8` gói đa nhà thầu (`944,9 tr`, trung vị `5,51%`) tách riêng khỏi mốc minh họa `940 tr · 42 gói`.
+  - Cảnh báo PoE giả định `BT-2026-018-01` tách riêng khỏi hậu tố `-01` của gói công khai `IB2600615415-01`; không hiển thị dữ liệu mẫu `vnSocial` như tin thật.
+  - Mục `camera_cctv` (không có đối thủ quan sát được) hiển thị rõ `"Thiếu dữ liệu đối thủ (không mô phỏng)"`.
+- **Hộp thư 3 mẫu (`Daily Email Preview`):** Nút **Xem trước email** mở hộp thư tương tác `backend/samples/daily_email_preview.html` trong iframe `sandbox="allow-scripts"`.
+- **Human-in-the-loop (Điều 16):** Gợi ý không tự chuyển tiêu chí sang `Đạt`; mọi thay đổi xác nhận, báo giá, phương án, chế độ mô phỏng, số lượt hoặc mức dịch chuyển đều hủy quyết định `Go/No-Go` cũ.
 
-Mô phỏng phía trình duyệt lấy một mức giá cạnh tranh thấp nhất cho mỗi lượt từ phân phối giả định với seed cố định. Giả định xét giá thấp nhất và các hồ sơ đã qua kỹ thuật. Lãi kỳ vọng = tỷ lệ lượt thắng × (giá chào − giá vốn). Chi phí lập hồ sơ giả định bằng 0. Đầu ra mô phỏng hiệu chỉnh bằng e-GP và tích hợp VNPT AI thuộc bước bàn giao dữ liệu tiếp theo.
+Các file chính:
+- `src/tech1Data.ts` — nối 3 JSON T1-03 (X-Ray 45 tiêu chí, benchmark e-GP, bản tin).
+- `src/tech2Data.ts` — adapter v1.1, mô phỏng khớp Tech #2 và HTTP client cho `/api/v1/*`.
+- `src/Audit.tsx` — ma trận 12 tiêu chí, chứng cứ đa trang Cisco (`tr.9/15` cục bộ, `tr.20/36` web, mức bảo thủ `370 W`), phương án thay thế Ubiquiti/TP-Link, bảng `ehsmt_corpus_audit` 279 dòng và `Spec X-Ray`.
+- `src/Strategy.tsx` — chi tiết TCO từng dòng BoQ, ứng viên bị loại, biên Pareto, mô phỏng chuyển đổi `e-GP`/`Mẫu`, phân khúc `segment_calibration_impact` và hộp thư 3 mẫu.
+- `src/main.tsx` — quản lý trạng thái liên màn hình, hủy duyệt khi đổi tham số và xuất CSV.
 
 
 ## Demo Copilot và nhập JSON

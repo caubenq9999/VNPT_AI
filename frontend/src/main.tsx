@@ -3,17 +3,23 @@ import { createRoot } from 'react-dom/client'
 import {
   Bell, CalendarClock, ChartNoAxesCombined, ChevronRight, CircleHelp, ClipboardCheck, Download,
   FileSpreadsheet, Files, FileText, LayoutGrid, Search, Menu, Pause, Play, Newspaper, RotateCcw,
-  ShieldCheck, SlidersHorizontal, X,
+  ShieldCheck, SlidersHorizontal, X, FileInput,
 } from 'lucide-react'
-import { ciscoEvidence } from './tech1Data'
-import { money, simulation } from './data'
+import { benchmark, ciscoEvidence } from './tech1Data'
+import {
+  fetchLiveMonteCarlo,
+  runTech2Scenario,
+  vndToMillion,
+  type McMode,
+  type McScenarioResult,
+} from './tech2Data'
+import { money2, priceCurve, simulation } from './data'
 import { Liquid } from './Liquid'
 import { Audit } from './Audit'
-import { Pricing, Simulation, Digest } from './Strategy'
+import { Pricing, Simulation, Digest, type StrategyTierResult } from './Strategy'
 import { Dialog, download } from './ui'
 import '@fontsource-variable/plus-jakarta-sans'
 import { LayoutGroup, MotionConfig } from 'framer-motion'
-import { FileInput } from 'lucide-react'
 import { TenderProvider, formatDeadline, useTender } from './TenderData'
 import { Copilot } from './Copilot'
 const ImportTender = lazy(() => import('./ImportTender'))
@@ -45,7 +51,7 @@ const panelNames = {
 }
 
 function Workspace() {
-  const { data, source } = useTender()
+  const { data, source, tech2 } = useTender()
   const { project, findings, costs, pricing_tiers: tiers, market, updates } = data
   const [importing, setImporting] = useState(false)
   const [emailOpen, setEmailOpen] = useState(false)
@@ -65,18 +71,106 @@ function Workspace() {
   const [fixed, setFixed] = useState<string[]>([])
   const [tier, setTier] = useState(1)
   const [optimized, setOptimized] = useState(true)
-  const [count, setCount] = useState(1000)
+  const [count, setCount] = useState(10000)
   const [shift, setShift] = useState(0)
+  const [mcMode, setMcMode] = useState<McMode>('egp')
+  const [liveMc, setLiveMc] = useState<{ reqKey: string, scenario: McScenarioResult } | null>(null)
   const [read, setRead] = useState<string[]>([])
   const [decision, setDecision] = useState('')
-  const unread = updates.length - read.length
+  const unread = Math.max(0, updates.length - read.length)
   const remaining = findings.filter(f => f.status !== 'pass' && !fixed.includes(f.id))
   const baseline = costs.reduce((sum, c) => sum + c.baseline, 0)
   const reduced = costs.reduce((sum, c) => sum + c.optimized, 0)
   const cost = optimized ? reduced : baseline
   const selected = tiers[tier]
-  const evaluate = useMemo(() => simulation(count, shift, project.budget, market), [count, shift, project.budget, market])
-  const results = tiers.map(t => ({ ...t, ...evaluate(t.price, cost + t.extra) }))
+
+  const tierCostVnd = (t: typeof tiers[number]) => {
+    if (source === 'sample') {
+      if (optimized && t.cost_optimized_vnd) return t.cost_optimized_vnd
+      if (!optimized && t.cost_baseline_vnd) return t.cost_baseline_vnd
+    }
+    return Math.round((cost + t.extra) * 1_000_000)
+  }
+  const activeCostVnd = tierCostVnd(selected)
+  const mcReqKey = `${source}|${count}|${shift}|${activeCostVnd}|${mcMode}`
+
+  const localMcScenario = useMemo(() => {
+    if (source !== 'sample') return null
+    return runTech2Scenario({
+      nTrials: count,
+      shift,
+      costVnd: activeCostVnd,
+      mode: mcMode,
+      pareto: tech2.pareto,
+      benchmarkData: benchmark,
+      mcFixture: tech2.montecarlo,
+    })
+  }, [source, count, shift, activeCostVnd, mcMode, tech2.pareto, tech2.montecarlo])
+
+  useEffect(() => {
+    if (source !== 'sample' || tech2.apiStatus !== 'live-api') return
+    const controller = new AbortController()
+    let active = true
+    void (async () => {
+      try {
+        const scenario = await fetchLiveMonteCarlo({
+          nTrials: count,
+          shift,
+          costVnd: activeCostVnd,
+          mode: mcMode,
+        }, controller.signal)
+        if (active) setLiveMc({ reqKey: mcReqKey, scenario })
+      } catch {
+        // Fallback silently to local exact Tech #2 calculation when request is aborted or fails.
+      }
+    })()
+    return () => {
+      active = false
+      controller.abort()
+    }
+  }, [source, tech2.apiStatus, count, shift, activeCostVnd, mcMode, mcReqKey])
+
+  const mcScenario = source === 'sample'
+    ? (liveMc?.reqKey === mcReqKey ? liveMc.scenario : localMcScenario)
+    : null
+
+  const fileEvaluate = useMemo(
+    () => (source === 'file' ? simulation(count, shift, project.budget, market) : null),
+    [source, count, shift, project.budget, market],
+  )
+
+  const results: StrategyTierResult[] = useMemo(() => {
+    if (source === 'sample' && mcScenario) {
+      return tiers.map((t, idx) => {
+        const mcTier = mcScenario.tiers.find(item => item.tier_id === t.id) ?? mcScenario.tiers[idx]
+        const tierCost = vndToMillion(optimized
+          ? (mcTier?.cost_optimized_vnd ?? t.cost_optimized_vnd ?? Math.round((cost + t.extra) * 1_000_000))
+          : (mcTier?.cost_baseline_vnd ?? t.cost_baseline_vnd ?? Math.round((cost + t.extra) * 1_000_000)))
+        const win = mcTier ? mcTier.win_prob_pct : 0
+        const profit = mcTier
+          ? vndToMillion(optimized ? mcTier.expected_profit_optimized_vnd : mcTier.expected_profit_baseline_vnd)
+          : 0
+        return { ...t, tierCost, win, profit }
+      })
+    }
+    const evaluate = fileEvaluate!
+    return tiers.map(t => {
+      const tierCost = cost + t.extra
+      const res = evaluate(t.price, tierCost)
+      return { ...t, tierCost, win: res.win, profit: res.profit }
+    })
+  }, [source, mcScenario, tiers, optimized, cost, fileEvaluate])
+
+  const curvePoints = useMemo(() => {
+    if (source === 'sample' && mcScenario) {
+      return mcScenario.price_curve.map(p => ({
+        price: vndToMillion(p.bid_price_vnd),
+        win: p.win_prob_pct,
+        profit: vndToMillion(p.expected_profit_vnd),
+      }))
+    }
+    return priceCurve(fileEvaluate!, cost + selected.extra, tiers.map(t => t.price))
+  }, [source, mcScenario, fileEvaluate, cost, selected.extra, tiers])
 
   useEffect(() => {
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
@@ -114,9 +208,15 @@ function Workspace() {
     },
   }
 
+  const sourceBadge = source !== 'sample'
+    ? 'JSON đã nhập'
+    : tech2.apiStatus === 'live-api'
+      ? `API v1.1 · ${tech2.apiDataMode}`
+      : 'Mẫu T1+T2 v1.1'
+
   function exportReport() {
     const rows = [
-      ['Gói thầu', project.id, project.title, source === 'sample' ? 'Hồ sơ mẫu · benchmark e-GP' : 'JSON đã nhập'],
+      ['Gói thầu', project.id, project.title, sourceBadge],
       ['Mã', 'Tiêu chí', 'Trang mời thầu', 'Yêu cầu', 'Tài liệu', 'Trang', 'Dữ liệu ban đầu', 'Kết quả', 'Sau xác nhận'],
       ...findings.map(f => [
         f.id, f.title, f.page_number, f.requirement, f.source, f.draftPage, f.value,
@@ -125,7 +225,8 @@ function Workspace() {
       ]),
       [],
       ['Phương án', 'Giá chào (triệu)', 'Giá vốn (triệu)', 'Thắng mô phỏng (%)', 'Lãi kỳ vọng (triệu)'],
-      ...results.map(t => [t.name, t.price, cost + t.extra, money(t.win), money(t.profit)]),
+      ...results.map(t => [t.name, t.price, t.tierCost, money2(t.win), money2(t.profit)]),
+      ['Chế độ mô phỏng', source === 'sample' ? (mcMode === 'egp' ? 'e-GP (8 gói đa nhà thầu)' : 'Mẫu demo (6%, 1 đối thủ)') : 'JSON nhập tay', 'Seed', source === 'sample' ? mcScenario?.seed ?? 174 : 174],
       ['Số kịch bản', count, 'Điều chỉnh mức giảm (điểm %)', shift],
       ['Đang chọn', selected.name, 'Quyết định', decision || 'Chờ duyệt'],
     ]
@@ -135,7 +236,7 @@ function Workspace() {
   }
 
   const agentFinding = (page === 'audit' && findings.find(f => f.id === inspected)) || remaining.find(f => f.status === 'fail') || remaining[0]
-  return <MotionConfig reducedMotion={paused ? 'always' : 'user'} transition={{type:'spring',stiffness:380,damping:30}}><LayoutGroup><div className={collapsed ? 'shell compact' : 'shell'} data-paused={paused}>
+  return <MotionConfig reducedMotion={paused ? 'always' : 'user'} transition={{ type: 'spring', stiffness: 380, damping: 30 }}><LayoutGroup><div className={collapsed ? 'shell compact' : 'shell'} data-paused={paused}>
     {menu && <button className="scrim" onClick={() => setMenu(false)} aria-label="Đóng điều hướng" />}
     <aside className={'sidebar' + (menu ? ' open' : '')}>
       <a className="brand" href="#overview" onClick={() => setMenu(false)}>
@@ -174,8 +275,8 @@ function Workspace() {
         <div className="crumbs"><span>Gói thầu</span><span>/</span> <b>{project.id}</b></div>
         <div className="tools">
           <span className="deadline"><CalendarClock />Đóng thầu {formatDeadline(project.deadline)}</span>
-          <button className="importTrigger" title="Nhập gói thầu JSON" aria-label="Nhập gói thầu JSON" onClick={() => setImporting(true)}><FileInput/><span>Nhập JSON</span></button>
-          <span className="sample">{source === 'sample' ? 'Hồ sơ mẫu' : 'JSON đã nhập'}</span>
+          <button className="importTrigger" title="Nhập gói thầu JSON" aria-label="Nhập gói thầu JSON" onClick={() => setImporting(true)}><FileInput /><span>Nhập JSON</span></button>
+          <span className="sample">{sourceBadge}</span>
           <button className="motion icon" onClick={() => setPaused(!paused)}
             title={paused ? 'Bật chuyển động' : 'Tạm dừng chuyển động'} aria-label={paused ? 'Bật chuyển động' : 'Tạm dừng chuyển động'}>
             {paused ? <Play /> : <Pause />}
@@ -193,19 +294,19 @@ function Workspace() {
           </div>
         </div>
         {page === 'overview' && <Suspense fallback={<p>Đang tải tổng quan…</p>}>
-          <Overview {...strategy} remaining={remaining} count={count} evaluate={evaluate} />
+          <Overview {...strategy} remaining={remaining} count={count} curvePoints={curvePoints} mcMode={mcMode} />
         </Suspense>}
         {page === 'audit' && <Audit key={route} target={target} onInspect={setInspected} fixed={fixed} onChange={items => { setFixed(items); invalidate() }} />}
         {page === 'cost' && <Pricing {...strategy} baseline={baseline} reduced={reduced} optimized={optimized}
           onOptimize={() => { setOptimized(!optimized); invalidate() }} />}
-        {page === 'simulation' && <Simulation {...strategy} evaluate={evaluate} count={count} shift={shift}
-          onCount={n => { setCount(n); invalidate() }} onShift={s => { setShift(s); invalidate() }} />}
-        {page === 'digest' && <Digest remaining={remaining} result={results[tier]} cost={cost + selected.extra}
+        {page === 'simulation' && <Simulation {...strategy} curvePoints={curvePoints} count={count} shift={shift} mcMode={mcMode} mcScenario={mcScenario}
+          onCount={n => { setCount(n); invalidate() }} onShift={s => { setShift(s); invalidate() }} onMcMode={m => { setMcMode(m); invalidate() }} />}
+        {page === 'digest' && <Digest remaining={remaining} result={results[tier]} cost={results[tier].tierCost}
           preview={emailOpen} onPreview={setEmailOpen} decision={decision} onDecision={setDecision} read={read} onRead={setRead} />}
       </main>
     </div>
     <Copilot screen={pages[page].label} finding={agentFinding || undefined} fixed={!!agentFinding && fixed.includes(agentFinding.id)} reduced={paused}
-      results={results} choose={strategy.choose} openEmail={() => { location.hash = 'digest'; setEmailOpen(true) }}/>
+      results={results} choose={strategy.choose} openEmail={() => { location.hash = 'digest'; setEmailOpen(true) }} />
     {importing && <Suspense fallback={<Dialog title="Nhập gói thầu" close={() => setImporting(false)}>Đang tải…</Dialog>}><ImportTender close={() => setImporting(false)} /></Suspense>}
     {panel && <Dialog title={panelNames[panel]} close={() => setPanel(null)}>
       {panel === 'reset' && <>
@@ -213,15 +314,15 @@ function Workspace() {
         <button className="primary" onClick={() => location.reload()}>Đặt lại</button>
       </>}
       {panel === 'help' && <>
-        <p>Bản mẫu minh họa quy trình của nhà thầu thiết bị mạng. Các thay đổi chỉ tồn tại trong phiên và được đặt lại khi tải lại trang.</p>
-        <ol><li>Chọn từng tiêu chí để xem nguồn, rà lại và xác nhận cách xử lý.</li>
-          <li>So chi phí, chọn phương án và xem tỷ lệ thắng mô phỏng.</li>
-          <li>Mở bản tin để ghi nhận quyết định và xuất báo cáo CSV.</li></ol>
-        <p>Dữ liệu giả lập cho T3-01. Thông số switch có liên kết tới tài liệu Cisco. Xác nhận ở đây chỉ cập nhật bản nháp mẫu.</p>
+        <p>Bản prototype đã tích hợp đầu ra Tech #1 (`T1-03`) và Tech #2 (`T2-02` schema 1.1). Khi FastAPI cục bộ chạy tại <code>127.0.0.1:8000</code>, giao diện tự động nạp từ <code>/api/v1/*</code>; nếu không, dùng trực tiếp bộ fixtures 1.1 đã kiểm chứng.</p>
+        <ol><li>Kiểm tra 12 tiêu chí minh họa, nguồn PDF, đối chiếu 279 dòng E-HSMT thật và Spec X-Ray 45 tiêu chí.</li>
+          <li>So chi phí từng dòng BoQ (925 → 880 triệu), cấu hình biên Pareto và benchmark 16/8 gói e-GP.</li>
+          <li>Chọn chế độ mô phỏng (`e-GP` hoặc `Mẫu`), số lượt (1.000–10.000), dịch chuyển giảm giá và duyệt Go/No-Go.</li></ol>
+        <p>Đổi hồ sơ, báo giá, phương án hoặc tham số mô phỏng sẽ hủy quyết định Go/No-Go trước đó (Human-in-the-loop, Điều 16).</p>
       </>}
       {panel === 'catalog' && <>
-        <p>Cisco Catalyst 1300 · Công suất dành cho PoE, trang 9</p>
-        <p>C1300-24P-4G · 195 W · 24 cổng<br/>C1300-24FP-4G · 375 W · 24 cổng</p>
+        <p>Cisco Catalyst 1300 · Bản cục bộ trang 9/15 (bản web Cisco trang 20/36)</p>
+        <p>C1300-24P-4G · 195 W · 24 cổng<br />C1300-24FP-4G · 375 W (bảng công suất PoE, tr.9/tr.20) · 370 W (bảng đặt hàng, tr.15/tr.36) · cần xác nhận chênh lệch 5 W với hãng.</p>
         <a className="textLink" target="_blank" rel="noreferrer" href={ciscoEvidence}>Mở PDF gốc của Cisco ↗</a>
       </>}
       {(panel === 'requirements' || panel === 'proposal') && findings.map(item =>
@@ -234,8 +335,8 @@ function Workspace() {
 }
 
 function App() {
-  const {version} = useTender()
-  return <Workspace key={version}/>
+  const { version } = useTender()
+  return <Workspace key={version} />
 }
 
 createRoot(document.getElementById('root')!).render(<TenderProvider><App /></TenderProvider>)

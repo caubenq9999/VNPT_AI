@@ -2,11 +2,13 @@ import {
   Area, Bar, CartesianGrid, Cell, ComposedChart, ReferenceDot, ReferenceLine, ResponsiveContainer,
   Tooltip, XAxis, YAxis,
 } from 'recharts'
-import { money } from './data'
+import { useReducedMotion } from 'framer-motion'
+import { money, money2 } from './data'
 
 type Point = { price: number, win: number, profit: number }
 
 export default function PriceChart({ points, price }: { points: Point[], price: number }) {
+  const reduced = useReducedMotion()
   const selection = points.find(p => p.price === price)
   return (
     <ResponsiveContainer width="100%" height="100%">
@@ -22,9 +24,9 @@ export default function PriceChart({ points, price }: { points: Point[], price: 
         <YAxis yAxisId="rate" domain={[0, 100]} width={40} axisLine={false} tickLine={false} tickFormatter={v => v + '%'} />
         <YAxis yAxisId="gain" orientation="right" width={35} axisLine={false} tickLine={false} />
         <Tooltip contentStyle={{ borderRadius: 10, borderColor: '#dce3ee' }} labelFormatter={value => 'Chào ' + value + ' triệu ₫'}
-          formatter={(value, name) => [money(Number(value)) + (name === 'Tỷ lệ thắng' ? '%' : ' triệu ₫'), name]} />
-        <Area dataKey="win" yAxisId="rate" name="Tỷ lệ thắng" type="monotone" stroke="#603bea" strokeWidth={3} fill="url(#winFill)" zIndex={400} animationDuration={420} />
-        <Bar dataKey="profit" yAxisId="gain" name="Lãi kỳ vọng" fill="#10a889" radius={[4, 4, 0, 0]} maxBarSize={24} animationDuration={420}>
+          formatter={(value, name) => [money2(Number(value)) + (name === 'Tỷ lệ thắng' ? '%' : ' triệu ₫'), name]} />
+        <Area dataKey="win" yAxisId="rate" name="Tỷ lệ thắng" type="monotone" stroke="#603bea" strokeWidth={3} fill="url(#winFill)" zIndex={400} isAnimationActive={!reduced} animationDuration={420} />
+        <Bar dataKey="profit" yAxisId="gain" name="Lãi kỳ vọng" fill="#10a889" radius={[4, 4, 0, 0]} maxBarSize={24} isAnimationActive={!reduced} animationDuration={420}>
           {points.map(point => <Cell key={point.price} fill={point.profit < 0 ? '#fa5377' : '#0abfa1'}
             fillOpacity={point.price === price ? 1 : .72} />)}
         </Bar>

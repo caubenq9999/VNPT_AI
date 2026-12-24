@@ -50,9 +50,9 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 - [x] **Khung Web Prototype 4 màn hình** (`T3-01`)
   - Bàn giao lúc 21:11 ngày 21/12/2026 (GMT+7) trong [frontend/](frontend/). Xem [hướng dẫn chạy và kịch bản thử](frontend/README.md).
   - Bốn màn hình dùng dữ liệu mẫu cục bộ trong `frontend/src/data.ts`. Đã build và thử luồng duyệt, đổi báo giá, mô phỏng và xuất CSV trên Chrome. T3-02 sẽ nối dữ liệu từ T1-03 và T2-02.
-- [ ] **Bộ 4–6 ảnh screenshot UI sắc nét chèn Proposal** (`T3-02`)
-  - *Đường dẫn dự kiến:* `docs/proposal/assets/`
-  - *Ghi chú:* Chưa bàn giao.
+- [x] **Bộ 4–6 ảnh screenshot UI sắc nét chèn Proposal** (`T3-02`)
+  - *Đường dẫn:* `slides/screenshots/demo/` (6 ảnh 2880×1920 chụp từ bản build đã nối T1-03 & T2-02 schema `1.1`: `01-tong-quan.png`, `02-doi-chieu.png`, `03-gia-von.png`, `04-copilot-mo-phong.png`, `05-email.png`, `06-spec-xray.png`).
+  - *Ghi chú:* Đã xác minh parity Monte Carlo 100% (`910tr: 96,07% / 28,821tr`, `930tr: 77,85% / 38,925tr`, `965tr: 15,21% / 11,1033tr`, `demo 930tr: 63,09% / 31,545tr`), tự động phát hiện FastAPI `/api/v1/*` và fallback fixtures `1.1` khi backend tắt. Sẵn sàng để Tech #2 quay video `T2-04`.
 - [ ] **Bộ Slide tóm tắt (12–15 slide) & Video demo 2–3 phút** (`T3-03`, `T2-04`)
   - *Đường dẫn dự kiến:* `slides/`
   - *Ghi chú:* Chưa bàn giao.
@@ -89,3 +89,4 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 - Tech #3 · T3-02 đã nối 3 JSON T1-03 vào prototype: Spec X-Ray (45 tiêu chí, 3 mục rà lại, mở đúng trang PDF), benchmark e-GP (16 gói, giá tham chiếu 969,6 triệu trên gói 1 tỷ), và 4 tin thị trường. Bộ 6 ảnh để ráp proposal ở slides/screenshots/demo/. Các hình Audit/Fix, TCO/Pareto, Monte Carlo và email vẫn minh họa phần đang chờ T2-02. Mốc 940 triệu trong ví dụ TCO của proposal là giả định minh họa.
 - `2026-12-24 21:05 GMT+7` · Tech #2 (Khúc Thế Hồng Phong): Hoàn tất bàn giao `T2-01` (3 sơ đồ 2880×1640), `T2-02` (schema 1.1: 5 mô-đun Python, FastAPI, 6 tệp trong `backend/samples/`, tái lập từng byte 2 lượt, 17/17 test PASS) và `T2-03` (`docs/proposal/sec5_arch.md`, 85/100 điểm thẩm định độc lập). Sẵn sàng để Tech #3 nối nốt phần backend cho `T3-02` và Tech #4 ghép `FINAL_VI.md` (`GATE-2`).
 - `2026-12-24` · Tech #4 (Nguyễn Xuân Huy): Đã rà khớp số liệu (`sec2_value.md`, `sec3_innovation.md`, `OUTLINE.md`), ghép & freeze **`docs/proposal/FINAL_VI.md`** (đủ 6/6 mục 100đ + 10 hình minh họa thật, kiểm chứng 100% link ảnh), đóng `T4-02`, chốt `GATE-1` & `GATE-2` = `passed`. Sẵn sàng sang `T4-03` (dịch `FINAL_EN.md`) ngày 25/12.
+- `2026-12-24 21:55 GMT+7` · Tech #3 (Nguyễn Xuân Hoàng): Hoàn thành `T3-02` — nối đầy đủ backend Tech #2 schema `1.1` (`audit_result`, `tco_optimization`, `pareto_tiers`, `montecarlo_result`, `daily_email_preview.html`) + tự động kết nối live FastAPI `/api/v1/*` khi chạy cục bộ (`src/tech2Data.ts`). Tách rõ 12 tiêu chí mẫu vs 279 dòng E-HSMT, 8 gói đa nhà thầu e-GP (`944,9tr`) vs 16 gói (`969,6tr`) vs demo (`940tr`), `BT-2026-018-01` vs `IB2600615415-01`, Human-in-the-loop hủy duyệt khi đổi tham số. Đã build PASS, kiểm chứng parity Monte Carlo 4/4 PASS, cập nhật 6 ảnh sắc nét `slides/screenshots/demo/`. Sẵn sàng sang `T3-03` (Slide) và `T2-04` (Video).

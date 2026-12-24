@@ -3,14 +3,14 @@ import { motion } from 'framer-motion'
 import { spring } from './Motion'
 import { X } from 'lucide-react'
 
-export function Dialog({ title, children, close }: { title: string, children: ReactNode, close: () => void }) {
+export function Dialog({ title, children, close, wide = false }: { title: string, children: ReactNode, close: () => void, wide?: boolean }) {
   const dialog = useRef<HTMLDialogElement>(null)
   useEffect(() => {
     const element = dialog.current!
     element.showModal()
     return () => element.close()
   }, [])
-  return <dialog ref={dialog} aria-label={title} onCancel={close}
+  return <dialog ref={dialog} aria-label={title} className={wide ? 'wideDialog' : undefined} onCancel={close}
     onClick={e => { if (e.target === dialog.current) close() }}>
     <motion.div initial={{ y: 10, scale: .985 }} animate={{ y: 0, scale: 1 }} transition={spring} className="dialogBody">
       <div className="between"><h2>{title}</h2><button className="icon" aria-label="Đóng" onClick={close}><X /></button></div>
