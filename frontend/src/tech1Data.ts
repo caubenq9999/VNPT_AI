@@ -4,6 +4,7 @@ import { bt_2026_018_demo_evidence, index_stats, summary } from '../../data/samp
 import cisco from '../../data/datasheets/cisco_cat1300_hi.pdf?url'
 
 export { benchmark, digest, bt_2026_018_demo_evidence as demoEvidence }
+export const ciscoPdfBase = cisco
 export const xraySummary = { ...summary, ...index_stats }
 
 function getCiscoSpec() {

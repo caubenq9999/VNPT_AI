@@ -12,7 +12,13 @@ import { useTender } from './TenderData'
 
 const Tech1Xray = lazy(() => import('./Tech1Xray'))
 
-type AuditProps = { target?: string, onInspect: (id: string) => void, fixed: string[], onChange: (ids: string[]) => void }
+type AuditProps = {
+  target?: string
+  onInspect: (id: string) => void
+  fixed: string[]
+  onChange: (ids: string[]) => void
+  onOpenCite?: (mode: 'requirements' | 'proposal', findingId: string) => void
+}
 type Filter = 'all' | Status
 
 const metrics = [
@@ -31,7 +37,12 @@ function formatIsoDateVn(value: unknown) {
   return parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : value
 }
 
-function Evidence({ item, done, toggle }: { item: Finding, done: boolean, toggle: () => void }) {
+function Evidence({ item, done, toggle, onOpenCite }: {
+  item: Finding
+  done: boolean
+  toggle: () => void
+  onOpenCite?: (mode: 'requirements' | 'proposal', findingId: string) => void
+}) {
   const [confirm, setConfirm] = useState(false)
   const [source, setSource] = useState<'requirement' | 'draft' | null>(null)
   const check = item.minimumCheck
@@ -52,11 +63,11 @@ function Evidence({ item, done, toggle }: { item: Finding, done: boolean, toggle
     <h3 className="criterion">{item.title}</h3>
     <div className="documentStrip"><FileText /> Trích đoạn đối chiếu</div>
     <div className="evidence documentPages">
-      <button onClick={() => setSource('requirement')}>
+      <button onClick={() => onOpenCite ? onOpenCite('requirements', item.id) : setSource('requirement')}>
         <small><FileText />E-HSMT · Trang {item.page_number}<ArrowUpRight /></small>
         <strong className="clauseBox">{item.requirement}</strong>
       </button>
-      <button onClick={() => setSource('draft')}>
+      <button onClick={() => onOpenCite ? onOpenCite('proposal', item.id) : setSource('draft')}>
         <small><FileText />{item.source} · Trang {item.draftPage}<ArrowUpRight /></small>
         <strong className={'clauseBox ' + (!done && item.status === 'fail' ? 'mismatch' : '')}>{done ? item.correction : item.value}</strong>
       </button>
@@ -161,7 +172,7 @@ function Xray() {
   </div>
 }
 
-export function Audit({ target, fixed, onChange, onInspect }: AuditProps) {
+export function Audit({ target, fixed, onChange, onInspect, onOpenCite }: AuditProps) {
   const { data: { findings }, source, tech2 } = useTender()
   const [filter, setFilter] = useState<Filter>(target === 'passed' ? 'pass' : 'all')
   const linked = findings.find(f => f.id === target)
@@ -236,10 +247,10 @@ export function Audit({ target, fixed, onChange, onInspect }: AuditProps) {
             <button className="textLink" onClick={() => selectFilter('all')}>Xóa bộ lọc</button></div>}
         </section>
         {active && <section className="card detail" aria-label="Chi tiết đối chiếu">
-          {!mobileDetail && <Evidence key={active.id} item={active} done={fixed.includes(active.id)} toggle={updateFinding} />}
+          {!mobileDetail && <Evidence key={active.id} item={active} done={fixed.includes(active.id)} toggle={updateFinding} onOpenCite={onOpenCite} />}
         </section>}
         {active && mobileDetail && <Dialog title="Chi tiết đối chiếu" close={() => setMobileDetail(false)}>
-          <Evidence key={active.id} item={active} done={fixed.includes(active.id)} toggle={updateFinding} />
+          <Evidence key={active.id} item={active} done={fixed.includes(active.id)} toggle={updateFinding} onOpenCite={onOpenCite} />
         </Dialog>}
       </div>
       {source === 'sample' && <details className="card pad auditCorpus">

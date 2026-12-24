@@ -5,7 +5,8 @@ import {
   FileSpreadsheet, Files, FileText, LayoutGrid, Search, Menu, Pause, Play, Newspaper, RotateCcw,
   ShieldCheck, SlidersHorizontal, X, FileInput,
 } from 'lucide-react'
-import { benchmark, ciscoEvidence } from './tech1Data'
+import { benchmark } from './tech1Data'
+import { CiteViewer } from './CiteViewer'
 import {
   fetchLiveMonteCarlo,
   runTech2Scenario,
@@ -68,6 +69,7 @@ function Workspace() {
   const docs = documents.filter(doc => matches(doc.title) && (source === 'sample' || doc.key !== 'catalog'))
   const [menu, setMenu] = useState(false)
   const [panel, setPanel] = useState<Panel | null>(null)
+  const [citeTarget, setCiteTarget] = useState<string | undefined>(undefined)
   const [fixed, setFixed] = useState<string[]>([])
   const [tier, setTier] = useState(1)
   const [optimized, setOptimized] = useState(true)
@@ -257,7 +259,7 @@ function Workspace() {
         )}
         {docs.length > 0 && <h2>Tài liệu gói thầu</h2>}
         {docs.map(doc =>
-          <button key={doc.key} onClick={() => { setMenu(false); setPanel(doc.key); setQuery('') }}>
+          <button key={doc.key} onClick={() => { setMenu(false); setCiteTarget(undefined); setPanel(doc.key); setQuery('') }}>
             <doc.icon className={doc.key} />{doc.title}<ChevronRight className="trailing" />
           </button>
         )}
@@ -296,7 +298,9 @@ function Workspace() {
         {page === 'overview' && <Suspense fallback={<p>Đang tải tổng quan…</p>}>
           <Overview {...strategy} remaining={remaining} count={count} curvePoints={curvePoints} mcMode={mcMode} />
         </Suspense>}
-        {page === 'audit' && <Audit key={route} target={target} onInspect={setInspected} fixed={fixed} onChange={items => { setFixed(items); invalidate() }} />}
+        {page === 'audit' && <Audit key={route} target={target} onInspect={setInspected} fixed={fixed}
+          onChange={items => { setFixed(items); invalidate() }}
+          onOpenCite={(mode, id) => { setCiteTarget(id); setPanel(mode) }} />}
         {page === 'cost' && <Pricing {...strategy} baseline={baseline} reduced={reduced} optimized={optimized}
           onOptimize={() => { setOptimized(!optimized); invalidate() }} />}
         {page === 'simulation' && <Simulation {...strategy} curvePoints={curvePoints} count={count} shift={shift} mcMode={mcMode} mcScenario={mcScenario}
@@ -308,29 +312,29 @@ function Workspace() {
     <Copilot screen={pages[page].label} finding={agentFinding || undefined} fixed={!!agentFinding && fixed.includes(agentFinding.id)} reduced={paused}
       results={results} choose={strategy.choose} openEmail={() => { location.hash = 'digest'; setEmailOpen(true) }} />
     {importing && <Suspense fallback={<Dialog title="Nhập gói thầu" close={() => setImporting(false)}>Đang tải…</Dialog>}><ImportTender close={() => setImporting(false)} /></Suspense>}
-    {panel && <Dialog title={panelNames[panel]} close={() => setPanel(null)}>
-      {panel === 'reset' && <>
-        <p>Xóa các xác nhận, lựa chọn giá và quyết định trong phiên thử này?</p>
-        <button className="primary" onClick={() => location.reload()}>Đặt lại</button>
-      </>}
-      {panel === 'help' && <>
-        <p>Bản prototype đã tích hợp đầu ra Tech #1 (`T1-03`) và Tech #2 (`T2-02` schema 1.1). Khi FastAPI cục bộ chạy tại <code>127.0.0.1:8000</code>, giao diện tự động nạp từ <code>/api/v1/*</code>; nếu không, dùng trực tiếp bộ fixtures 1.1 đã kiểm chứng.</p>
-        <ol><li>Kiểm tra 12 tiêu chí minh họa, nguồn PDF, đối chiếu 279 dòng E-HSMT thật và Spec X-Ray 45 tiêu chí.</li>
-          <li>So chi phí từng dòng BoQ (925 → 880 triệu), cấu hình biên Pareto và benchmark 16/8 gói e-GP.</li>
-          <li>Chọn chế độ mô phỏng (`e-GP` hoặc `Mẫu`), số lượt (1.000–10.000), dịch chuyển giảm giá và duyệt Go/No-Go.</li></ol>
-        <p>Đổi hồ sơ, báo giá, phương án hoặc tham số mô phỏng sẽ hủy quyết định Go/No-Go trước đó (Human-in-the-loop, Điều 16).</p>
-      </>}
-      {panel === 'catalog' && <>
-        <p>Cisco Catalyst 1300 · Bản cục bộ trang 9/15 (bản web Cisco trang 20/36)</p>
-        <p>C1300-24P-4G · 195 W · 24 cổng<br />C1300-24FP-4G · 375 W (bảng công suất PoE, tr.9/tr.20) · 370 W (bảng đặt hàng, tr.15/tr.36) · cần xác nhận chênh lệch 5 W với hãng.</p>
-        <a className="textLink" target="_blank" rel="noreferrer" href={ciscoEvidence}>Mở PDF gốc của Cisco ↗</a>
-      </>}
-      {(panel === 'requirements' || panel === 'proposal') && findings.map(item =>
-        <div key={item.id} className="docRow"><b>{item.title}</b>
-          <p>{panel === 'requirements' ? item.requirement : fixed.includes(item.id) ? item.correction : item.value}</p>
-          <small>{panel === 'requirements' ? 'E-HSMT · trang ' + item.page_number : item.source + ' · trang ' + item.draftPage}</small>
-        </div>)}
-    </Dialog>}
+    {panel && (panel === 'requirements' || panel === 'proposal' || panel === 'catalog'
+      ? <Dialog wide title="Trình xem trích dẫn & tài liệu" close={() => setPanel(null)}>
+        <CiteViewer
+          initialMode={panel}
+          initialFindingId={citeTarget}
+          fixed={fixed}
+          onJumpAudit={id => { setPanel(null); location.hash = 'audit/' + id }}
+          onClose={() => setPanel(null)}
+        />
+      </Dialog>
+      : <Dialog title={panelNames[panel]} close={() => setPanel(null)}>
+        {panel === 'reset' && <>
+          <p>Xóa các xác nhận, lựa chọn giá và quyết định trong phiên thử này?</p>
+          <button className="primary" onClick={() => location.reload()}>Đặt lại</button>
+        </>}
+        {panel === 'help' && <>
+          <p>Bản prototype đã tích hợp đầu ra Tech #1 (`T1-03`) và Tech #2 (`T2-02` schema 1.1). Khi FastAPI cục bộ chạy tại <code>127.0.0.1:8000</code>, giao diện tự động nạp từ <code>/api/v1/*</code>; nếu không, dùng trực tiếp bộ fixtures 1.1 đã kiểm chứng.</p>
+          <ol><li>Kiểm tra 12 tiêu chí minh họa, nguồn PDF, đối chiếu 279 dòng E-HSMT thật và Spec X-Ray 45 tiêu chí.</li>
+            <li>So chi phí từng dòng BoQ (925 → 880 triệu), cấu hình biên Pareto và benchmark 16/8 gói e-GP.</li>
+            <li>Chọn chế độ mô phỏng (`e-GP` hoặc `Mẫu`), số lượt (1.000–10.000), dịch chuyển giảm giá và duyệt Go/No-Go.</li></ol>
+          <p>Đổi hồ sơ, báo giá, phương án hoặc tham số mô phỏng sẽ hủy quyết định Go/No-Go trước đó (Human-in-the-loop, Điều 16).</p>
+        </>}
+      </Dialog>)}
   </div></LayoutGroup></MotionConfig>
 }
 
