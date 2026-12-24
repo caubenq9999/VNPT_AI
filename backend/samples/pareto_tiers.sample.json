@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.1",
+  "generated_by": "backend/pareto_optimizer.py",
+  "generated_at": "2026-12-24T12:00:00+07:00",
+  "project_id": "BT-2026-018",
+  "scope_note": "2 cấu hình không bị trội ứng với 3 kịch bản giá chào mẫu. Giá chào do nhóm đặt, mục recommended chỉ là gợi ý chờ phê duyệt.",
+  "budget_vnd": 1000000000,
+  "market_reference_vnd": 940000000,
+  "market_reference_label": "mốc minh họa của giao diện mẫu, khác mốc e-GP 944,9 triệu",
+  "real_egp_multi_bidder_ref_vnd": 944900000,
+  "min_tech_threshold": 70,
+  "threshold_note": "Ngưỡng 70% chỉ dùng cho kịch bản chấm điểm (Điều 26 NĐ 214/2025). Phương pháp đánh giá và điểm tối thiểu thật đọc từ E-HSMT.",
+  "rejected_below_tech_threshold": [
+    {
+      "id": "low_spec_rejected",
+      "label": "Cấu hình giá rẻ thiếu công suất PoE",
+      "cost_vnd": 840000000,
+      "extra_cost_vnd": -40000000,
+      "tech_score": 62,
+      "delivery_days": 42,
+      "warranty_risk_score": 45,
+      "meets_100pct_mandatory_specs": false
+    }
+  ],
+  "pareto_frontier": [
+    {
+      "id": "opt_core",
+      "label": "Cấu hình chuẩn theo báo giá B đã tối ưu",
+      "cost_vnd": 880000000,
+      "extra_cost_vnd": 0,
+      "tech_score": 88.5,
+      "delivery_days": 40,
+      "warranty_risk_score": 18,
+      "meets_100pct_mandatory_specs": true,
+      "pareto_optimal": true
+    },
+    {
+      "id": "plus_redundancy",
+      "label": "Cấu hình thêm nguồn dự phòng và hỗ trợ mở rộng",
+      "cost_vnd": 892000000,
+      "extra_cost_vnd": 12000000,
+      "tech_score": 96,
+      "delivery_days": 35,
+      "warranty_risk_score": 8,
+      "meets_100pct_mandatory_specs": true,
+      "pareto_optimal": true
+    }
+  ],
+  "dominated_configs_pruned": [
+    {
+      "id": "orig_suboptimal",
+      "label": "Cấu hình ban đầu theo báo giá A chưa tối ưu",
+      "cost_vnd": 925000000,
+      "extra_cost_vnd": 45000000,
+      "tech_score": 88.5,
+      "delivery_days": 40,
+      "warranty_risk_score": 18,
+      "meets_100pct_mandatory_specs": true,
+      "pareto_optimal": false
+    },
+    {
+      "id": "overbuilt",
+      "label": "Cấu hình dư cấu hình làm đội giá vốn",
+      "cost_vnd": 935000000,
+      "extra_cost_vnd": 55000000,
+      "tech_score": 95,
+      "delivery_days": 38,
+      "warranty_risk_score": 10,
+      "meets_100pct_mandatory_specs": true,
+      "pareto_optimal": false
+    }
+  ],
+  "tiers": [
+    {
+      "tier_id": "aggressive",
+      "name": "Tấn công",
+      "config_id": "opt_core",
+      "bid_price_vnd": 910000000,
+      "extra_cost_vnd": 0,
+      "cost_optimized_vnd": 880000000,
+      "cost_baseline_vnd": 925000000,
+      "margin_if_win_optimized_vnd": 30000000,
+      "margin_if_win_baseline_vnd": -15000000,
+      "margin_pct_optimized": 3.3,
+      "tech_score": 88.5,
+      "pareto_optimal": true,
+      "recommended": false,
+      "detail": "Cấu hình chuẩn, bàn giao trong 40 ngày, hợp gói xét giá thấp nhất"
+    },
+    {
+      "tier_id": "balanced",
+      "name": "Cân bằng",
+      "config_id": "opt_core",
+      "bid_price_vnd": 930000000,
+      "extra_cost_vnd": 0,
+      "cost_optimized_vnd": 880000000,
+      "cost_baseline_vnd": 925000000,
+      "margin_if_win_optimized_vnd": 50000000,
+      "margin_if_win_baseline_vnd": 5000000,
+      "margin_pct_optimized": 5.38,
+      "tech_score": 88.5,
+      "pareto_optimal": true,
+      "recommended": true,
+      "detail": "Cấu hình chuẩn, thấp hơn mốc minh họa 940 triệu và giữ biên lãi 50 triệu"
+    },
+    {
+      "tier_id": "safe",
+      "name": "Dự phòng",
+      "config_id": "plus_redundancy",
+      "bid_price_vnd": 965000000,
+      "extra_cost_vnd": 12000000,
+      "cost_optimized_vnd": 892000000,
+      "cost_baseline_vnd": 937000000,
+      "margin_if_win_optimized_vnd": 73000000,
+      "margin_if_win_baseline_vnd": 28000000,
+      "margin_pct_optimized": 7.56,
+      "tech_score": 96,
+      "pareto_optimal": true,
+      "recommended": false,
+      "detail": "Thêm nguồn dự phòng và hỗ trợ mở rộng để giảm rủi ro bảo hành"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Core pipeline (run_all.py) uses Python 3.10+ stdlib only (zero external dependency required).
+# Optional packages for Round 2 REST API server:
+fastapi>=0.115.0
+uvicorn>=0.32.0
+# TestClient for backend/test_backend.py
+httpx>=0.28

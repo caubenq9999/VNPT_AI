@@ -1,0 +1,19 @@
+{
+  "note": "Cấu hình giả định cho kịch bản đánh giá. Điểm kỹ thuật và mức chênh giá vốn do kỹ sư nhập, chưa suy ra từ E-HSMT thật.",
+  "min_tech_threshold": 70.0,
+  "market_reference_vnd": 940000000,
+  "market_reference_label": "mốc minh họa của giao diện mẫu, khác mốc e-GP 944,9 triệu",
+  "budget_vnd": 1000000000,
+  "candidates": [
+    {"id": "low_spec_rejected", "label": "Cấu hình giá rẻ thiếu công suất PoE", "delta_vs_optimized_vnd": -40000000, "tech_score": 62.0, "delivery_days": 42, "warranty_risk_score": 45, "meets_100pct_mandatory_specs": false},
+    {"id": "opt_core", "label": "Cấu hình chuẩn theo báo giá B đã tối ưu", "delta_vs_optimized_vnd": 0, "tech_score": 88.5, "delivery_days": 40, "warranty_risk_score": 18, "meets_100pct_mandatory_specs": true},
+    {"id": "orig_suboptimal", "label": "Cấu hình ban đầu theo báo giá A chưa tối ưu", "delta_vs_optimized_vnd": 45000000, "tech_score": 88.5, "delivery_days": 40, "warranty_risk_score": 18, "meets_100pct_mandatory_specs": true},
+    {"id": "plus_redundancy", "label": "Cấu hình thêm nguồn dự phòng và hỗ trợ mở rộng", "delta_vs_optimized_vnd": 12000000, "tech_score": 96.0, "delivery_days": 35, "warranty_risk_score": 8, "meets_100pct_mandatory_specs": true},
+    {"id": "overbuilt", "label": "Cấu hình dư cấu hình làm đội giá vốn", "delta_vs_optimized_vnd": 55000000, "tech_score": 95.0, "delivery_days": 38, "warranty_risk_score": 10, "meets_100pct_mandatory_specs": true}
+  ],
+  "price_scenarios": [
+    {"tier_id": "aggressive", "name": "Tấn công", "config_id": "opt_core", "bid_price_vnd": 910000000, "recommended": false, "detail": "Cấu hình chuẩn, bàn giao trong 40 ngày, hợp gói xét giá thấp nhất"},
+    {"tier_id": "balanced", "name": "Cân bằng", "config_id": "opt_core", "bid_price_vnd": 930000000, "recommended": true, "detail": "Cấu hình chuẩn, thấp hơn mốc minh họa 940 triệu và giữ biên lãi 50 triệu"},
+    {"tier_id": "safe", "name": "Dự phòng", "config_id": "plus_redundancy", "bid_price_vnd": 965000000, "recommended": false, "detail": "Thêm nguồn dự phòng và hỗ trợ mở rộng để giảm rủi ro bảo hành"}
+  ]
+}

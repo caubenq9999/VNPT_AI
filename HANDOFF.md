@@ -22,27 +22,26 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 
 ---
 
-## 2. Tech #2 (Khúc Thế Hồng Phong) → Tech #3
+## 2. Tech #2 (Khúc Thế Hồng Phong) → Tech #3 & Tech #4
 
-- [ ] **3 sơ đồ kiến trúc PNG** (`T2-01`)
-  - *Đường dẫn dự kiến:* `docs/architecture/sovereign_cloud.png`, `hybrid_montecarlo_flow.png`, `user_flow.png`
-  - *Ghi chú:* Chưa bàn giao.
-- [ ] **API Endpoint & JSON output: Rule Engine Audit/Fix** (`T2-02`)
-  - *Endpoint / file mẫu dự kiến:* `backend/samples/audit_result.sample.json`
-  - *Ghi chú:* Chưa bàn giao.
-- [ ] **API Endpoint & JSON output: TCO Cost Optimizer** (`T2-02`)
-  - *Endpoint / file mẫu dự kiến:* `backend/samples/tco_optimization.sample.json`
-  - *Trường đề xuất:* `baseline_cost_vnd`, `optimized_cost_vnd`, `savings_vnd`, `items[]` (`boq_line`, `original_sku`, `alt_sku`, `supplier`, `device_cost`, `license_cost`, `warranty_cost`, `accessory_cost`, `meets_spec`, `catalog_page`).
-  - *Ghi chú:* Chưa bàn giao.
-- [ ] **API Endpoint & JSON output: Pareto 3 gói (Giá rẻ – Giá vừa – Giá cao)** (`T2-02`)
-  - *Endpoint / file mẫu dự kiến:* `backend/samples/pareto_tiers.sample.json`
-  - *Ghi chú:* Chưa bàn giao.
-- [ ] **API Endpoint & JSON output: Calibrated Monte Carlo (`Win%` & `Expected Profit`, input từ `market_benchmark`)** (`T2-02`)
-  - *Endpoint / file mẫu dự kiến:* `backend/samples/montecarlo_result.sample.json`
-  - *Ghi chú:* Chưa bàn giao.
-- [ ] **Template & ảnh mẫu Daily Email Digest** (`T2-02`)
-  - *Đường dẫn dự kiến:* `backend/samples/daily_email_preview.html`
-  - *Ghi chú:* Chưa bàn giao.
+- [x] T2-01 gồm ba ảnh 2880×1640 trong `docs/architecture/`. Kiến trúc Cloud là mục tiêu.
+- [x] T2-02 gồm năm mô-đun và FastAPI cục bộ. `backend/samples/` có 6 tệp, gồm `audit_result.sample.json`, `tco_optimization.sample.json`, `pareto_tiers.sample.json`, `montecarlo_result.sample.json`, `daily_email_preview.html` và ảnh chụp `daily_email_preview.png`. Hai lượt Python tái lập 5 tệp, Chrome sinh PNG. 17/17 bài kiểm thử đạt.
+- [x] T2-03 đã cập nhật `docs/proposal/sec5_arch.md`. 12 tiêu chí minh họa có 8 đạt, 2 lỗi, 2 cần rà. Trong 279 dòng E-HSMT, 43 dòng có điều kiện số được hỗ trợ và thiếu bản nháp, 236 cần rà tay.
+- [ ] T2-04 chờ T3-02. Khung T3-01 dùng dữ liệu riêng. Chưa xác nhận kết nối React với API 1.1.
+
+| Đường dẫn GET dưới `/api/v1` | Ánh xạ tối thiểu cho Tech #3 |
+|---|---|
+| `/health` và `/audit` | `data_mode=local-fixtures`. `budget_vnd / 1e6 → budget`, `closing_date → deadline` GMT+7, `findings[].page_number` cho yêu cầu, `draftPage` cho bản chào. Giữ `go_blocked` và `blocking_ids`. |
+| `/tco` | `cost_breakdown[].baseline_vnd` và `optimized_vnd` chia 1e6 ra `baseline` và `optimized`. Không nhân số lượng lần hai. `alt_sku` tách `vendor` và `supplier`. |
+| `/pareto` | `tier_id → id`, `bid_price_vnd / 1e6 → price`, `extra_cost_vnd / 1e6 → extra`. Ghép `config_id` với 2 cấu hình biên. Ba giá 910/930/965 triệu là mẫu. |
+| `/montecarlo` | `n_trials=1000,5000,10000` (chọn một), `shift` từ -4 đến 4, `mode=egp` hoặc `demo`, `cost_vnd` tùy chọn. `price_curve[].win_prob_pct → win`, `expected_profit_vnd / 1e6 → profit`. Vốn 880 hoặc 892 triệu. |
+| `/digest/preview` | HTML ba thư. Lấy `updates[]` và X-Ray riêng từ Tech #1 theo [bảng ánh xạ](backend/README.md). Không ghép cảnh báo PoE giả định với mã IB thật. |
+
+**Các điểm cần đồng bộ trước khi ghép bài**
+
+- Tech #1 rà `market_digest.sample.json`, ngày bản tin, nhãn vnSocial, mốc trang Cisco 9/15 và 20/36, cùng hệ số chi phí trong `sec4_ai.md`. Phối hợp Tech #4 cập nhật `sec6_risk.md` và README gốc theo Luật 91/2025, NĐ 356/2025, Luật AI 134/2025, NĐ 142/2026 và các mẫu bảo lãnh áp dụng.
+- Tech #3 nối T3-02, giữ tách 42 gói minh họa và 16 gói thực có 8 gói đa nhà thầu. Thử hủy duyệt khi đổi giá hoặc bản hồ sơ. Cập nhật ảnh X-Ray, giá và biểu đồ.
+- Tech #4 rà `sec3_innovation.md` và `OUTLINE.md`. OCR riêng 3,33 lần, tổng 3 API 2,45 lần. 13 giây là POC CPU cục bộ. Giá tham chiếu 940 triệu thuộc demo, e-GP 944,9 triệu. Mức 930 triệu cho 77,85% và lãi kỳ vọng 38,925 triệu trong mô phỏng. Kiểm tra đủ sáu mục và ảnh trước khi chốt GATE-2.
 
 ---
 
@@ -87,3 +86,4 @@ File này dùng để các agent bàn giao **schema JSON, API endpoint, file d�
 - `2026-12-23` · Tech #4 (Nguyễn Xuân Huy): Hoàn thiện và push bản nộp Mục 1–3 (50/100đ): `docs/proposal/sec1_problem.md`, `sec2_value.md` (TAM/SAM/SOM bottom-up + ví dụ TCO minh họa), `sec3_innovation.md` (ma trận 10 năng lực chứng minh 60% khác biệt, Unit Economics từ COGS `sec4_ai.md`, GTM 4 giai đoạn). Chờ `sec5_arch.md` (Tech #2), ảnh UI (Tech #3) & kết quả khảo sát cuối để ghép `FINAL_VI.md`.
 
 - Tech #3 · T3-02 đã nối 3 JSON T1-03 vào prototype: Spec X-Ray (45 tiêu chí, 3 mục rà lại, mở đúng trang PDF), benchmark e-GP (16 gói, giá tham chiếu 969,6 triệu trên gói 1 tỷ), và 4 tin thị trường. Bộ 6 ảnh để ráp proposal ở slides/screenshots/demo/. Các hình Audit/Fix, TCO/Pareto, Monte Carlo và email vẫn minh họa phần đang chờ T2-02. Mốc 940 triệu trong ví dụ TCO của proposal là giả định minh họa.
+- `2026-12-24 21:05 GMT+7` · Tech #2 (Khúc Thế Hồng Phong): Hoàn tất bàn giao `T2-01` (3 sơ đồ 2880×1640), `T2-02` (schema 1.1: 5 mô-đun Python, FastAPI, 6 tệp trong `backend/samples/`, tái lập từng byte 2 lượt, 17/17 test PASS) và `T2-03` (`docs/proposal/sec5_arch.md`, 85/100 điểm thẩm định độc lập). Sẵn sàng để Tech #3 nối nốt phần backend cho `T3-02` và Tech #4 ghép `FINAL_VI.md` (`GATE-2`).

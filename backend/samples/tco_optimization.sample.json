@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.1",
+  "generated_by": "backend/tco_optimizer.py",
+  "generated_at": "2026-12-24T12:00:00+07:00",
+  "status": "ok",
+  "project_id": "BT-2026-018",
+  "currency": "VND",
+  "unit_basis": "line_total_vnd",
+  "baseline_cost_vnd": 925000000,
+  "optimized_cost_vnd": 880000000,
+  "savings_vnd": 45000000,
+  "savings_pct": 4.86,
+  "all_specs_compliant": true,
+  "optimization_scope": "Chọn giá thấp nhất độc lập trên từng dòng BoQ, trong các báo giá giả định đã gắn cờ đạt kỹ thuật. Chưa xét ràng buộc liên dòng như chiết khấu theo gói hay bản quyền phụ thuộc phần cứng.",
+  "cost_breakdown": [
+    {
+      "label": "Thiết bị sau chiết khấu",
+      "baseline_vnd": 780000000,
+      "optimized_vnd": 752000000
+    },
+    {
+      "label": "Bản quyền 24 kênh",
+      "baseline_vnd": 55000000,
+      "optimized_vnd": 45000000
+    },
+    {
+      "label": "Bảo hành 36 tháng",
+      "baseline_vnd": 45000000,
+      "optimized_vnd": 43000000
+    },
+    {
+      "label": "Phụ kiện và triển khai",
+      "baseline_vnd": 45000000,
+      "optimized_vnd": 40000000
+    }
+  ],
+  "items": [
+    {
+      "boq_line": "BOQ-01",
+      "item_name": "Switch PoE+ 24 cổng, tổng công suất PoE từ 250 W",
+      "quantity": 6,
+      "original_sku": "C1300-24FP-4G",
+      "alt_sku": "C1300-24FP-4G",
+      "supplier": "Nhà cung cấp B",
+      "vendor": "Cisco",
+      "original_vendor": "Cisco",
+      "evidence_scope": "Đối chiếu PoE trên hai bảng Cisco, cần xác nhận với hãng.",
+      "device_cost": 248000000,
+      "license_cost": 0,
+      "warranty_cost": 17000000,
+      "accessory_cost": 16000000,
+      "baseline_line_tco_vnd": 300000000,
+      "optimized_line_tco_vnd": 281000000,
+      "line_savings_vnd": 19000000,
+      "meets_spec": true,
+      "catalog_file": "cisco_cat1300_hi.pdf",
+      "catalog_page": 9,
+      "spec_summary": "Cùng mã chính hãng, chiết khấu dự án cao hơn nhà phân phối A",
+      "unit_basis": "line_total_vnd",
+      "evidence_refs": [
+        {
+          "source": "cisco_cat1300_hi.pdf",
+          "pdf_page": 9,
+          "table": "Công suất PoE",
+          "value_w": 375
+        },
+        {
+          "source": "cisco_cat1300_hi.pdf",
+          "pdf_page": 15,
+          "table": "Đặt hàng",
+          "value_w": 370
+        },
+        {
+          "source": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-1300-series-switches/nb-06-cat1300-ser-data-sheet-cte-en.pdf",
+          "pdf_page": 20,
+          "table": "Công suất PoE",
+          "value_w": 375
+        },
+        {
+          "source": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-1300-series-switches/nb-06-cat1300-ser-data-sheet-cte-en.pdf",
+          "pdf_page": 36,
+          "table": "Đặt hàng",
+          "value_w": 370
+        }
+      ],
+      "spec_table_discrepancy_w": 5,
+      "conservative_power_w": 370,
+      "post_fix_conservative_check_passed": true
+    },
+    {
+      "boq_line": "BOQ-02",
+      "item_name": "Camera IP ngoài trời 4 MP chuẩn IP67",
+      "quantity": 24,
+      "original_sku": "DEMO-CAM-4MP",
+      "alt_sku": "IPC-HFW5442E-ZE",
+      "supplier": "Nhà cung cấp B",
+      "vendor": "Dahua",
+      "original_vendor": "Hãng mẫu A",
+      "evidence_scope": "Thông số do báo giá mẫu khai báo. Chưa có PDF kiểm chứng trong gói.",
+      "device_cost": 350000000,
+      "license_cost": 0,
+      "warranty_cost": 15000000,
+      "accessory_cost": 14000000,
+      "baseline_line_tco_vnd": 392000000,
+      "optimized_line_tco_vnd": 379000000,
+      "line_savings_vnd": 13000000,
+      "meets_spec": true,
+      "catalog_file": null,
+      "catalog_page": null,
+      "spec_summary": "4 MP, IP67, IK10, WDR 120 dB, H.265",
+      "unit_basis": "line_total_vnd"
+    },
+    {
+      "boq_line": "BOQ-03",
+      "item_name": "Thiết bị lưu trữ 16 TB hữu dụng và bản quyền 24 kênh",
+      "quantity": 1,
+      "original_sku": "RS1221+",
+      "alt_sku": "RS1221+",
+      "supplier": "Nhà cung cấp B",
+      "vendor": "Synology",
+      "original_vendor": "Synology",
+      "evidence_scope": "Thông số do báo giá mẫu khai báo. Chưa có PDF kiểm chứng trong gói.",
+      "device_cost": 154000000,
+      "license_cost": 45000000,
+      "warranty_cost": 11000000,
+      "accessory_cost": 10000000,
+      "baseline_line_tco_vnd": 233000000,
+      "optimized_line_tco_vnd": 220000000,
+      "line_savings_vnd": 13000000,
+      "meets_spec": true,
+      "catalog_file": null,
+      "catalog_page": null,
+      "spec_summary": "Cấu hình báo giá mẫu gồm lưu trữ 16 TB, bản quyền 24 kênh và bảo hành 36 tháng. Cần xác minh từng hạng mục.",
+      "unit_basis": "line_total_vnd"
+    }
+  ],
+  "rejected_non_compliant_candidates": [
+    {
+      "boq_line": "BOQ-01",
+      "sku": "C1300-24P-4G",
+      "total_cost_vnd": 240000000,
+      "reject_reason": "Công suất PoE chỉ đạt 195 W, thấp hơn mức tối thiểu 250 W",
+      "catalog_file": "cisco_cat1300_hi.pdf",
+      "catalog_page": 9
+    }
+  ],
+  "illustrative_business_note": "Phép tính minh họa trước thuế và chi phí ngoài giá vốn: giá vốn giảm từ 925 triệu xuống 880 triệu, tiết kiệm 45 triệu trên bộ báo giá giả định đã gắn cờ đạt kỹ thuật."
+}

@@ -1,0 +1,171 @@
+{
+  "note": "Báo giá mẫu giả định của kho giá vốn nội bộ. Mọi giá là tổng tiền của cả dòng BoQ (line_total), đơn vị VND. Cờ meets_spec do kỹ sư gắn thủ công và chưa suy ra từ catalog.",
+  "unit_basis": "line_total_vnd",
+  "lines": [
+    {
+      "boq_line": "BOQ-01",
+      "item_name": "Switch PoE+ 24 cổng, tổng công suất PoE từ 250 W",
+      "quantity": 6,
+      "baseline": {
+        "sku": "C1300-24FP-4G",
+        "supplier": "Nhà phân phối A",
+        "device_cost": 264000000,
+        "license_cost": 0,
+        "warranty_cost": 18000000,
+        "accessory_cost": 18000000,
+        "meets_spec": true,
+        "catalog_file": "cisco_cat1300_hi.pdf",
+        "catalog_page": 9,
+        "spec_summary": "24 cổng PoE+, tổng công suất PoE 375 W (trang 9), 4 cổng SFP",
+        "vendor": "Cisco"
+      },
+      "candidates": [
+        {
+          "sku": "C1300-24P-4G",
+          "supplier": "Nhà phân phối A",
+          "device_cost": 210000000,
+          "license_cost": 0,
+          "warranty_cost": 15000000,
+          "accessory_cost": 15000000,
+          "meets_spec": false,
+          "reject_reason": "Công suất PoE chỉ đạt 195 W, thấp hơn mức tối thiểu 250 W",
+          "catalog_file": "cisco_cat1300_hi.pdf",
+          "catalog_page": 9,
+          "spec_summary": "24 cổng PoE+, tổng công suất PoE 195 W",
+          "vendor": "Cisco"
+        },
+        {
+          "sku": "C1300-24FP-4G",
+          "supplier": "Nhà phân phối A",
+          "device_cost": 264000000,
+          "license_cost": 0,
+          "warranty_cost": 18000000,
+          "accessory_cost": 18000000,
+          "meets_spec": true,
+          "catalog_file": "cisco_cat1300_hi.pdf",
+          "catalog_page": 9,
+          "spec_summary": "24 cổng PoE+, tổng công suất PoE 375 W, 4 cổng SFP",
+          "vendor": "Cisco"
+        },
+        {
+          "sku": "C1300-24FP-4G",
+          "supplier": "Nhà cung cấp B",
+          "device_cost": 248000000,
+          "license_cost": 0,
+          "warranty_cost": 17000000,
+          "accessory_cost": 16000000,
+          "meets_spec": true,
+          "catalog_file": "cisco_cat1300_hi.pdf",
+          "catalog_page": 9,
+          "spec_summary": "Cùng mã chính hãng, chiết khấu dự án cao hơn nhà phân phối A",
+          "vendor": "Cisco"
+        },
+        {
+          "sku": "USW-Pro-24-POE",
+          "supplier": "Nhà cung cấp C",
+          "device_cost": 252000000,
+          "license_cost": 0,
+          "warranty_cost": 18000000,
+          "accessory_cost": 16000000,
+          "meets_spec": true,
+          "catalog_file": null,
+          "catalog_page": null,
+          "spec_summary": "24 cổng PoE, tổng công suất PoE 400 W, 2 cổng SFP+ 10G",
+          "vendor": "Ubiquiti"
+        }
+      ]
+    },
+    {
+      "boq_line": "BOQ-02",
+      "item_name": "Camera IP ngoài trời 4 MP chuẩn IP67",
+      "quantity": 24,
+      "baseline": {
+        "sku": "DEMO-CAM-4MP",
+        "supplier": "Nhà phân phối A",
+        "device_cost": 360000000,
+        "license_cost": 0,
+        "warranty_cost": 16000000,
+        "accessory_cost": 16000000,
+        "meets_spec": true,
+        "catalog_file": null,
+        "catalog_page": null,
+        "spec_summary": "4 MP, IP67, IK10, WDR",
+        "vendor": "Hãng mẫu A"
+      },
+      "candidates": [
+        {
+          "sku": "DEMO-CAM-4MP",
+          "supplier": "Nhà phân phối A",
+          "device_cost": 360000000,
+          "license_cost": 0,
+          "warranty_cost": 16000000,
+          "accessory_cost": 16000000,
+          "meets_spec": true,
+          "catalog_file": null,
+          "catalog_page": null,
+          "spec_summary": "4 MP, IP67, IK10, WDR",
+          "vendor": "Hãng mẫu A"
+        },
+        {
+          "sku": "IPC-HFW5442E-ZE",
+          "supplier": "Nhà cung cấp B",
+          "device_cost": 350000000,
+          "license_cost": 0,
+          "warranty_cost": 15000000,
+          "accessory_cost": 14000000,
+          "meets_spec": true,
+          "catalog_file": null,
+          "catalog_page": null,
+          "spec_summary": "4 MP, IP67, IK10, WDR 120 dB, H.265",
+          "vendor": "Dahua"
+        }
+      ]
+    },
+    {
+      "boq_line": "BOQ-03",
+      "item_name": "Thiết bị lưu trữ 16 TB hữu dụng và bản quyền 24 kênh",
+      "quantity": 1,
+      "baseline": {
+        "sku": "RS1221+",
+        "supplier": "Nhà phân phối A",
+        "device_cost": 156000000,
+        "license_cost": 55000000,
+        "warranty_cost": 11000000,
+        "accessory_cost": 11000000,
+        "meets_spec": true,
+        "catalog_file": null,
+        "catalog_page": null,
+        "spec_summary": "Cấu hình báo giá mẫu gồm lưu trữ 16 TB, bản quyền 24 kênh và bảo hành 36 tháng. Cần xác minh từng hạng mục.",
+        "vendor": "Synology"
+      },
+      "candidates": [
+        {
+          "sku": "RS1221+",
+          "supplier": "Nhà phân phối A",
+          "device_cost": 156000000,
+          "license_cost": 55000000,
+          "warranty_cost": 11000000,
+          "accessory_cost": 11000000,
+          "meets_spec": true,
+          "catalog_file": null,
+          "catalog_page": null,
+          "spec_summary": "Cấu hình báo giá mẫu gồm lưu trữ 16 TB, bản quyền 24 kênh và bảo hành 36 tháng. Cần xác minh từng hạng mục.",
+          "vendor": "Synology"
+        },
+        {
+          "sku": "RS1221+",
+          "supplier": "Nhà cung cấp B",
+          "device_cost": 154000000,
+          "license_cost": 45000000,
+          "warranty_cost": 11000000,
+          "accessory_cost": 10000000,
+          "meets_spec": true,
+          "catalog_file": null,
+          "catalog_page": null,
+          "spec_summary": "Cấu hình báo giá mẫu gồm lưu trữ 16 TB, bản quyền 24 kênh và bảo hành 36 tháng. Cần xác minh từng hạng mục.",
+          "vendor": "Synology"
+        }
+      ]
+    }
+  ]
+}

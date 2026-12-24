@@ -8,52 +8,52 @@
       "milestone": 1,
       "role": "Tech #2",
       "assignee": "Khúc Thế Hồng Phong",
-      "title": "Thiết kế Rule Engine Audit/Fix, TCO Cost Schema (giá thiết bị, nhà cung cấp/chiết khấu, license, bảo hành, phụ kiện), Pareto 3 mức giá, Calibrated Monte Carlo (input từ Market Benchmarking) & Daily Email; vẽ 3 sơ đồ kiến trúc",
-      "output": "3 sơ đồ PNG (Sovereign Cloud, Hybrid + Monte Carlo Flow, User Flow)",
+      "title": "Thiết kế quy trình rà hồ sơ, giá vốn, Pareto, mô phỏng và thư mẫu",
+      "output": "Ba sơ đồ PNG 2880×1640",
       "rubric": "Mục 5 (15đ)",
       "deadline": "22/12 (22:00)",
-      "status": "todo",
-      "note": "",
-      "updated_at": "2026-12-21T20:42:00+07:00"
+      "status": "done",
+      "note": "Dựng bằng Chrome Headless trong docs/architecture/ gồm sovereign_cloud.png, hybrid_montecarlo_flow.png, user_flow.png. Phân biệt kiến trúc mục tiêu và bản chạy cục bộ.",
+      "updated_at": "2026-12-24T20:56:44+07:00"
     },
     {
       "id": "T2-02",
       "milestone": 2,
       "role": "Tech #2",
       "assignee": "Khúc Thế Hồng Phong",
-      "title": "Code chạy thật Rule Engine Audit/Fix + TCO Cost Optimizer (tìm cấu hình giá vốn thấp nhất vẫn đạt 100% kỹ thuật) + Pareto 3 gói Giá rẻ–Vừa–Cao + Calibrated Monte Carlo (Win% & Expected Profit) + mẫu Daily Email",
-      "output": "Script chạy thật + tco_optimization.sample.json + pareto_tiers + montecarlo_result (Win%/Profit) + ảnh mẫu Email Digest",
+      "title": "Chạy quy tắc, TCO từng dòng, 2 cấu hình Pareto, 3 giá mẫu, mô phỏng và hộp thư",
+      "output": "5 mô-đun, FastAPI và 6 tệp trong backend/samples/",
       "rubric": "Mục 4 & 5 (40đ)",
       "deadline": "24/12 (15:00)",
-      "status": "todo",
-      "note": "",
-      "updated_at": "2026-12-21T20:42:00+07:00"
+      "status": "done",
+      "note": "Schema 1.1. Python sinh 4 JSON và 1 HTML trùng từng byte giữa hai lượt, Chrome chụp 1 PNG. 17 bài kiểm thử đạt. T3-02 chờ nối giao diện.",
+      "updated_at": "2026-12-24T20:56:44+07:00"
     },
     {
       "id": "T2-03",
       "milestone": 2,
       "role": "Tech #2",
       "assignee": "Khúc Thế Hồng Phong",
-      "title": "Viết hoàn chỉnh Mục 5 (Thiết kế 4 trụ cột: Market Benchmarking → TCO Optimization → Pareto → Calibrated Monte Carlo, Kiến trúc Sovereign Cloud & Phạm vi MVP Vòng 2)",
-      "output": "Bản thảo Tiếng Việt Mục 5",
+      "title": "Viết Mục 5 về bốn màn hình, kiến trúc mục tiêu và kế hoạch MVP năm ngày",
+      "output": "docs/proposal/sec5_arch.md",
       "rubric": "Mục 5 (15đ)",
       "deadline": "24/12 (19:00)",
-      "status": "todo",
-      "note": "",
-      "updated_at": "2026-12-21T20:42:00+07:00"
+      "status": "done",
+      "note": "Tách 12 tiêu chí mẫu khỏi 279 dòng E-HSMT. Ghi rõ chi phí, căn cứ pháp lý, phép đo nội mẫu, năng suất cần thử và phụ thuộc API ở Vòng 2.",
+      "updated_at": "2026-12-24T20:56:44+07:00"
     },
     {
       "id": "T2-04",
       "milestone": 3,
       "role": "Tech #3 + #2",
       "assignee": "Khúc Thế Hồng Phong",
-      "title": "(Điểm cộng) Quay Video demo 2–3 phút bấm trực tiếp Prototype (Audit/Fix → 3 gói giá → Monte Carlo → Daily Email)",
-      "output": "File/Link Video thuyết minh 2–3 phút",
+      "title": "Quay video 2–3 phút cùng Tech #3 sau khi nối giao diện",
+      "output": "Video minh họa rà hồ sơ, giá vốn, mô phỏng và thư mẫu",
       "rubric": "Bonus Vòng 1",
       "deadline": "25/12 (23:00)",
       "status": "todo",
-      "note": "",
-      "updated_at": "2026-12-21T20:42:00+07:00"
+      "note": "Chờ T3-02 nối mẫu 1.1. Gắn nhãn rõ các bước dùng dữ liệu giả định.",
+      "updated_at": "2026-12-24T20:56:44+07:00"
     }
   ]
 }

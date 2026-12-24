@@ -1,0 +1,2651 @@
+{
+  "schema_version": "1.1",
+  "generated_by": "backend/rule_engine.py",
+  "generated_at": "2026-12-24T12:00:00+07:00",
+  "project": {
+    "id": "BT-2026-018",
+    "title": "Mua sắm thiết bị mạng và hệ thống camera",
+    "budget_vnd": 1000000000,
+    "closing_date": "2026-12-28T10:00:00+07:00",
+    "data_status": "gói minh họa, không phải gói thầu thật"
+  },
+  "summary": {
+    "total": 12,
+    "pass": 8,
+    "fail": 2,
+    "review": 2,
+    "evaluation_mode": "fixture_demo_bt_2026_018",
+    "pass_rate_pct": 66.7,
+    "go_blocked": true,
+    "blocking_ids": [
+      "KT-01",
+      "BL-01",
+      "KT-02",
+      "HS-01"
+    ],
+    "fixture_findings_with_page_number_pct": 100,
+    "accuracy_scope": "Chỉ chạy bộ ca minh họa. Chưa đo độ chính xác trên tập hồ sơ độc lập."
+  },
+  "ehsmt_corpus_audit": {
+    "source_file": "data/samples/ehsmt_parsed.sample.json",
+    "note": "279 dòng là mẫu đã cắt tối đa 120 dòng mỗi gói của Tech #1, không phải toàn bộ E-HSMT.",
+    "total_sample_rows": 279,
+    "rows_with_page_number": 279,
+    "rows_with_page_number_pct": 100,
+    "rule_ready_rows": 43,
+    "manual_review_rows": 236,
+    "manual_review_breakdown": {
+      "no_numeric_constraint": 118,
+      "operator_not_supported": 116,
+      "unit_not_supported": 2,
+      "invalid_value": 0
+    },
+    "rule_ready_rows_missing_draft_value": 43,
+    "per_package": {
+      "IB2600552382": {
+        "rows": 120,
+        "rule_ready": 23,
+        "manual_review": 97
+      },
+      "IB2600615415": {
+        "rows": 39,
+        "rule_ready": 1,
+        "manual_review": 38
+      },
+      "IB2600630190": {
+        "rows": 120,
+        "rule_ready": 19,
+        "manual_review": 101
+      }
+    },
+    "worked_example": {
+      "package_id": "IB2600552382",
+      "source_file": "IB2600552382_ChuongV_Switch_Wifi_HUB.pdf",
+      "page_number": 9,
+      "requirement_text": "+ Hỗ trợ tối thiểu 8 cổng 2.5G 60W PoE++",
+      "constraint": {
+        "operator": ">=",
+        "value": 8,
+        "unit": "cổng"
+      },
+      "without_draft": {
+        "status": "review",
+        "passed": false,
+        "delta": null,
+        "note": "Chưa có giá trị tương ứng trong hồ sơ dự thầu nháp."
+      },
+      "draft_source": "giá trị giả định để minh họa, chưa lấy từ E-HSDT thật",
+      "with_draft_equal_to_requirement": {
+        "status": "pass",
+        "passed": true,
+        "req_normalized": 8,
+        "draft_normalized": 8,
+        "base_unit": "ports",
+        "delta": 0
+      },
+      "with_draft_one_unit_below": {
+        "status": "fail",
+        "passed": false,
+        "req_normalized": 8,
+        "draft_normalized": 7,
+        "base_unit": "ports",
+        "delta": -1
+      }
+    },
+    "rows": [
+      {
+        "row_index": 0,
+        "package_id": "IB2600552382",
+        "page_number": 3,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 1,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 8,
+          "unit": "cổng",
+          "raw": "tối thiểu 8 cổng"
+        }
+      },
+      {
+        "row_index": 2,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 16,
+          "unit": "cổng",
+          "raw": "tối thiểu 16 cổng"
+        }
+      },
+      {
+        "row_index": 3,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 8,
+          "unit": "cổng",
+          "raw": "tối đa 08 cổng"
+        }
+      },
+      {
+        "row_index": 4,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 90,
+          "unit": "W",
+          "raw": "tối thiểu 90W"
+        }
+      },
+      {
+        "row_index": 5,
+        "package_id": "IB2600552382",
+        "page_number": 2,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 6,
+        "package_id": "IB2600552382",
+        "page_number": 4,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 5,
+          "unit": "năm",
+          "raw": "Tối thiểu 5 năm"
+        }
+      },
+      {
+        "row_index": 7,
+        "package_id": "IB2600552382",
+        "page_number": 6,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 24,
+          "unit": "Gbps",
+          "raw": "tối thiểu 24 Gbps"
+        }
+      },
+      {
+        "row_index": 8,
+        "package_id": "IB2600552382",
+        "page_number": 7,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 9,
+        "package_id": "IB2600552382",
+        "page_number": 7,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 10,
+        "package_id": "IB2600552382",
+        "page_number": 8,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 5,
+          "unit": "năm",
+          "raw": "Tối thiểu 5 năm"
+        }
+      },
+      {
+        "row_index": 11,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "unit_not_supported"
+      },
+      {
+        "row_index": 12,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 1,
+          "unit": "GB",
+          "raw": "tối thiểu 1GB"
+        }
+      },
+      {
+        "row_index": 13,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 2,
+          "unit": "GB",
+          "raw": "tối thiểu 2 GB"
+        }
+      },
+      {
+        "row_index": 14,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 15,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 740,
+          "unit": "W",
+          "raw": "tối thiểu 740W"
+        }
+      },
+      {
+        "row_index": 16,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 17,
+        "package_id": "IB2600552382",
+        "page_number": 11,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 12,
+          "unit": "tháng",
+          "raw": "Tối thiểu 12 tháng"
+        }
+      },
+      {
+        "row_index": 18,
+        "package_id": "IB2600552382",
+        "page_number": 11,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 12,
+          "unit": "tháng",
+          "raw": "tối thiểu 12 tháng"
+        }
+      },
+      {
+        "row_index": 19,
+        "package_id": "IB2600552382",
+        "page_number": 11,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 1.88,
+          "unit": "Gbps",
+          "raw": "tối thiểu 1,880 Gbps"
+        }
+      },
+      {
+        "row_index": 20,
+        "package_id": "IB2600552382",
+        "page_number": 11,
+        "status": "review",
+        "reason": "unit_not_supported"
+      },
+      {
+        "row_index": 21,
+        "package_id": "IB2600552382",
+        "page_number": 11,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 16,
+          "unit": "GB",
+          "raw": "tối thiểu 16 GB"
+        }
+      },
+      {
+        "row_index": 22,
+        "package_id": "IB2600552382",
+        "page_number": 11,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 1,
+          "unit": "Tbps",
+          "raw": "tối thiểu 1Tbps"
+        }
+      },
+      {
+        "row_index": 23,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 1835,
+          "unit": "W",
+          "raw": "tối thiểu 1835W"
+        }
+      },
+      {
+        "row_index": 24,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 25,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 26,
+        "package_id": "IB2600552382",
+        "page_number": 13,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 36,
+          "unit": "tháng",
+          "raw": "tối thiểu 36 tháng"
+        }
+      },
+      {
+        "row_index": 27,
+        "package_id": "IB2600552382",
+        "page_number": 13,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 12,
+          "unit": "tháng",
+          "raw": "Tối thiểu 12 tháng"
+        }
+      },
+      {
+        "row_index": 28,
+        "package_id": "IB2600552382",
+        "page_number": 13,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 12,
+          "unit": "tháng",
+          "raw": "tối thiểu 12 tháng"
+        }
+      },
+      {
+        "row_index": 29,
+        "package_id": "IB2600552382",
+        "page_number": 14,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 12,
+          "unit": "tháng",
+          "raw": "Tối thiểu 12 tháng"
+        }
+      },
+      {
+        "row_index": 30,
+        "package_id": "IB2600552382",
+        "page_number": 14,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 12,
+          "unit": "tháng",
+          "raw": "tối thiểu 12 tháng"
+        }
+      },
+      {
+        "row_index": 31,
+        "package_id": "IB2600552382",
+        "page_number": 16,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 3,
+          "unit": "năm",
+          "raw": "tối thiểu 03 năm"
+        }
+      },
+      {
+        "row_index": 32,
+        "package_id": "IB2600552382",
+        "page_number": 16,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 12,
+          "unit": "tháng",
+          "raw": "tối thiểu 12 tháng"
+        }
+      },
+      {
+        "row_index": 33,
+        "package_id": "IB2600552382",
+        "page_number": 16,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 34,
+        "package_id": "IB2600552382",
+        "page_number": 16,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 35,
+        "package_id": "IB2600552382",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 36,
+        "package_id": "IB2600552382",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 37,
+        "package_id": "IB2600552382",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 38,
+        "package_id": "IB2600552382",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 39,
+        "package_id": "IB2600552382",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 40,
+        "package_id": "IB2600552382",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 41,
+        "package_id": "IB2600552382",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 42,
+        "package_id": "IB2600552382",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 43,
+        "package_id": "IB2600552382",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 44,
+        "package_id": "IB2600552382",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 45,
+        "package_id": "IB2600552382",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 46,
+        "package_id": "IB2600552382",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 47,
+        "package_id": "IB2600552382",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 48,
+        "package_id": "IB2600552382",
+        "page_number": 3,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 49,
+        "package_id": "IB2600552382",
+        "page_number": 3,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 50,
+        "package_id": "IB2600552382",
+        "page_number": 4,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 51,
+        "package_id": "IB2600552382",
+        "page_number": 4,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 52,
+        "package_id": "IB2600552382",
+        "page_number": 4,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 53,
+        "package_id": "IB2600552382",
+        "page_number": 4,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 54,
+        "package_id": "IB2600552382",
+        "page_number": 4,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 55,
+        "package_id": "IB2600552382",
+        "page_number": 4,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 56,
+        "package_id": "IB2600552382",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 57,
+        "package_id": "IB2600552382",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 58,
+        "package_id": "IB2600552382",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 59,
+        "package_id": "IB2600552382",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 60,
+        "package_id": "IB2600552382",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 61,
+        "package_id": "IB2600552382",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 62,
+        "package_id": "IB2600552382",
+        "page_number": 6,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 63,
+        "package_id": "IB2600552382",
+        "page_number": 6,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 64,
+        "package_id": "IB2600552382",
+        "page_number": 6,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 65,
+        "package_id": "IB2600552382",
+        "page_number": 6,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 66,
+        "package_id": "IB2600552382",
+        "page_number": 6,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 67,
+        "package_id": "IB2600552382",
+        "page_number": 7,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 68,
+        "package_id": "IB2600552382",
+        "page_number": 7,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 69,
+        "package_id": "IB2600552382",
+        "page_number": 7,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 70,
+        "package_id": "IB2600552382",
+        "page_number": 7,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 71,
+        "package_id": "IB2600552382",
+        "page_number": 7,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 72,
+        "package_id": "IB2600552382",
+        "page_number": 8,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 73,
+        "package_id": "IB2600552382",
+        "page_number": 8,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 74,
+        "package_id": "IB2600552382",
+        "page_number": 8,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 75,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 76,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 77,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 78,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 79,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 80,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 81,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 82,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 83,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 84,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 85,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 86,
+        "package_id": "IB2600552382",
+        "page_number": 9,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 87,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 88,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 89,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 90,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 91,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 92,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 93,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 94,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 95,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 96,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 97,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 98,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 99,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 100,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 101,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 102,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 103,
+        "package_id": "IB2600552382",
+        "page_number": 10,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 104,
+        "package_id": "IB2600552382",
+        "page_number": 11,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 105,
+        "package_id": "IB2600552382",
+        "page_number": 11,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 106,
+        "package_id": "IB2600552382",
+        "page_number": 11,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 107,
+        "package_id": "IB2600552382",
+        "page_number": 11,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 108,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 109,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 110,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 111,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 112,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 113,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 114,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 115,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 116,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 117,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 118,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 119,
+        "package_id": "IB2600552382",
+        "page_number": 12,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 120,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 121,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 122,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 123,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 124,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": ">=",
+          "value": 1,
+          "unit": "cổng",
+          "raw": "tối thiểu 01 cổng"
+        }
+      },
+      {
+        "row_index": 125,
+        "package_id": "IB2600615415",
+        "page_number": 5,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 126,
+        "package_id": "IB2600615415",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 127,
+        "package_id": "IB2600615415",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 128,
+        "package_id": "IB2600615415",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 129,
+        "package_id": "IB2600615415",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 130,
+        "package_id": "IB2600615415",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 131,
+        "package_id": "IB2600615415",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 132,
+        "package_id": "IB2600615415",
+        "page_number": 1,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 133,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 134,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 135,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 136,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 137,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 138,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 139,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 140,
+        "package_id": "IB2600615415",
+        "page_number": 2,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 141,
+        "package_id": "IB2600615415",
+        "page_number": 3,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 142,
+        "package_id": "IB2600615415",
+        "page_number": 3,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 143,
+        "package_id": "IB2600615415",
+        "page_number": 3,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 144,
+        "package_id": "IB2600615415",
+        "page_number": 3,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 145,
+        "package_id": "IB2600615415",
+        "page_number": 3,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 146,
+        "package_id": "IB2600615415",
+        "page_number": 3,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 147,
+        "package_id": "IB2600615415",
+        "page_number": 3,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 148,
+        "package_id": "IB2600615415",
+        "page_number": 3,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 149,
+        "package_id": "IB2600615415",
+        "page_number": 4,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 150,
+        "package_id": "IB2600615415",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 151,
+        "package_id": "IB2600615415",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 152,
+        "package_id": "IB2600615415",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 153,
+        "package_id": "IB2600615415",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 154,
+        "package_id": "IB2600615415",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 155,
+        "package_id": "IB2600615415",
+        "page_number": 5,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 156,
+        "package_id": "IB2600615415",
+        "page_number": 6,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 157,
+        "package_id": "IB2600615415",
+        "page_number": 6,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 158,
+        "package_id": "IB2600615415",
+        "page_number": 6,
+        "status": "review",
+        "reason": "no_numeric_constraint"
+      },
+      {
+        "row_index": 159,
+        "package_id": "IB2600630190",
+        "page_number": 6,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 160,
+        "package_id": "IB2600630190",
+        "page_number": 22,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 161,
+        "package_id": "IB2600630190",
+        "page_number": 38,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 162,
+        "package_id": "IB2600630190",
+        "page_number": 54,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 163,
+        "package_id": "IB2600630190",
+        "page_number": 70,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 164,
+        "package_id": "IB2600630190",
+        "page_number": 87,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 165,
+        "package_id": "IB2600630190",
+        "page_number": 104,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 166,
+        "package_id": "IB2600630190",
+        "page_number": 120,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 167,
+        "package_id": "IB2600630190",
+        "page_number": 6,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 168,
+        "package_id": "IB2600630190",
+        "page_number": 6,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 169,
+        "package_id": "IB2600630190",
+        "page_number": 6,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 170,
+        "package_id": "IB2600630190",
+        "page_number": 4,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 171,
+        "package_id": "IB2600630190",
+        "page_number": 4,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 172,
+        "package_id": "IB2600630190",
+        "page_number": 4,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 173,
+        "package_id": "IB2600630190",
+        "page_number": 4,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 174,
+        "package_id": "IB2600630190",
+        "page_number": 6,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 175,
+        "package_id": "IB2600630190",
+        "page_number": 13,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 176,
+        "package_id": "IB2600630190",
+        "page_number": 15,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 90,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        }
+      },
+      {
+        "row_index": 177,
+        "package_id": "IB2600630190",
+        "page_number": 16,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 30,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      },
+      {
+        "row_index": 178,
+        "package_id": "IB2600630190",
+        "page_number": 17,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 30,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      },
+      {
+        "row_index": 179,
+        "package_id": "IB2600630190",
+        "page_number": 18,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 180,
+        "package_id": "IB2600630190",
+        "page_number": 20,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 181,
+        "package_id": "IB2600630190",
+        "page_number": 21,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 182,
+        "package_id": "IB2600630190",
+        "page_number": 22,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 183,
+        "package_id": "IB2600630190",
+        "page_number": 22,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 184,
+        "package_id": "IB2600630190",
+        "page_number": 22,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 185,
+        "package_id": "IB2600630190",
+        "page_number": 22,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 186,
+        "package_id": "IB2600630190",
+        "page_number": 23,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 187,
+        "package_id": "IB2600630190",
+        "page_number": 24,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 188,
+        "package_id": "IB2600630190",
+        "page_number": 31,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 189,
+        "package_id": "IB2600630190",
+        "page_number": 32,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 90,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        }
+      },
+      {
+        "row_index": 190,
+        "package_id": "IB2600630190",
+        "page_number": 34,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 30,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      },
+      {
+        "row_index": 191,
+        "package_id": "IB2600630190",
+        "page_number": 35,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 192,
+        "package_id": "IB2600630190",
+        "page_number": 36,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 193,
+        "package_id": "IB2600630190",
+        "page_number": 37,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 194,
+        "package_id": "IB2600630190",
+        "page_number": 38,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 195,
+        "package_id": "IB2600630190",
+        "page_number": 38,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 196,
+        "package_id": "IB2600630190",
+        "page_number": 38,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 197,
+        "package_id": "IB2600630190",
+        "page_number": 38,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 198,
+        "package_id": "IB2600630190",
+        "page_number": 39,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 199,
+        "package_id": "IB2600630190",
+        "page_number": 40,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 200,
+        "package_id": "IB2600630190",
+        "page_number": 47,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 201,
+        "package_id": "IB2600630190",
+        "page_number": 48,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 90,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        }
+      },
+      {
+        "row_index": 202,
+        "package_id": "IB2600630190",
+        "page_number": 50,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 30,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      },
+      {
+        "row_index": 203,
+        "package_id": "IB2600630190",
+        "page_number": 51,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 204,
+        "package_id": "IB2600630190",
+        "page_number": 52,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 205,
+        "package_id": "IB2600630190",
+        "page_number": 53,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 206,
+        "package_id": "IB2600630190",
+        "page_number": 54,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 207,
+        "package_id": "IB2600630190",
+        "page_number": 54,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 208,
+        "package_id": "IB2600630190",
+        "page_number": 54,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 209,
+        "package_id": "IB2600630190",
+        "page_number": 54,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 210,
+        "package_id": "IB2600630190",
+        "page_number": 55,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 211,
+        "package_id": "IB2600630190",
+        "page_number": 56,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 212,
+        "package_id": "IB2600630190",
+        "page_number": 63,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 213,
+        "package_id": "IB2600630190",
+        "page_number": 64,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 90,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        }
+      },
+      {
+        "row_index": 214,
+        "package_id": "IB2600630190",
+        "page_number": 66,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 30,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      },
+      {
+        "row_index": 215,
+        "package_id": "IB2600630190",
+        "page_number": 67,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 216,
+        "package_id": "IB2600630190",
+        "page_number": 68,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 217,
+        "package_id": "IB2600630190",
+        "page_number": 69,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 218,
+        "package_id": "IB2600630190",
+        "page_number": 70,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 219,
+        "package_id": "IB2600630190",
+        "page_number": 70,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 220,
+        "package_id": "IB2600630190",
+        "page_number": 70,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 221,
+        "package_id": "IB2600630190",
+        "page_number": 70,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 222,
+        "package_id": "IB2600630190",
+        "page_number": 71,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 223,
+        "package_id": "IB2600630190",
+        "page_number": 72,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 224,
+        "package_id": "IB2600630190",
+        "page_number": 79,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 225,
+        "package_id": "IB2600630190",
+        "page_number": 80,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 90,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        }
+      },
+      {
+        "row_index": 226,
+        "package_id": "IB2600630190",
+        "page_number": 81,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 30,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      },
+      {
+        "row_index": 227,
+        "package_id": "IB2600630190",
+        "page_number": 82,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 30,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      },
+      {
+        "row_index": 228,
+        "package_id": "IB2600630190",
+        "page_number": 84,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 229,
+        "package_id": "IB2600630190",
+        "page_number": 85,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 230,
+        "package_id": "IB2600630190",
+        "page_number": 86,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 231,
+        "package_id": "IB2600630190",
+        "page_number": 87,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 232,
+        "package_id": "IB2600630190",
+        "page_number": 87,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 233,
+        "package_id": "IB2600630190",
+        "page_number": 87,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 234,
+        "package_id": "IB2600630190",
+        "page_number": 87,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 235,
+        "package_id": "IB2600630190",
+        "page_number": 88,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 236,
+        "package_id": "IB2600630190",
+        "page_number": 89,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 237,
+        "package_id": "IB2600630190",
+        "page_number": 96,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 238,
+        "package_id": "IB2600630190",
+        "page_number": 97,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 90,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        }
+      },
+      {
+        "row_index": 239,
+        "package_id": "IB2600630190",
+        "page_number": 98,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 30,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      },
+      {
+        "row_index": 240,
+        "package_id": "IB2600630190",
+        "page_number": 99,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 30,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      },
+      {
+        "row_index": 241,
+        "package_id": "IB2600630190",
+        "page_number": 101,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 242,
+        "package_id": "IB2600630190",
+        "page_number": 102,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 243,
+        "package_id": "IB2600630190",
+        "page_number": 103,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 244,
+        "package_id": "IB2600630190",
+        "page_number": 104,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 245,
+        "package_id": "IB2600630190",
+        "page_number": 104,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 246,
+        "package_id": "IB2600630190",
+        "page_number": 104,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 247,
+        "package_id": "IB2600630190",
+        "page_number": 104,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 248,
+        "package_id": "IB2600630190",
+        "page_number": 105,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 249,
+        "package_id": "IB2600630190",
+        "page_number": 106,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 250,
+        "package_id": "IB2600630190",
+        "page_number": 113,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 251,
+        "package_id": "IB2600630190",
+        "page_number": 114,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 90,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        }
+      },
+      {
+        "row_index": 252,
+        "package_id": "IB2600630190",
+        "page_number": 116,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 30,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      },
+      {
+        "row_index": 253,
+        "package_id": "IB2600630190",
+        "page_number": 117,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 254,
+        "package_id": "IB2600630190",
+        "page_number": 118,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 255,
+        "package_id": "IB2600630190",
+        "page_number": 119,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 256,
+        "package_id": "IB2600630190",
+        "page_number": 120,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 257,
+        "package_id": "IB2600630190",
+        "page_number": 120,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 258,
+        "package_id": "IB2600630190",
+        "page_number": 120,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 259,
+        "package_id": "IB2600630190",
+        "page_number": 120,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 260,
+        "package_id": "IB2600630190",
+        "page_number": 121,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 261,
+        "package_id": "IB2600630190",
+        "page_number": 122,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 262,
+        "package_id": "IB2600630190",
+        "page_number": 129,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 263,
+        "package_id": "IB2600630190",
+        "page_number": 130,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 90,
+          "unit": "W",
+          "raw": "≤ 90 W"
+        }
+      },
+      {
+        "row_index": 264,
+        "package_id": "IB2600630190",
+        "page_number": 132,
+        "status": "review",
+        "reason": "missing_draft",
+        "constraint": {
+          "operator": "<=",
+          "value": 30,
+          "unit": "W",
+          "raw": "≤ 30 W"
+        }
+      },
+      {
+        "row_index": 265,
+        "package_id": "IB2600630190",
+        "page_number": 133,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 266,
+        "package_id": "IB2600630190",
+        "page_number": 134,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 267,
+        "package_id": "IB2600630190",
+        "page_number": 4,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 268,
+        "package_id": "IB2600630190",
+        "page_number": 6,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 269,
+        "package_id": "IB2600630190",
+        "page_number": 6,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 270,
+        "package_id": "IB2600630190",
+        "page_number": 6,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 271,
+        "package_id": "IB2600630190",
+        "page_number": 9,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 272,
+        "package_id": "IB2600630190",
+        "page_number": 13,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 273,
+        "package_id": "IB2600630190",
+        "page_number": 13,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 274,
+        "package_id": "IB2600630190",
+        "page_number": 13,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 275,
+        "package_id": "IB2600630190",
+        "page_number": 13,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 276,
+        "package_id": "IB2600630190",
+        "page_number": 13,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 277,
+        "package_id": "IB2600630190",
+        "page_number": 14,
+        "status": "review",
+        "reason": "operator_not_supported"
+      },
+      {
+        "row_index": 278,
+        "package_id": "IB2600630190",
+        "page_number": 15,
+        "status": "review",
+        "reason": "operator_not_supported"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "KT-01",
+      "rule_code": "numeric_gte_power_w",
+      "title": "Công suất cấp nguồn PoE",
+      "group": "Kỹ thuật",
+      "status": "fail",
+      "page_number": 32,
+      "requirement": "Tổng công suất PoE ≥ 250 W",
+      "source": "Catalogue Cisco",
+      "source_file": "cisco_cat1300_hi.pdf",
+      "draftPage": 9,
+      "value": "C1300-24P-4G · 195 W",
+      "reason": "Thiết bị trong bản khai thiếu 55 W so với mức tối thiểu. Đã đối chiếu tại trang 9 tài liệu Cisco.",
+      "action": "Kiểm tra mã C1300-24FP-4G: bảng công suất PoE trang 9 ghi 375 W, bảng đặt hàng trang 15 ghi 370 W. Cả hai đều trên mức 250 W nhưng kỹ sư cần xác nhận số chính thức với hãng, hoặc xem phương án Ubiquiti 400 W và TP-Link 250 W.",
+      "correction": "C1300-24FP-4G · 370 W theo mức thấp hơn, chờ hãng xác nhận",
+      "check_detail": {
+        "status": "fail",
+        "passed": false,
+        "req_normalized": 250,
+        "draft_normalized": 195,
+        "base_unit": "W",
+        "delta": -55
+      },
+      "evidence_refs": [
+        {
+          "source": "cisco_cat1300_hi.pdf",
+          "pdf_page": 9,
+          "table": "Công suất PoE",
+          "value_w": 375
+        },
+        {
+          "source": "cisco_cat1300_hi.pdf",
+          "pdf_page": 15,
+          "table": "Đặt hàng",
+          "value_w": 370
+        },
+        {
+          "source": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-1300-series-switches/nb-06-cat1300-ser-data-sheet-cte-en.pdf",
+          "pdf_page": 20,
+          "table": "Công suất PoE",
+          "value_w": 375
+        },
+        {
+          "source": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-1300-series-switches/nb-06-cat1300-ser-data-sheet-cte-en.pdf",
+          "pdf_page": 36,
+          "table": "Đặt hàng",
+          "value_w": 370
+        }
+      ],
+      "spec_table_discrepancy_w": 5,
+      "conservative_power_w": 370,
+      "post_fix_conservative_check_passed": true,
+      "verified_alternatives": [
+        {
+          "id": "ALT-UBNT",
+          "vendor": "Ubiquiti",
+          "model_compliant_alt": "UniFi Switch Pro 24 PoE (400W PoE budget)",
+          "source_file": "ubiquiti_unifi_usw_pro_24_poe.pdf",
+          "page_number": 2,
+          "source_url": "https://dl.ui.com/ds/usw-pro-24-poe_ds.pdf",
+          "verified_in_pdf": true
+        },
+        {
+          "id": "ALT-TPLINK",
+          "vendor": "TP-Link",
+          "model_compliant_alt": "Omada TL-SG2428P (24-Port PoE+, 250W budget)",
+          "source_file": "tplink_tl_sg2428p_smart.pdf",
+          "page_number": 9,
+          "source_url": "https://static.tp-link.com/2020/202008/20200828/SDN%20Smart%20Switch_T16.pdf",
+          "verified_in_pdf": true
+        }
+      ],
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    },
+    {
+      "id": "BL-01",
+      "rule_code": "calendar_bid_security_days",
+      "title": "Hiệu lực bảo lãnh dự thầu",
+      "group": "Bảo lãnh",
+      "status": "fail",
+      "page_number": 8,
+      "requirement": "Ít nhất 120 ngày từ ngày đóng thầu",
+      "source": "Thư bảo lãnh",
+      "source_file": "thu_bao_lanh_nhap.pdf",
+      "draftPage": 1,
+      "value": "110 ngày từ ngày đóng thầu",
+      "reason": "Thư bảo lãnh thiếu 10 ngày hiệu lực so với yêu cầu. Cần rà lại trước khi nộp.",
+      "action": "Đề nghị ngân hàng cấp lại thư bảo lãnh đạt thời hạn tối thiểu theo E-HSMT. Chuyên viên cần xác minh mẫu bảo lãnh, bên thụ hưởng, số tiền, chữ ký và quy định làm rõ hoặc gia hạn áp dụng cho gói thầu.",
+      "correction": "120 ngày từ ngày đóng thầu",
+      "check_detail": {
+        "passed": false,
+        "status": "fail",
+        "closing_date": "2026-12-28",
+        "guarantee_expiry": "2027-04-17",
+        "required_days": 120,
+        "actual_days": 110,
+        "deficit_days": 10
+      },
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    },
+    {
+      "id": "KT-02",
+      "rule_code": "hitl_missing_license_channels",
+      "title": "Bản quyền quản lý camera",
+      "group": "Kỹ thuật",
+      "status": "review",
+      "page_number": 36,
+      "requirement": "Kích hoạt đủ 24 kênh khi bàn giao",
+      "source": "Bảng chào giá",
+      "source_file": "bang_chao_gia_nhap.pdf",
+      "draftPage": 3,
+      "value": "Chưa ghi số kênh bản quyền",
+      "reason": "Báo giá có liệt kê phần mềm quản lý nhưng chưa ghi rõ số kênh đã kích hoạt.",
+      "action": "Đối chiếu phụ lục bản quyền với nhà cung cấp B và xác nhận phí kích hoạt đủ 24 kênh đã nằm trong giá vốn.",
+      "correction": "Đã xác nhận bản quyền 24 kênh",
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    },
+    {
+      "id": "KT-03",
+      "rule_code": "numeric_gte_ports",
+      "title": "Số cổng mạng hỗ trợ PoE",
+      "group": "Kỹ thuật",
+      "status": "pass",
+      "page_number": 32,
+      "requirement": "Tối thiểu 24 cổng PoE",
+      "source": "Catalogue Cisco",
+      "source_file": "cisco_cat1300_hi.pdf",
+      "draftPage": 9,
+      "value": "24 cổng PoE",
+      "reason": "Cả hai mã thiết bị chuyển mạch đều có đủ 24 cổng cấp nguồn PoE.",
+      "check_detail": {
+        "status": "pass",
+        "passed": true,
+        "req_normalized": 24,
+        "draft_normalized": 24,
+        "base_unit": "ports",
+        "delta": 0
+      },
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    },
+    {
+      "id": "HS-01",
+      "rule_code": "hitl_warranty_onsite_scope",
+      "title": "Thời hạn bảo hành",
+      "group": "Thương mại",
+      "status": "review",
+      "page_number": 41,
+      "requirement": "Bảo hành tại chỗ trong 36 tháng",
+      "source": "Cam kết bảo hành",
+      "source_file": "cam_ket_bao_hanh.pdf",
+      "draftPage": 2,
+      "value": "36 tháng, chưa rõ địa điểm",
+      "reason": "Thời hạn đạt 36 tháng nhưng chưa ghi rõ cam kết thực hiện tại địa điểm lắp đặt.",
+      "action": "Yêu cầu nhà cung cấp xác nhận phạm vi bảo hành tại chỗ và rà lại chi phí triển khai.",
+      "correction": "36 tháng tại địa điểm lắp đặt",
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    },
+    {
+      "id": "BL-02",
+      "rule_code": "bid_security_amount_and_words",
+      "title": "Giá trị bảo lãnh dự thầu",
+      "group": "Bảo lãnh",
+      "status": "pass",
+      "page_number": 8,
+      "requirement": "Tối thiểu 15.000.000 đồng, khớp số và chữ",
+      "source": "Thư bảo lãnh",
+      "source_file": "thu_bao_lanh_nhap.pdf",
+      "draftPage": 1,
+      "value": "15.000.000 đồng",
+      "reason": "Giá trị bảo lãnh đạt ngưỡng tối thiểu và khớp giữa phần số với phần chữ.",
+      "check_detail": {
+        "amount": {
+          "status": "pass",
+          "passed": true,
+          "req_normalized": 15000000,
+          "draft_normalized": 15000000,
+          "base_unit": "VND",
+          "delta": 0
+        },
+        "words_cross_check": {
+          "passed": true,
+          "status": "pass",
+          "amount_vnd": 15000000,
+          "parsed_words_vnd": 15000000,
+          "words_vi": "Mười lăm triệu đồng chẵn"
+        }
+      },
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    },
+    {
+      "id": "HS-02",
+      "rule_code": "numeric_lte_delivery_days",
+      "title": "Tiến độ bàn giao",
+      "group": "Thương mại",
+      "status": "pass",
+      "page_number": 14,
+      "requirement": "Trong 45 ngày kể từ khi hợp đồng có hiệu lực",
+      "source": "Kế hoạch triển khai",
+      "source_file": "ke_hoach_trien_khai.pdf",
+      "draftPage": 2,
+      "value": "40 ngày kể từ khi hợp đồng có hiệu lực",
+      "reason": "Tiến độ dự kiến sớm hơn yêu cầu 5 ngày.",
+      "check_detail": {
+        "status": "pass",
+        "passed": true,
+        "req_normalized": 45,
+        "draft_normalized": 40,
+        "base_unit": "days",
+        "delta": 5
+      },
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    },
+    {
+      "id": "KT-04",
+      "rule_code": "numeric_gte_camera_mp",
+      "title": "Độ phân giải camera",
+      "group": "Kỹ thuật",
+      "status": "pass",
+      "page_number": 35,
+      "requirement": "Tối thiểu 4 MP",
+      "source": "Bảng hàng kỹ thuật",
+      "source_file": "bang_hang_ky_thuat.pdf",
+      "draftPage": 3,
+      "value": "4 MP",
+      "reason": "Độ phân giải bằng đúng ngưỡng tối thiểu.",
+      "check_detail": {
+        "status": "pass",
+        "passed": true,
+        "req_normalized": 4,
+        "draft_normalized": 4,
+        "base_unit": "MP",
+        "delta": 0
+      },
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    },
+    {
+      "id": "HS-03",
+      "rule_code": "crossdoc_webform_pdf_qty",
+      "title": "Số lượng camera",
+      "group": "Biểu mẫu",
+      "status": "pass",
+      "page_number": 12,
+      "requirement": "24 camera IP, khớp Webform và PDF",
+      "source": "Bảng chào giá",
+      "source_file": "bang_chao_gia_nhap.pdf",
+      "draftPage": 3,
+      "value": "24 camera IP",
+      "reason": "Số lượng trên Webform và PDF khớp nhau, chỉ khai một hãng cho mỗi dòng, có đúng tên bên mời thầu và không sót tên cũ.",
+      "check_detail": {
+        "webform_pdf_qty_match": true,
+        "oem_declared": true,
+        "single_oem_per_line_ok": true,
+        "expected_employer": "Ban Quản lý dự án CNTT",
+        "employer_found_in_draft": true,
+        "stale_employer_hits": [],
+        "status": "pass",
+        "passed": true
+      },
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    },
+    {
+      "id": "KT-05",
+      "rule_code": "numeric_gte_storage_tb",
+      "title": "Dung lượng lưu trữ",
+      "group": "Kỹ thuật",
+      "status": "pass",
+      "page_number": 37,
+      "requirement": "Tối thiểu 12 TB hữu dụng",
+      "source": "Bảng hàng kỹ thuật",
+      "source_file": "bang_hang_ky_thuat.pdf",
+      "draftPage": 4,
+      "value": "16 TB hữu dụng",
+      "reason": "Dung lượng hữu dụng cao hơn mức tối thiểu 4 TB.",
+      "check_detail": {
+        "status": "pass",
+        "passed": true,
+        "req_normalized": 12000000,
+        "draft_normalized": 16000000,
+        "base_unit": "MB",
+        "delta": 4000000
+      },
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    },
+    {
+      "id": "KT-06",
+      "rule_code": "exact_ingress_rating",
+      "title": "Chuẩn bảo vệ ngoài trời",
+      "group": "Kỹ thuật",
+      "status": "pass",
+      "page_number": 35,
+      "requirement": "IP67",
+      "source": "Bảng hàng kỹ thuật",
+      "source_file": "bang_hang_ky_thuat.pdf",
+      "draftPage": 3,
+      "value": "IP67",
+      "reason": "Chuẩn bảo vệ ngoài trời trùng khớp yêu cầu trong Chương V.",
+      "check_detail": {
+        "status": "pass",
+        "passed": true,
+        "required": "IP67",
+        "offered": "IP67"
+      },
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    },
+    {
+      "id": "HS-04",
+      "rule_code": "numeric_gte_bid_validity_days",
+      "title": "Hiệu lực hồ sơ dự thầu",
+      "group": "Biểu mẫu",
+      "status": "pass",
+      "page_number": 9,
+      "requirement": "Tối thiểu 90 ngày",
+      "source": "Đơn dự thầu",
+      "source_file": "don_du_thau_webform.pdf",
+      "draftPage": 1,
+      "value": "90 ngày",
+      "reason": "Thời hạn trong đơn dự thầu đáp ứng yêu cầu tối thiểu.",
+      "check_detail": {
+        "status": "pass",
+        "passed": true,
+        "req_normalized": 90,
+        "draft_normalized": 90,
+        "base_unit": "days",
+        "delta": 0
+      },
+      "deterministic": true,
+      "evaluation_mode": "fixture_demo_bt_2026_018"
+    }
+  ],
+  "compliance_disclaimer": "Theo chính sách dự án, công cụ chỉ đối chiếu và đề xuất. Chuyên viên xác minh quy định từng gói, phê duyệt thay đổi và tự nộp hồ sơ."
+}
