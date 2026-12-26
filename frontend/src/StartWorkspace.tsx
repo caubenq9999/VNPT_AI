@@ -387,6 +387,7 @@ export function DualPdfPicker({
   const [reqFile, setReqFile] = useState<PdfInputSource | null>(null)
   const [draftFile, setDraftFile] = useState<PdfInputSource | null>(null)
   const [dragSlot, setDragSlot] = useState<'req' | 'draft' | null>(null)
+  const defaultEhsmt = bundledEhsmtPdfs.find(i => i.id === 'IB2600552382') ?? bundledEhsmtPdfs[0]
 
   function handleReqPicked(file: File) {
     if (/\.json$/i.test(file.name)) {
@@ -469,11 +470,28 @@ export function DualPdfPicker({
           <FileText size={16} />
           <span>{reqFile.fileName}</span>
           <button type="button" className="icon" aria-label="Bỏ file E-HSMT" onClick={() => setReqFile(null)}><X size={14} /></button>
-        </div> : <button type="button" className="slotDropBtn" onClick={() => reqInput.current?.click()}>
-          <FileUp size={22} />
-          <strong>Kéo thả hoặc chọn E-HSMT (.pdf / .json)</strong>
-          <small>Tối đa 15 MB PDF · 5 MB JSON</small>
-        </button>}
+        </div> : <>
+          <button type="button" className="slotDropBtn" onClick={() => reqInput.current?.click()}>
+            <FileUp size={22} />
+            <strong>Kéo thả hoặc chọn E-HSMT (.pdf / .json)</strong>
+            <small>Tối đa 15 MB PDF · 5 MB JSON</small>
+          </button>
+          {defaultEhsmt && <button
+            type="button"
+            className="slotQuickBtn"
+            onClick={() => {
+              intake.setError('')
+              setReqFile({
+                url: defaultEhsmt.url,
+                fileName: defaultEhsmt.fileName,
+                packageIdHint: defaultEhsmt.id,
+                titleHint: defaultEhsmt.title,
+              })
+            }}
+          >
+            <FileText size={13} /> Dùng nhanh E-HSMT thật ({defaultEhsmt.id})
+          </button>}
+        </>}
       </div>
 
       <div
@@ -506,7 +524,10 @@ export function DualPdfPicker({
           <button
             type="button"
             className="slotQuickBtn"
-            onClick={() => setDraftFile({ url: demoHsdtPdfUrl, fileName: demoHsdtFileName })}
+            onClick={() => {
+              intake.setError('')
+              setDraftFile({ url: demoHsdtPdfUrl, fileName: demoHsdtFileName })
+            }}
           >
             <Files size={13} /> Dùng nhanh E-HSDT giả lập (IB2600552382)
           </button>

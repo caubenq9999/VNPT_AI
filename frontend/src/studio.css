@@ -347,5 +347,25 @@ dialog.wideDialog .dialogBody { padding:16px 18px; }
  .dualUploadGrid { grid-template-columns:1fr; }
 }
 
+/* First-visit onboarding tutorial modal */
+.tutLead { display:grid; gap:7px; margin:8px 0 14px; }
+.tutLead .techBadge { width:max-content; }
+.tutLead p { margin:0; font-size:13.5px; color:#425577; line-height:1.45; }
+.tutSteps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.tutCard { padding:14px 15px; border-radius:14px; background:linear-gradient(155deg,#f5f8ff,#fbf9ff); border:1px solid #dce5f6; display:grid; gap:8px; align-content:start; }
+.tutCardTop { display:flex; align-items:center; justify-content:space-between; color:#2357dc; }
+.tutBadge { width:26px; height:26px; border-radius:999px; display:grid; place-items:center; background:#2357dc; color:#fff; font-size:13px; font-weight:750; }
+.tutCard h3 { margin:0; font-size:14px; color:#182b52; line-height:1.35; }
+.tutCard p { margin:0; font-size:12.5px; color:#4b5e7e; line-height:1.48; }
+.tutTips { display:grid; gap:6px; margin:12px 0 2px; padding:11px 13px; border-radius:12px; background:#f7f9fe; border:1px solid #e1e8f5; font-size:12.5px; color:#2c3f64; }
+.tutTips > div { display:flex; align-items:center; gap:8px; line-height:1.42; }
+.tutTips svg { color:#2c56d6; flex:none; }
+.tutFooter { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:16px; padding-top:12px; border-top:1px solid #e3e9f4; }
+.tutCheck { display:inline-flex; align-items:center; gap:8px; font-size:12.5px; color:#425577; cursor:pointer; }
+.tutCheck input { width:16px; height:16px; accent-color:#2357dc; cursor:pointer; }
+@media(max-width:780px) {
+ .tutSteps { grid-template-columns:1fr; }
+}
+
 
 

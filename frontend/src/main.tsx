@@ -31,6 +31,7 @@ import { LayoutGroup, MotionConfig } from 'framer-motion'
 import { SESSION_KEY, TenderProvider, formatDeadline, useTender } from './TenderData'
 import { Copilot } from './Copilot'
 import StartWorkspace from './StartWorkspace'
+import { WelcomeTutorial, WELCOME_STORAGE_KEY, shouldShowWelcomeTutorial } from './WelcomeTutorial'
 const ImportTender = lazy(() => import('./ImportTender'))
 import './style.css'
 import './studio.css'
@@ -134,6 +135,7 @@ function Workspace() {
   const docs = documents.filter(doc => matches(doc.title) && (source === 'sample' || doc.key !== 'catalog'))
   const [menu, setMenu] = useState(false)
   const [panel, setPanel] = useState<Panel | null>(null)
+  const [showWelcome, setShowWelcome] = useState(() => !sessionActive && shouldShowWelcomeTutorial())
   const [citeTarget, setCiteTarget] = useState<string | undefined>(undefined)
 
   const [fixed, setFixed] = useState<string[]>(() => Array.isArray(initialSession.fixed) ? initialSession.fixed : [])
@@ -476,7 +478,18 @@ function Workspace() {
     {sessionActive && <Copilot screen={pages[page].label} finding={agentFinding || undefined} fixed={!!agentFinding && fixed.includes(agentFinding.id)} reduced={paused}
       results={results} choose={strategy.choose} openEmail={() => { location.hash = 'digest'; setEmailOpen(true) }} />}
     {importing && <Suspense fallback={<Dialog title="Quét PDF E-HSMT / Nhập JSON" close={() => setImporting(false)}>Đang tải…</Dialog>}><ImportTender close={() => setImporting(false)} /></Suspense>}
-    {panel && (panel === 'requirements' || panel === 'proposal' || panel === 'catalog'
+    {showWelcome && !panel && <WelcomeTutorial
+      firstVisit
+      onClose={dontShow => {
+        if (dontShow) {
+          try { window.localStorage.setItem(WELCOME_STORAGE_KEY, '1') } catch { /* ignore */ }
+        }
+        setShowWelcome(false)
+      }}
+    />}
+    {panel && (panel === 'help'
+      ? <WelcomeTutorial onClose={() => setPanel(null)} />
+      : (panel === 'requirements' || panel === 'proposal' || panel === 'catalog'
       ? <Dialog wide title="Trình xem trích dẫn & tài liệu" close={() => setPanel(null)}>
         <CiteViewer
           initialMode={panel}
@@ -494,15 +507,6 @@ function Workspace() {
             setPanel(null)
             resetToBlank()
           }}>Quay về màn hình trống</button>
-        </>}
-        {panel === 'help' && <>
-          <p>Phiên bản online chạy độc lập 100% trên trình duyệt bằng bộ dữ liệu đã kiểm chứng schema <code>1.1</code> và công cụ quét PDF <b>PDF.js</b>. Khi chạy local cùng FastAPI (<code>127.0.0.1:8000</code>) hoặc cấu hình <code>VITE_API_BASE</code>, giao diện tự động nâng cấp lên dữ liệu API trực tiếp.</p>
-          <ol>
-            <li>Bấm <b>Quét PDF / JSON</b> để tải bất kỳ file E-HSMT <code>.pdf</code> nào (hoặc 1 chạm quét 3 file e-GP thật có sẵn) — Smart Page Router tách text gốc, gắn cờ trang scan và mở lại đúng số trang trong trình xem trích dẫn.</li>
-            <li>Ở <b>Kiểm tra hồ sơ</b>, rà soát từng tiêu chí, mở đối chiếu trang PDF kiểu Overleaf và xác nhận thủ công.</li>
-            <li>Ở <b>Tối ưu giá</b> và <b>Mô phỏng cạnh tranh</b>, chuyển đổi báo giá A/B, chế độ <code>e-GP</code> / <code>Mẫu</code>, số lượt 1.000–10.000 và độ nhạy mức giảm.</li>
-            <li>Ở <b>Bản tin &amp; quyết định</b>, nhập tên người duyệt và ghi chú để lưu <b>Audit Trail</b> (xuất kèm CSV).</li>
-          </ol>
         </>}
         {panel === 'transparency' && <div className="transparencyBody">
           <div className="transparencyGrid">
@@ -538,7 +542,7 @@ function Workspace() {
             </ul>
           </div>
         </div>}
-      </Dialog>)}
+      </Dialog>))}
   </div></LayoutGroup></MotionConfig>
 }
 
