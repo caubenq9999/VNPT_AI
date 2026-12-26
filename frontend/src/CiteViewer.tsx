@@ -81,7 +81,7 @@ const catalogBookmarks: CatalogBookmark[] = [
 ]
 
 export function CiteViewer({ initialMode, initialFindingId, fixed, onJumpAudit }: CiteViewerProps) {
-  const { data: { project, findings }, source, tech2 } = useTender()
+  const { data: { project, findings }, source, uploadedPdf, uploadedDraftPdf, tech2 } = useTender()
   const [mode, setMode] = useState<DocMode>(source !== 'sample' && initialMode === 'catalog' ? 'requirements' : initialMode)
   const [reqSource, setReqSource] = useState<'demo' | 'egp'>('demo')
   const [query, setQuery] = useState('')
@@ -149,6 +149,10 @@ export function CiteViewer({ initialMode, initialFindingId, fixed, onJumpAudit }
   }, [mode, reqSource, activeFinding.id])
 
   const isRealCiscoProposal = source === 'sample' && mode === 'proposal' && activeFinding.source === 'Catalogue Cisco'
+  const isUploadedPdfReq = source === 'pdf' && !!uploadedPdf && mode === 'requirements'
+  const uploadedPdfUrl = isUploadedPdfReq ? `${uploadedPdf.url}#page=${activeFinding.page_number}&view=FitH` : undefined
+  const isUploadedPdfDraft = source === 'pdf' && !!uploadedDraftPdf && mode === 'proposal'
+  const uploadedDraftPdfUrl = isUploadedPdfDraft ? `${uploadedDraftPdf.url}#page=${activeFinding.draftPage}&view=FitH` : undefined
   const egpPdfUrl = tenderPage(activeEgp.ehsmt_file, activeEgp.page_number)
   const egpEmbedUrl = egpPdfUrl ? `${egpPdfUrl}&view=FitH` : undefined
   const ciscoProposalPdfUrl = `${ciscoPdfBase}#page=${ciscoJumpPage}&view=FitH`
@@ -252,6 +256,28 @@ export function CiteViewer({ initialMode, initialFindingId, fixed, onJumpAudit }
           <div className="citeQuote"><b>[{activeEgp.package_id} · tr.{activeEgp.page_number}]</b> {activeEgp.requirement_text}</div>
           {egpEmbedUrl ? <iframe key={egpEmbedUrl} src={egpEmbedUrl} title={activeEgp.ehsmt_file} className="pdfEmbed" />
             : <div className="paperSheet"><p>Không tìm thấy file PDF cục bộ cho <code>{activeEgp.ehsmt_file}</code>.</p></div>}
+        </> : (isUploadedPdfReq && uploadedPdf && uploadedPdfUrl ? <>
+          <div className="citeToolbar">
+            <div className="citeFileTitle"><FileText /> <b>{uploadedPdf.fileName}</b> <span className="citePagePill">Trang {activeFinding.page_number}</span></div>
+            <a className="textLink" href={uploadedPdfUrl} target="_blank" rel="noreferrer">Mở tab mới <ExternalLink /></a>
+          </div>
+          <div className="citeQuote"><b>[{activeFinding.id} · tr.{activeFinding.page_number}]</b> {activeFinding.requirement}</div>
+          <iframe key={uploadedPdfUrl} src={uploadedPdfUrl} title={uploadedPdf.fileName} className="pdfEmbed" />
+          <div className="citeFooter">
+            <button type="button" className="secondary" onClick={() => setMode('proposal')}><ArrowLeftRight /> Xem trạng thái bản nháp</button>
+            <button type="button" className="primary" onClick={() => onJumpAudit(activeFinding.id)}>Đi tới tiêu chí {activeFinding.id} <ArrowUpRight /></button>
+          </div>
+        </> : (isUploadedPdfDraft && uploadedDraftPdf && uploadedDraftPdfUrl ? <>
+          <div className="citeToolbar">
+            <div className="citeFileTitle"><FileSpreadsheet /> <b>{uploadedDraftPdf.fileName}</b> <span className="citePagePill">Trang {activeFinding.draftPage}</span></div>
+            <a className="textLink" href={uploadedDraftPdfUrl} target="_blank" rel="noreferrer">Mở tab mới <ExternalLink /></a>
+          </div>
+          <div className="citeQuote"><b>[{activeFinding.id} · tr.{activeFinding.draftPage}]</b> {activeIsFixed ? activeFinding.correction : activeFinding.value}</div>
+          <iframe key={uploadedDraftPdfUrl} src={uploadedDraftPdfUrl} title={uploadedDraftPdf.fileName} className="pdfEmbed" />
+          <div className="citeFooter">
+            <button type="button" className="secondary" onClick={() => setMode('requirements')}><ArrowLeftRight /> Xem E-HSMT (tr.{activeFinding.page_number})</button>
+            <button type="button" className="primary" onClick={() => onJumpAudit(activeFinding.id)}>Đi tới tiêu chí {activeFinding.id} <ArrowUpRight /></button>
+          </div>
         </> : (isRealCiscoProposal ? <>
           <div className="citeToolbar">
             <div className="citeFileTitle"><FileSpreadsheet /> <b>cisco_cat1300_hi.pdf</b> <span className="citePagePill">Trang {ciscoJumpPage}</span></div>
@@ -319,7 +345,7 @@ export function CiteViewer({ initialMode, initialFindingId, fixed, onJumpAudit }
               Đi tới tiêu chí {activeFinding.id} <ArrowUpRight />
             </button>
           </div>
-        </>))}
+        </>))))}
       </section>
     </div>
   </div>

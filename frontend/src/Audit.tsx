@@ -1,9 +1,9 @@
-import { lazy, Suspense, useEffect, useState } from 'react'
+import { useEffect, useRef, useState, lazy, Suspense } from 'react'
 import {
   ArrowUpRight, Check, ChevronRight, X,
-  Download, FileSearch, FileText, ListChecks, RotateCcw, ScanLine, Search, Sparkles, TriangleAlert,
+  Download, FileSearch, FileText, FileUp, Files, ListChecks, RotateCcw, ScanLine, Search, Sparkles, TriangleAlert,
 } from 'lucide-react'
-import { ciscoEvidence, tenderPage } from './tech1Data'
+import { ciscoEvidence, demoHsdtFileName, demoHsdtPdfUrl, tenderPage } from './tech1Data'
 import { statuses, type Finding, type Status } from './data'
 import { Dialog, download } from './ui'
 
@@ -46,12 +46,13 @@ function Evidence({ item, done, toggle, onOpenCite }: {
   const [confirm, setConfirm] = useState(false)
   const [source, setSource] = useState<'requirement' | 'draft' | null>(null)
   const check = item.minimumCheck
-  const isCisco = useTender().source === 'sample' && item.source === 'Catalogue Cisco'
+  const isSample = useTender().source === 'sample'
+  const isCisco = isSample && item.source === 'Catalogue Cisco'
   const detail = item.check_detail
-  const bl01Dates = item.id === 'BL-01' && detail && typeof detail.closing_date === 'string' && typeof detail.guarantee_expiry === 'string'
+  const bl01Dates = isSample && item.id === 'BL-01' && detail && typeof detail.closing_date === 'string' && typeof detail.guarantee_expiry === 'string'
     ? { closing: formatIsoDateVn(detail.closing_date), expiry: formatIsoDateVn(detail.guarantee_expiry) }
     : null
-  const bl02Words = item.id === 'BL-02' && detail && detail.words_cross_check && typeof detail.words_cross_check === 'object'
+  const bl02Words = isSample && item.id === 'BL-02' && detail && detail.words_cross_check && typeof detail.words_cross_check === 'object'
     ? detail.words_cross_check as Record<string, unknown>
     : null
 
@@ -81,17 +82,17 @@ function Evidence({ item, done, toggle, onOpenCite }: {
     </div> : <p className="reason">{done ? 'Đã xác nhận xử lý trong hồ sơ mẫu.' : item.reason}</p>}
     {item.action && !done && <div className="recommend">
       <b><Sparkles />Đề xuất xử lý</b>
-      <p>{item.id === 'KT-01'
+      <p>{isSample && item.id === 'KT-01'
         ? <><mark>C1300-24FP-4G</mark> · 370–375 W (đạt ≥ 250 W). Xác nhận chênh 5 W với hãng hoặc xem Ubiquiti / TP-Link.</>
         : <>{item.suggestedModel && <><mark>{item.suggestedModel}</mark> · </>}{item.action}</>}</p>
     </div>}
     {(item.rule_code || item.source_file || (item.evidence_refs && item.evidence_refs.length > 0) || (item.verified_alternatives && item.verified_alternatives.length > 0) || bl01Dates || bl02Words) && <details className="compactDetails">
-      <summary>{item.id === 'KT-01' ? 'Nguồn đối chiếu & 2 hãng thay thế' : 'Chi tiết quy tắc & nguồn'}</summary>
+      <summary>{isSample && item.id === 'KT-01' ? 'Nguồn đối chiếu & 2 hãng thay thế' : 'Chi tiết quy tắc & nguồn'}</summary>
       {(item.rule_code || item.source_file) && <div className="ruleMeta">
         {item.rule_code && <code>{item.rule_code}</code>}
         {item.source_file && <span>{item.source_file}</span>}
       </div>}
-      {item.id === 'KT-01' && item.action && <p className="metaNote">{item.action}</p>}
+      {isSample && item.id === 'KT-01' && item.action && <p className="metaNote">{item.action}</p>}
       {bl01Dates && <p className="metaNote">Đối chiếu ngày lịch GMT+7: đóng thầu <b>{bl01Dates.closing}</b> → hết hạn bảo lãnh <b>{bl01Dates.expiry}</b>.</p>}
       {bl02Words && typeof bl02Words.words_vi === 'string' && <p className="metaNote">
         Khớp số và chữ: <b>{Number(bl02Words.amount_vnd ?? 0).toLocaleString('vi-VN')} ₫</b> ↔ “{bl02Words.words_vi}”.
@@ -173,7 +174,33 @@ function Xray() {
 }
 
 export function Audit({ target, fixed, onChange, onInspect, onOpenCite }: AuditProps) {
-  const { data: { findings }, source, tech2 } = useTender()
+  const { data, source, uploadedPdf, uploadedDraftPdf, attachDraftPdf, tech2 } = useTender()
+  const { findings } = data
+  const draftFileInput = useRef<HTMLInputElement>(null)
+  const [draftBusy, setDraftBusy] = useState('')
+  const [draftError, setDraftError] = useState('')
+
+  async function runInlineDraftCompare(bytes: ArrayBuffer, fileName: string, existingUrl?: string) {
+    setDraftError('')
+    setDraftBusy(`Đang đối chiếu ${fileName}…`)
+    try {
+      const { compareDraftPdfBytes } = await import('./pdfScanner')
+      const res = await compareDraftPdfBytes(data, bytes, fileName, {
+        existingUrl,
+        onProgress: ev => setDraftBusy(ev.detail),
+      })
+      attachDraftPdf(res.tender, {
+        url: res.pdfUrl,
+        fileName: res.fileName,
+        isObjectUrl: res.isObjectUrl,
+        stats: res.stats,
+      })
+    } catch (e) {
+      setDraftError(e instanceof Error ? e.message : 'Không đối chiếu được file E-HSDT')
+    } finally {
+      setDraftBusy('')
+    }
+  }
   const [filter, setFilter] = useState<Filter>(target === 'passed' ? 'pass' : 'all')
   const linked = findings.find(f => f.id === target)
   const [selected, setSelected] = useState(linked?.id ?? findings[0].id)
@@ -203,10 +230,14 @@ export function Audit({ target, fixed, onChange, onInspect, onOpenCite }: AuditP
     setFilter('all')
     setMobileDetail(false)
   }
+  const awaitingDraft = source === 'pdf' && !uploadedDraftPdf && count('pass') === 0 && count('fail') === 0
   return <>
     <div className="metrics">
       <motion.button layoutId="audit-kpi" className="metric overview" title="Xem tất cả tiêu chí" aria-pressed={filter === 'all' && !xray} onClick={() => selectFilter('all')}>
-        <div className="between"><strong>{Math.round(ratio)}%</strong><span>Đạt {count('pass')}/{findings.length} tiêu chí</span></div>
+        <div className="between">
+          <strong>{awaitingDraft ? `${findings.length}/${findings.length}` : `${Math.round(ratio)}%`}</strong>
+          <span>{awaitingDraft ? 'Đã trích xuất · chờ đối chiếu' : `Đạt ${count('pass')}/${findings.length} tiêu chí`}</span>
+        </div>
         <div className="segments" aria-hidden="true">{metrics.map(({ key }) =>
           Array.from({ length: count(key) }, (_, i) => <i key={key + i} className={key} />)
         )}</div>
@@ -228,6 +259,63 @@ export function Audit({ target, fixed, onChange, onInspect, onOpenCite }: AuditP
       <button aria-pressed={!xray} onClick={() => setXray(false)}><ListChecks />Ma trận đối chiếu</button>
       <button aria-pressed={xray} onClick={() => setXray(true)}><ScanLine />Spec X-Ray</button>
     </div>
+    {source === 'pdf' && uploadedPdf && <div className={'scanBanner ' + (uploadedPdf.stats.scanPages > 0 ? 'hasScan' : 'doneScan')}>
+      <div>
+        <b><Check size={15} /> {uploadedDraftPdf ? 'Đã đối chiếu 2 PDF' : 'Đã quét xong'} · {uploadedPdf.fileName}{uploadedDraftPdf ? ` ↔ ${uploadedDraftPdf.fileName}` : ''}</b>
+        <span>
+          {uploadedDraftPdf
+            ? <>
+              <b>{uploadedDraftPdf.stats.passed}</b> Đạt · <b>{uploadedDraftPdf.stats.failed}</b> Không đạt · <b>{uploadedDraftPdf.stats.review}</b> Cần kiểm tra
+              {' · '}Hoàn tất trong <b>{(uploadedDraftPdf.stats.elapsedMs / 1000).toFixed(1).replace('.', ',')} giây</b>
+            </>
+            : <>
+              {uploadedPdf.stats.totalPages} trang ({uploadedPdf.stats.textPages} text · {uploadedPdf.stats.scanPages} scan)
+              {' · '}Tách <b>{uploadedPdf.stats.extractedCount}</b> tiêu chí · <b>100% có số trang gốc</b>
+              {' · '}Hoàn tất trong <b>{(uploadedPdf.stats.elapsedMs / 1000).toFixed(1).replace('.', ',')} giây</b>
+            </>}
+        </span>
+      </div>
+      <div className="scanBannerActions">
+        <small className="scanHint">
+          {draftBusy || (uploadedDraftPdf
+            ? 'Bấm thẻ E-HSMT hoặc E-HSDT ở khung phải để mở song song đúng trang PDF gốc.'
+            : 'Tải thêm E-HSDT / Catalogue (.pdf) để tự động chấm Đạt / Không đạt, hoặc bấm từng thẻ để xem PDF gốc.')}
+        </small>
+        <div className="scanBtns">
+          <input
+            ref={draftFileInput}
+            type="file"
+            accept=".pdf,application/pdf"
+            hidden
+            onChange={e => {
+              const file = e.target.files?.[0]
+              e.target.value = ''
+              if (!file) return
+              if (file.size > 15 * 1024 * 1024) { setDraftError('File E-HSDT vượt giới hạn 15 MB'); return }
+              void file.arrayBuffer().then(bytes => runInlineDraftCompare(bytes, file.name))
+            }}
+          />
+          <button type="button" className="slotQuickBtn" disabled={!!draftBusy} onClick={() => draftFileInput.current?.click()}>
+            <FileUp size={13} /> {uploadedDraftPdf ? 'Đổi file E-HSDT (.pdf)' : 'Tải E-HSDT / Catalogue (.pdf)'}
+          </button>
+          {!uploadedDraftPdf && <button
+            type="button"
+            className="slotQuickBtn"
+            disabled={!!draftBusy}
+            onClick={() => {
+              setDraftBusy('Đang nạp E-HSDT giả lập…')
+              void fetch(demoHsdtPdfUrl).then(r => r.arrayBuffer()).then(bytes => runInlineDraftCompare(bytes, demoHsdtFileName, demoHsdtPdfUrl))
+            }}
+          >
+            <Files size={13} /> Đối chiếu E-HSDT giả lập mẫu
+          </button>}
+        </div>
+      </div>
+      {draftError && <small className="scanWarn"><TriangleAlert size={14} /> {draftError}</small>}
+      {uploadedPdf.stats.scanPages > 0 && <small className="scanWarn">
+        <TriangleAlert size={14} /> Có {uploadedPdf.stats.scanPages} trang scan — đã gắn cờ <code>OCR-01</code> chờ VNPT SmartReader, không tự suy đoán.
+      </small>}
+    </div>}
     {xray ? (source === 'sample' ? <Suspense fallback={<p>Đang mở Spec X-Ray…</p>}><Tech1Xray /></Suspense> : <Xray />) : <>
       <div className="split audit">
         <section className="card matrix">

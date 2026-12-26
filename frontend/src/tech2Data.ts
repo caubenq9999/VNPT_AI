@@ -6,7 +6,9 @@ import emailPreviewHtmlSample from '../../backend/samples/daily_email_preview.ht
 import { benchmark } from './tech1Data'
 import type { EvidenceRef, Finding, Status, VerifiedAlternative } from './data'
 
-export const API_BASE = (import.meta.env.VITE_API_BASE as string | undefined)?.replace(/\/+$/, '') || 'http://127.0.0.1:8000/api/v1'
+const envApiBase = (import.meta.env.VITE_API_BASE as string | undefined)?.trim().replace(/\/+$/, '')
+const isLocalHost = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+export const API_BASE = envApiBase || (isLocalHost ? 'http://127.0.0.1:8000/api/v1' : '')
 
 export type AuditPayload = typeof auditSample
 export type TcoPayload = typeof tcoSample
@@ -317,6 +319,7 @@ export function digestUpdateKey(date: string, version: number, u: { type: string
 }
 
 export async function probeBackendHealth(parentSignal?: AbortSignal): Promise<{ ok: boolean, data_mode: string }> {
+  if (!API_BASE) return { ok: false, data_mode: 'static-client-engine' }
   const controller = new AbortController()
   const timer = window.setTimeout(() => controller.abort(), 1200)
   const onParentAbort = () => controller.abort()

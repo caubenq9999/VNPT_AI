@@ -95,7 +95,7 @@ function Catalogue() {
 }
 
 export default function Overview(props: Props) {
-  const { remaining, results, tier, mcMode } = props
+  const { remaining, results, tier, mcMode, count } = props
   const selected = results[tier]
   const { data: { project, findings, costs }, source } = useTender()
   const savings = costs.map(c => c.baseline - c.optimized)
@@ -104,7 +104,7 @@ export default function Overview(props: Props) {
   const metrics = [
     { label: 'Giá chào', value: selected.price + ' triệu', note: selected.name, icon: Wallet, href: '#cost',
       tag: 'Giảm ' + money((1 - selected.price / project.budget) * 100) + '%', title: 'So với giá gói thầu' },
-    { label: 'Lãi kỳ vọng', value: money2(selected.profit) + ' triệu', note: mcMode === 'egp' ? 'e-GP · 10k' : 'Mô phỏng', icon: ChartSpline, href: '#simulation',
+    { label: 'Lãi kỳ vọng', value: money2(selected.profit) + ' triệu', note: source === 'sample' ? (mcMode === 'egp' ? 'e-GP · ' + (count / 1000) + 'k' : 'Mẫu · ' + (count / 1000) + 'k') : 'Mô phỏng', icon: ChartSpline, href: '#simulation',
       danger: selected.profit < 0, tag: money2(selected.win) + '% thắng', title: 'Tỷ lệ thắng mô phỏng' },
     { label: 'Tiêu chí đạt', value: passed + ' / ' + findings.length, note: 'Tiêu chí', icon: BadgeCheck, href: '#audit/passed',
       tag: money(passed / findings.length * 100) + '%', title: 'Tỷ lệ tiêu chí đạt' },
@@ -136,10 +136,11 @@ export default function Overview(props: Props) {
       <div className="plateHead"><h2>Tiêu chí cần xử lý</h2><a className="jump" href="#audit">Xem tất cả <ArrowUpRight /></a></div>
       {remaining.length ? <>
         <div className="pendingRow"><span>Tiêu chí</span><span>Nhóm</span><span>Nguồn</span><span>Trạng thái</span></div>
-        {remaining.map(f => <a className="pendingRow" key={f.id} href={'#audit/' + f.id}>
+        {remaining.slice(0, 6).map(f => <a className="pendingRow" key={f.id} href={'#audit/' + f.id}>
           <b>{f.title}</b><span>{f.group}</span><span>Trang {f.page_number}</span>
           <motion.span layoutId={'finding-' + f.id} className={'badge ' + f.status}>{statuses[f.status]}</motion.span><ChevronRight />
         </a>)}
+        {remaining.length > 6 && <a className="textLink morePending" href="#audit">Xem thêm {remaining.length - 6} tiêu chí khác <ArrowUpRight /></a>}
       </> : <a className="saving" href="#digest"><CircleCheck /> Đã xử lý hết. Xem quyết định dự thầu <ArrowUpRight /></a>}
     </section>
     <section className="card plate odds">

@@ -295,28 +295,46 @@ export function Simulation(props: SimulationProps) {
 
 const newsIcons = { audit: FilePenLine, cost: ReceiptText, simulation: ChartNoAxesCombined }
 
+export interface DecisionRecord {
+  choice: 'Go' | 'No-Go'
+  actor: string
+  note: string
+  timestamp: string
+}
+
+export interface AuditLogEntry {
+  id: string
+  time: string
+  actor: string
+  action: string
+  detail: string
+}
+
 interface DigestProps {
   result: StrategyTierResult
   preview: boolean
   onPreview: (open: boolean) => void
   remaining: Finding[]
   cost: number
-  decision: string
-  onDecision: (value: string) => void
+  decision: DecisionRecord | null
+  onDecision: (value: DecisionRecord | null) => void
+  auditLog: AuditLogEntry[]
   read: string[]
   onRead: (items: string[]) => void
 }
 
-export function Digest({ result, remaining, cost, decision, onDecision, read, onRead, preview, onPreview }: DigestProps) {
+export function Digest({ result, remaining, cost, decision, onDecision, auditLog, read, onRead, preview, onPreview }: DigestProps) {
   const { data: { project, updates, findings }, source, version, tech2 } = useTender()
   const digestDate = source === 'sample' ? marketDigest.digest_date : 'imported'
   const updateKeys = updates.map((u, idx) => digestUpdateKey(digestDate, version, u, idx))
   const risk = Math.round(remaining.length / findings.length * 100)
   const recommendation = remaining.length ? 'Tạm hoãn nộp và xử lý các tiêu chí còn mở.' : result.profit < 0 ? 'Xem lại giá chào vì lãi kỳ vọng đang âm.' : 'Có thể trình duyệt dự thầu với phương án đã chọn.'
-  const [pending, setPending] = useState('')
+  const [pending, setPending] = useState<'Go' | 'No-Go' | ''>('')
+  const [actor, setActor] = useState('Nguyễn Minh Anh — Trưởng nhóm đấu thầu')
+  const [note, setNote] = useState('')
   const blocked = remaining.length > 0
 
-  return <div className="split">
+  return <><div className="split">
     <section className="card pad">
       <div className="between">
         <h2>{source === 'sample' ? 'Bản tin ' + marketDigest.digest_date.split('-').reverse().join('/') : 'Bản tin gói thầu'}</h2>
@@ -351,27 +369,67 @@ export function Digest({ result, remaining, cost, decision, onDecision, read, on
       {blocked ? <a className="warning" href="#audit"><TriangleAlert /><span>Cần xử lý {remaining.length} tiêu chí trước khi chọn Go. <b>Mở hồ sơ ↗</b></span></a>
         : <div className="saving"><CircleCheck />Đã rà soát các tiêu chí mẫu</div>}
       {result.profit < 0 && <p className="red">Giá chào đang thấp hơn giá vốn.</p>}
-      {decision ? <motion.div initial={{ scale: .95 }} animate={{ scale: 1 }} className="decisionStamp" role="status"><b><CheckCheck /> Đã ghi nhận · {decision}</b>
-        <button className="textLink full" onClick={() => onDecision('')}>Xem xét lại</button></motion.div>
+      {decision ? <motion.div initial={{ scale: .95 }} animate={{ scale: 1 }} className="decisionStamp" role="status">
+        <b><CheckCheck /> Đã ghi nhận · {decision.choice}</b>
+        <small className="decisionMeta">{decision.actor} · {decision.timestamp}</small>
+        {decision.note && <p className="decisionNote">“{decision.note}”</p>}
+        <button className="textLink full" onClick={() => onDecision(null)}>Xem xét lại</button>
+      </motion.div>
         : <div className="decisions">
-          <button className="secondary" onClick={() => setPending('No-Go')}>No-Go</button>
-          <button className="primary" disabled={blocked} onClick={() => setPending('Go')}>Go</button>
+          <button className="secondary" onClick={() => { setNote(''); setPending('No-Go') }}>No-Go</button>
+          <button className="primary" disabled={blocked} onClick={() => { setNote(''); setPending('Go') }}>Go</button>
         </div>}
     </section>
     {pending && <Dialog title={'Xác nhận ' + pending} close={() => setPending('')}>
-      <p>Ghi nhận quyết định nội bộ cho phương án {result.name.toLowerCase()} với giá chào {result.price} triệu đồng trong phiên thử này?</p>
-      <button className="primary" onClick={() => { onDecision(pending); setPending('') }}>Xác nhận {pending}</button>
+      <p>Ghi nhận quyết định nội bộ cho phương án <b>{result.name}</b> với giá chào <b>{result.price} triệu đồng</b> (Human-in-the-loop, Điều 16 Luật Đấu thầu).</p>
+      <div className="hitlForm">
+        <label>
+          <span>Người phê duyệt</span>
+          <input
+            type="text"
+            value={actor}
+            onChange={e => setActor(e.target.value)}
+            placeholder="Họ tên & chức danh"
+          />
+        </label>
+        <label>
+          <span>Ghi chú / Lý do (tùy chọn)</span>
+          <textarea
+            rows={3}
+            value={note}
+            onChange={e => setNote(e.target.value)}
+            placeholder={pending === 'Go' ? 'Ví dụ: Đã kiểm tra chứng thư bảo lãnh và giá vốn mới nhất.' : 'Ví dụ: Rủi ro kỹ thuật cao / biên lợi nhuận chưa đạt mục tiêu.'}
+          />
+        </label>
+      </div>
+      <button
+        className="primary"
+        disabled={!actor.trim()}
+        onClick={() => {
+          onDecision({
+            choice: pending,
+            actor: actor.trim(),
+            note: note.trim(),
+            timestamp: new Intl.DateTimeFormat('vi-VN', {
+              dateStyle: 'short',
+              timeStyle: 'medium',
+              timeZone: 'Asia/Ho_Chi_Minh',
+            }).format(new Date()),
+          })
+          setPending('')
+        }}
+      >Xác nhận {pending}</button>
     </Dialog>}
     {preview && (source === 'sample'
       ? <Dialog wide title="Hộp thư BidTrap Hunter · 3 thư mẫu (Tech #2)" close={() => onPreview(false)}>
         <div className="emailSummaryStrip">
-          <span>Phiên hiện tại: <b>{project.id}</b> · Phương án <b>{result.name}</b> ({result.price} tr) · Thắng <b>{money2(result.win)}%</b> · Lãi KV <b>{money2(result.profit)} tr</b> · Còn <b>{remaining.length}</b> mục chặn · Quyết định: <b>{decision || 'Chờ duyệt'}</b></span>
+          <span>Phiên hiện tại: <b>{project.id}</b> · Phương án <b>{result.name}</b> ({result.price} tr) · Thắng <b>{money2(result.win)}%</b> · Lãi KV <b>{money2(result.profit)} tr</b> · Còn <b>{remaining.length}</b> mục chặn · Quyết định: <b>{decision ? `${decision.choice} (${decision.actor})` : 'Chờ duyệt'}</b></span>
         </div>
         <iframe title="Hộp thư BidTrap Hunter" sandbox="allow-scripts" srcDoc={tech2.emailHtml} className="emailFrame" />
       </Dialog>
       : <Dialog title="Bản tin qua email · Xem trước" close={() => onPreview(false)}>
         <p><b>{project.id} · {project.title}</b></p>
-        <p>Hạn nộp {formatDeadline(project.deadline)}. Còn {remaining.length} mục cần xử lý. Quyết định hiện tại · {decision || 'Chờ duyệt'}.</p>
+        <p>Hạn nộp {formatDeadline(project.deadline)}. Còn {remaining.length} mục cần xử lý. Quyết định hiện tại · {decision ? `${decision.choice} (${decision.actor})` : 'Chờ duyệt'}.</p>
         <div className="emailFigures">
           <div><small>Điểm rủi ro hồ sơ</small><b>{risk}/100</b></div><div><small>Giá chào · {result.name}</small><b>{money(result.price)} triệu</b></div>
           <div><small>Tỷ lệ thắng mô phỏng</small><b>{money2(result.win)}%</b></div><div><small>Lãi kỳ vọng</small><b>{money2(result.profit)} triệu</b></div>
@@ -383,4 +441,18 @@ export function Digest({ result, remaining, cost, decision, onDecision, read, on
         </details>}
       </Dialog>)}
   </div>
+  <details className="card pad extraPanel" open={auditLog.length > 1}>
+    <summary>Nhật ký phê duyệt (Human-in-the-loop) · {auditLog.length} sự kiện</summary>
+    <p className="caption">Mọi xác nhận tiêu chí, thay đổi tham số giá/mô phỏng (tự hủy quyết định cũ) và phê duyệt Go/No-Go đều được ghi dấu thời gian GMT+7 và xuất kèm báo cáo CSV.</p>
+    <ul className="auditTrailList">
+      {auditLog.slice(0, 12).map(entry => (
+        <li key={entry.id}>
+          <div className="between"><b>{entry.action}</b><small>{entry.time}</small></div>
+          <span>{entry.detail}</span>
+          <small className="mutedText">Người thực hiện: {entry.actor}</small>
+        </li>
+      ))}
+    </ul>
+  </details>
+  </>
 }
